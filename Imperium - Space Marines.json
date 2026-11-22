@@ -383,7 +383,10 @@
       {"name": "Airborne Insertion", "id": "5154-3ad1-fc2c-0158", "hidden": false},
       {"name": "Tyberos", "id": "83ec-6c88-acba-4d68", "hidden": false},
       {"name": "Red Brethren", "id": "cb15-2257-b45e-3ac9", "hidden": false},
-      {"name": "Te Kahurangi", "id": "9500-0478-0aeb-16f7", "hidden": false}
+      {"name": "Te Kahurangi", "id": "9500-0478-0aeb-16f7", "hidden": false},
+      {"name": "Ivanus Enkomi", "id": "1832-99f5-041b-0258", "hidden": false},
+      {"name": "Asterion Moloc", "id": "2d80-c068-b258-d9ef", "hidden": false},
+      {"name": "Hecaton Aiakos", "id": "e829-02e4-7780-a9dc", "hidden": false}
     ],
     "costTypes": [
       {
@@ -6681,6 +6684,14 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Lieutenant on Bike [Custom Units]",
+        "id": "eaa0-0e22-2dd5-13d8",
+        "hidden": false,
+        "import": true,
+        "targetId": "0a98-815b-9c94-9984",
+        "type": "selectionEntry"
       }
     ],
     "infoLinks": [
@@ -14309,10 +14320,10 @@
               {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
               {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-              {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
-              {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
         ]
@@ -29080,8 +29091,8 @@
               {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
               {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-              {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
-              {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
@@ -39969,6 +39980,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Bolt Weapon", "id": "489a-bd37-1b39-ed0f", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                 "constraints": [
                   {"id": "e3b3-b099-4b13-4db3", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "30d1-33a8-4240-6d95", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -67420,7 +67432,7 @@
         ]
       },
       {
-        "name": "Ancient on Bike [Legends]",
+        "name": "Ancient on Bike [Custom Units]",
         "id": "e4c7-b10c-6896-3f0",
         "hidden": false,
         "import": true,
@@ -67473,38 +67485,10 @@
                         "value": 1
                       }
                     ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "1402-5be-5df3-cd51",
-                    "childName": "Outrider Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "sortIndex": 3,
-                    "type": "instanceOf",
-                    "value": 1
                   },
                   {
-                    "childId": "eca9-2e2-b6a6-9de6",
-                    "childName": "Bike Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "sortIndex": 1,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "a40-ff3f-c1ea-fea7",
-                    "childName": "Company Veterans on Bikes [Legends]",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "sortIndex": 2,
-                    "type": "instanceOf",
-                    "value": 1
+                    "type": "and",
+                    "conditions": [{"childId": "14a0-40c9-2748-ae6e", "childName": "Mounted", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
                   }
                 ]
               }
@@ -67525,7 +67509,19 @@
           {"id": "c691-8d64-8a01-d9b8", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0},
           {"id": "01a1-c2d5-e559-a59f", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 65},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
         "entryLinks": [
           {
             "name": "Warlord",
@@ -67689,7 +67685,8 @@
             "conditions": [
               {
                 "id": "3a06-9ae0-6054-af94",
-                "childId": "9ed-cbf4-bfe5-90bf",
+                "childId": "9d3b-38d9-2d95-fac7",
+                "childName": "Show Custom Units",
                 "field": "selections",
                 "includeChildForces": true,
                 "includeChildSelections": true,
@@ -67742,13 +67739,7 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "This model can be attached to the following units: BIKE SQUAD, COMPANY VETERANS ON BIKES, OUTRIDER SQUAD",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
+            "characteristics": [{"name": "Description", "$text": "This model can be attached to the following units: MOUNTED UNITS", "typeId": "9b8f-694b-e5e-b573"}]
           },
           {
             "name": "Unbreakable Duty",
@@ -67765,14 +67756,14 @@
             ]
           },
           {
-            "name": "Ancient on Bike [Legends]",
+            "name": "Ancient on Bike [Custom Units]",
             "id": "487a-244c-1db9-dc53",
             "hidden": false,
             "typeId": "c547-1836-d8a-ff4f",
             "typeName": "Unit",
             "characteristics": [
               {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
               {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
               {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -67915,7 +67906,7 @@
         ]
       },
       {
-        "name": "Apothecary on Bike [Legends]",
+        "name": "Apothecary on Bike [Custom Units]",
         "id": "449f-a74d-e85a-2684",
         "hidden": false,
         "import": true,
@@ -67923,7 +67914,7 @@
         "associations": [
           {
             "name": "Leading",
-            "id": "1121-18ea-6f24-8b0c",
+            "id": "9119-12f2-58bb-7880",
             "action": "group",
             "childId": "unit",
             "childName": "unit",
@@ -67968,38 +67959,10 @@
                         "value": 1
                       }
                     ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "1402-5be-5df3-cd51",
-                    "childName": "Outrider Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "sortIndex": 3,
-                    "type": "instanceOf",
-                    "value": 1
                   },
                   {
-                    "childId": "eca9-2e2-b6a6-9de6",
-                    "childName": "Bike Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "sortIndex": 1,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "a40-ff3f-c1ea-fea7",
-                    "childName": "Company Veterans on Bikes [Legends]",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "sortIndex": 2,
-                    "type": "instanceOf",
-                    "value": 1
+                    "type": "and",
+                    "conditions": [{"childId": "14a0-40c9-2748-ae6e", "childName": "Mounted", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
                   }
                 ]
               }
@@ -68177,24 +68140,6 @@
         ],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "eaf4-afa-1792-afe8",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "category",
             "type": "add",
             "value": "e9c7-1590-1bda-bf7f",
@@ -68227,23 +68172,28 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "id": "904a-c65b-9b60-f53e",
+                "childId": "9d3b-38d9-2d95-fac7",
+                "childName": "Show Custom Units",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "profiles": [
-          {
-            "name": "Leader",
-            "id": "e17-41e5-b31-1d44",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "This model can be attached to the following units: BIKE SQUAD, COMPANY VETERANS ON BIKES, OUTRIDER SQUAD",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
           {
             "name": "Gene Seed Recovery",
             "id": "64b0-83c0-a1db-1ee8",
@@ -68253,28 +68203,14 @@
             "characteristics": [{"name": "Description", "$text": "When this model’s Bodyguard unit is destroyed, roll one D6: on a 2+, you gain 1CP.", "typeId": "9b8f-694b-e5e-b573"}]
           },
           {
-            "name": "Narthecium",
-            "id": "7782-ca5-3b11-d45d",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "While this model is leading a unit, in your Command phase, you can return 1 destroyed model (excluding Character models) to that unit.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
-            "name": "Apothecary on Bike [Legends]",
+            "name": "Apothecary on Bike [Custom Units]",
             "id": "7b61-654c-f18c-183c",
             "hidden": false,
             "typeId": "c547-1836-d8a-ff4f",
             "typeName": "Unit",
             "characteristics": [
               {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
               {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
               {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -68282,6 +68218,22 @@
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "~40mm", "typeId": "nr-base-size"}
             ]
+          },
+          {
+            "name": "Leader",
+            "id": "55d6-52e3-e5e3-ed3c",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This model can be attached to the following units: MOUNTED UNITS", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Narthecium",
+            "id": "c0dd-29f1-6807-2f04",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "In your Command phase, this unit heals D3+2 wounds. ", "typeId": "9b8f-694b-e5e-b573"}]
           }
         ],
         "selectionEntryGroups": [
@@ -72775,6 +72727,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Bolt Weapon", "id": "6ed5-e2c3-8793-b8e0", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
         "profiles": [
           {
             "name": "Defensive Array",
@@ -79775,6 +79728,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Bolt Weapon", "id": "fbfe-98da-58e9-59f5", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
         "infoLinks": [{"name": "Rapid Fire", "id": "6887-2ad3-a411-fbe6", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}],
         "profiles": [
           {
@@ -94316,7 +94270,7 @@
         ]
       },
       {
-        "name": "Lieutenant in Terminator Armour [Custome Units]",
+        "name": "Lieutenant in Terminator Armour [Custom Units]",
         "id": "73ae-00ee-af92-7e9a",
         "hidden": false,
         "import": true,
@@ -113383,6 +113337,400 @@
                     ]
                   }
                 ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lieutenant on Bike [Custom Units]",
+        "id": "0a98-815b-9c94-9984",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "5a38-9fcf-2ef4-2148",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Led by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {"childId": "19ab-c0ae-7b00-dc0c", "childName": "Wulfen", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
+                          {
+                            "childId": "5e41-161b-7d74-8c8e",
+                            "childName": "Wulfen with Storm Shields",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [
+                      {
+                        "childId": "7dab-7280-6618-a658",
+                        "childName": "Wolf-Touched",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "queryFromSelf": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [{"childId": "14a0-40c9-2748-ae6e", "childName": "Mounted", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "categoryLinks": [
+          {"name": "Character", "id": "649d-4e93-4e49-c6ec", "hidden": false, "primary": true, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Mounted", "id": "8c63-32d7-fbef-61f0", "hidden": false, "primary": false, "targetId": "14a0-40c9-2748-ae6e"},
+          {"name": "Grenades", "id": "1100-e5b7-2555-af1d", "hidden": false, "primary": false, "targetId": "5a61-81ac-eb7c-a87e"},
+          {"name": "Imperium", "id": "f00d-991d-b34c-49ac", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
+          {"name": "Apothecary", "id": "c897-7325-e863-3cf3", "hidden": false, "primary": false, "targetId": "2170-4f11-9bf7-ae56"},
+          {"name": "Faction: Adeptus Astartes", "id": "2a8f-f7fb-45b8-310b", "hidden": false, "primary": false, "targetId": "6e7-40c-58d9-e402"}
+        ],
+        "constraints": [
+          {"id": "f19c-50f4-2834-4977", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 6},
+          {"id": "7066-e3f2-5c18-9669", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 0},
+          {"id": "3e7a-ec93-e1d0-9d18", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0},
+          {"id": "cb1e-9cee-1a17-14f5", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
+        ],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 65}],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "58d8-b7ec-4caa-aeb0",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "caa-f869-3cbd-b48e",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Enhancements",
+            "id": "a801-4a0b-7915-3418",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "9e5d-de4c-c5d1-1d3e",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Crusade",
+            "id": "b36a-798d-8638-ec6c",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "9a99-f13c-a667-e698",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {"name": "Leader", "id": "5f61-620e-152c-d626", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Combat Doctrines", "id": "ee93-83aa-7e62-4714", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
+          {"name": "Templar Vows", "id": "00c4-6d6c-2b4a-8863", "hidden": false, "targetId": "f26c-4b28-aaea-40cf", "type": "rule"},
+          {"name": "Demi-company Commander", "id": "2809-2368-f8ab-bf22", "hidden": false, "targetId": "623-5a90-2d25-679", "type": "profile"},
+          {"name": "Tactical Precision", "id": "c063-1d3d-3e56-807d", "hidden": false, "targetId": "b07f-3052-e85f-d6d3", "type": "profile"}
+        ],
+        "modifierGroups": [
+          {
+            "comment": "Crusade modifiers",
+            "type": "and",
+            "modifiers": [
+              {
+                "field": "7066-e3f2-5c18-9669",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "d1a5-4297-168b-11cd",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "self",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "3e7a-ec93-e1d0-9d18",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "d1a5-4297-168b-11cd",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "self",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Battle-ready)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 5},
+                      {
+                        "childId": "cac3-71d1-ea4b-795d",
+                        "field": "forces",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Blooded)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 5},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 15}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Battle-hardened)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 15},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 30}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Heroic)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 30},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 50}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Legendary)",
+                "conditions": [{"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 50}]
+              },
+              {
+                "field": "f19c-50f4-2834-4977",
+                "type": "increment",
+                "value": 1,
+                "conditions": [{"childId": "8dbe-9f09-d44d-07d6", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "e9c7-1590-1bda-bf7f",
+            "conditions": [
+              {
+                "childId": "470a-6daa-9014-12df",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "field": "cb1e-9cee-1a17-14f5",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "d62d-db22-4893-4bc0",
+                "childName": "1. Incursion (1000 Point limit)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "id": "1993-fa45-35cd-e71f",
+                "childId": "9d3b-38d9-2d95-fac7",
+                "childName": "Show Custom Units",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Lieutenant on Bike [Custom Units]",
+            "id": "d9d2-1283-1fe8-bc94",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "~40mm", "typeId": "nr-base-size"}
+            ]
+          },
+          {
+            "name": "Leader",
+            "id": "dae8-f361-a2da-04e2",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This model can be attached to the following units: MOUNTED UNITS", "typeId": "9b8f-694b-e5e-b573"}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear",
+            "id": "ff0a-9616-4d72-d5ea",
+            "hidden": false,
+            "sortIndex": 4,
+            "entryLinks": [
+              {
+                "name": "Chainsword",
+                "id": "f148-5a02-910b-bfda",
+                "hidden": false,
+                "import": true,
+                "targetId": "c1b9-f39d-7390-d4cb",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "8ea0-d3a8-8c19-34d6", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "05ab-2d9b-366e-16d5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [{"name": "Weapon Upgrades", "id": "29ea-3154-4ccb-ee2d", "hidden": false, "import": true, "targetId": "8cf2-a48c-58d2-cb4e", "type": "selectionEntryGroup"}]
+              },
+              {
+                "name": "Bolt pistol",
+                "id": "5dfe-165e-975b-8f89",
+                "defaultAmount": 1,
+                "hidden": false,
+                "import": true,
+                "targetId": "18b0-8c2-173f-5",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "37b6-c0ac-3463-9a9a", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "3495-8501-6eef-9b5f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [{"name": "Weapon Upgrades", "id": "d836-9ef1-bbfe-6c15", "hidden": false, "import": true, "targetId": "8cf2-a48c-58d2-cb4e", "type": "selectionEntryGroup"}]
+              },
+              {
+                "name": "Twin bolt rifle",
+                "id": "7c20-bee7-b2af-0633",
+                "hidden": false,
+                "import": true,
+                "targetId": "3451-a59-ad9d-cc65",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "1494-fea3-cd9a-e976", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "73f5-2e6f-809d-2bf1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [{"name": "Weapon Upgrades", "id": "d03b-3415-4700-a1d2", "hidden": false, "import": true, "targetId": "8cf2-a48c-58d2-cb4e", "type": "selectionEntryGroup"}]
+              },
+              {
+                "name": "Power weapon",
+                "id": "9e54-6adb-f0b1-002f",
+                "hidden": false,
+                "import": true,
+                "targetId": "e1b5-a74f-b2ec-c7ed",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "0eef-acd6-e1b7-efba", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "eb0f-b302-2663-636a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [{"name": "Weapon Upgrades", "id": "c037-da17-eff7-4504", "hidden": false, "import": true, "targetId": "8cf2-a48c-58d2-cb4e", "type": "selectionEntryGroup"}]
+              },
+              {
+                "name": "Thunder Hammer",
+                "id": "bd17-9423-0c31-dbee",
+                "hidden": false,
+                "import": true,
+                "targetId": "62ad-da0b-24f7-fe33",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "a8ed-8bf9-db60-6893", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "1717-c102-67fb-472e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [{"name": "Weapon Upgrades", "id": "0afc-7ace-22a4-5b46", "hidden": false, "import": true, "targetId": "8cf2-a48c-58d2-cb4e", "type": "selectionEntryGroup"}]
               }
             ]
           }

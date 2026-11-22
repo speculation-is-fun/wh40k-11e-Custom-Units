@@ -1258,7 +1258,8 @@
       {"name": "Spectrus Kill Team", "id": "2b33-05a8-bf42-72f9", "hidden": false},
       {"name": "Allies: Tyranids", "id": "747a-c6a9-6f4f-7f09", "hidden": false},
       {"name": "Custom Units", "id": "e875-4d09-70f8-e315", "hidden": true},
-      {"name": "Faction: Carcharodon Astra", "id": "5905-a1dc-cf9f-8154", "hidden": false}
+      {"name": "Faction: Carcharodon Astra", "id": "5905-a1dc-cf9f-8154", "hidden": false},
+      {"name": "Faction: Minotaurs", "id": "11b4-bc2a-3abd-dd4c", "hidden": false}
     ],
     "costTypes": [
       {

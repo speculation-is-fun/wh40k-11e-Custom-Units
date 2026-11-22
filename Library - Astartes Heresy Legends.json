@@ -8992,7 +8992,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Combat Doctrines", "id": "171a-8dcc-58d8-ecec", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}
+          {"name": "Combat Doctrines", "id": "171a-8dcc-58d8-ecec", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
+          {"name": "Deep Strike", "id": "ebb7-fb38-88b6-5640", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
         ],
         "modifiers": [
           {
@@ -9213,7 +9214,8 @@
           {"name": "Damaged: 1-6 wounds remaining", "id": "ea61-a62-d344-4a43", "hidden": false, "targetId": "8edb-b088-4c26-2fef", "type": "profile"},
           {"name": "Hover", "id": "8734-cf-7c0f-8c36", "hidden": false, "targetId": "eec5-5f54-9c03-c305", "type": "rule"},
           {"name": "Combat Doctrines", "id": "2288-f524-a2f2-6eff", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
-          {"name": "Assault Ramp", "id": "1bd4-53d1-79e9-6247", "hidden": false, "targetId": "b1c6-8391-4b18-5d57", "type": "profile"}
+          {"name": "Assault Ramp", "id": "1bd4-53d1-79e9-6247", "hidden": false, "targetId": "b1c6-8391-4b18-5d57", "type": "profile"},
+          {"name": "Deep Strike", "id": "34a1-234e-78cc-a682", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
         ],
         "modifiers": [
           {
@@ -9712,7 +9714,8 @@
           },
           {"name": "Damaged: 1-6 wounds remaining", "id": "e911-f0de-4589-9667", "hidden": false, "targetId": "8edb-b088-4c26-2fef", "type": "profile"},
           {"name": "Hover", "id": "ead2-1a0a-a2c9-9ccb", "hidden": false, "targetId": "eec5-5f54-9c03-c305", "type": "rule"},
-          {"name": "Combat Doctrines", "id": "6808-c6c3-488f-3a5d", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}
+          {"name": "Combat Doctrines", "id": "6808-c6c3-488f-3a5d", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
+          {"name": "Deep Strike", "id": "18b0-a3a4-cd28-0200", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
         ],
         "modifiers": [
           {
@@ -18300,7 +18303,7 @@
         "categoryLinks": [
           {"name": "Vehicle", "id": "ee29-56a0-3053-1d83", "hidden": false, "primary": true, "targetId": "dbd4-63-af05-998"},
           {"name": "Smoke", "id": "9ff0-558e-b818-386e", "hidden": false, "primary": false, "targetId": "6df-937-16bc-8c1a"},
-          {"name": "Aquitor Bombard", "id": "b220-01f9-3b46-0ac4", "hidden": false, "primary": false, "targetId": "cd8f-0acd-d380-ba09"},
+          {"name": "Arquitor Bombard", "id": "b220-01f9-3b46-0ac4", "hidden": false, "primary": false, "targetId": "cd8f-0acd-d380-ba09"},
           {"name": "Custom Units", "id": "5add-75b2-acc2-e8d1", "hidden": false, "primary": false, "targetId": "e875-4d09-70f8-e315"}
         ],
         "costs": [
@@ -18523,7 +18526,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "2D6+4", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "2D6+6", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
@@ -18564,7 +18567,6 @@
                     ],
                     "infoLinks": [
                       {"name": "Blast", "id": "2dd4-ae43-3144-9794", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
-                      {"name": "Devastating Wounds", "id": "6426-507c-bf4c-22ac", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
                       {"name": "Indirect Fire", "id": "f231-031f-d0a4-ed87", "hidden": false, "targetId": "4ddd-4e29-acdd-5e6d", "type": "rule"},
                       {"name": "Ignores Cover", "id": "a38d-f4c1-c62e-da63", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"}
                     ],
@@ -18582,7 +18584,7 @@
                           {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "2D3+2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Blast, Devastating Wounds, Ignores Cover, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Blast, Ignores Cover, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -18625,8 +18627,8 @@
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Anti-Vehicle 3+, Blast 1, Ignores Cover, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "D", "$text": "4", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Anti-Vehicle 3+, Blast 2, Ignores Cover, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]

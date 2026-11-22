@@ -8,10 +8,7 @@
     "library": false,
     "revision": 1,
     "type": "catalogue",
-    "catalogueLinks": [
-      {"name": "Imperium - Agents of the Imperium", "id": "9d1b-0021-dd36-7bfa", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"},
-      {"name": "Imperium - Space Marines", "id": "aa32-5663-13a7-2832", "importRootEntries": true, "targetId": "e0af-67df-9d63-8fb7", "type": "catalogue"}
-    ],
+    "catalogueLinks": [{"name": "Imperium - Space Marines", "id": "aa32-5663-13a7-2832", "importRootEntries": true, "targetId": "e0af-67df-9d63-8fb7", "type": "catalogue"}],
     "entryLinks": [
       {"name": "Red Brethren", "id": "646f-a579-bad4-f05d", "hidden": false, "import": true, "targetId": "4a7c-d492-c8c2-3b4a", "type": "selectionEntry"},
       {"name": "Tyberos the Red Wake", "id": "0479-074b-2352-0cea", "hidden": false, "import": true, "targetId": "cd93-63bd-7ae9-f75d", "type": "selectionEntry"},

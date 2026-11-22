@@ -2484,7 +2484,8 @@
             "targetId": "c68c-a968-354f-bb99",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "3"}]
-          }
+          },
+          {"name": "Deep Strike", "id": "639e-c83d-a808-5b77", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -2862,7 +2863,8 @@
             "targetId": "c68c-a968-354f-bb99",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "3"}]
-          }
+          },
+          {"name": "Deep Strike", "id": "ec1d-acea-653f-7dd7", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -12365,7 +12367,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
-          {"name": "Damaged: 1-5 Wounds Remaining", "id": "5a1d-a302-8318-833f", "hidden": false, "targetId": "1aac-b083-4318-f750", "type": "profile"}
+          {"name": "Damaged: 1-5 Wounds Remaining", "id": "5a1d-a302-8318-833f", "hidden": false, "targetId": "1aac-b083-4318-f750", "type": "profile"},
+          {"name": "Deep Strike", "id": "41de-1051-a8a1-615f", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
         ],
         "modifierGroups": [
           {
