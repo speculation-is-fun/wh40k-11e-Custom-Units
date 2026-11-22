@@ -1341,7 +1341,10 @@
       {"name": "Moritat", "id": "28f2-2ac9-4af1-45cd", "hidden": false},
       {"name": "Glaive", "id": "c9d5-2261-ba45-971e", "hidden": false},
       {"name": "Ascalon", "id": "ae5a-3925-d3c3-4c39", "hidden": false},
-      {"name": "Araknae Quad Accelerator Platform", "id": "2734-3943-0b3b-fdab", "hidden": false}
+      {"name": "Araknae Quad Accelerator Platform", "id": "2734-3943-0b3b-fdab", "hidden": false},
+      {"name": "Flame Weapon", "id": "d218-baab-30ac-67f9", "hidden": false},
+      {"name": "Volkite Weapon", "id": "68b1-8b75-e1ad-904e", "hidden": false},
+      {"name": "Melta Weapon", "id": "38e9-9dc6-83fb-29d5", "hidden": false}
     ],
     "constraints": [{"id": "53ff-f971-f0ff-20b1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
     "sharedProfiles": [
@@ -1753,6 +1756,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Volkite Weapon", "id": "a415-4734-eced-d11d", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
                     "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
                     "selectionEntries": [
                       {
@@ -1762,6 +1766,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Volkite Weapon", "id": "9813-f2f1-b5bb-f7aa", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
                         "constraints": [
                           {
                             "id": "3bde-6772-121e-5c3d",
@@ -2008,7 +2013,10 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "categoryLinks": [{"name": "Damage Dx Weapon", "id": "e493-87cb-74cf-4a5c", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
+                    "categoryLinks": [
+                      {"name": "Damage Dx Weapon", "id": "e493-87cb-74cf-4a5c", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"},
+                      {"name": "Melta Weapon", "id": "d9a6-3fc9-129b-f105", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}
+                    ],
                     "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
                     "entryLinks": [
                       {
@@ -2048,6 +2056,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Volkite Weapon", "id": "7f24-353c-1c2d-e49d", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
                     "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
                     "entryLinks": [
                       {
@@ -2244,6 +2253,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Volkite Weapon", "id": "5514-3f6e-0308-47ae", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
                     "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
                     "selectionEntries": [
                       {
@@ -2351,6 +2361,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Flame Weapon", "id": "fb1a-1b87-603d-d3ee", "hidden": false, "primary": false, "targetId": "d218-baab-30ac-67f9"}],
                     "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
                     "entryLinks": [
                       {
@@ -2573,7 +2584,10 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "categoryLinks": [{"name": "Attacks Dx Weapon", "id": "4311-3cab-8556-3e3e", "hidden": false, "primary": false, "targetId": "e993-e086-6de1-12af"}],
+        "categoryLinks": [
+          {"name": "Attacks Dx Weapon", "id": "4311-3cab-8556-3e3e", "hidden": false, "primary": false, "targetId": "e993-e086-6de1-12af"},
+          {"name": "Flame Weapon", "id": "38bf-b095-da91-6b6d", "hidden": false, "primary": false, "targetId": "d218-baab-30ac-67f9"}
+        ],
         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
         "infoLinks": [
           {"name": "Ignores Cover", "id": "1637-e231-77fc-2f72", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"},
@@ -2605,7 +2619,10 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "categoryLinks": [{"name": "Damage Dx Weapon", "id": "388f-8e8c-88e3-ec3c", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
+        "categoryLinks": [
+          {"name": "Damage Dx Weapon", "id": "388f-8e8c-88e3-ec3c", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"},
+          {"name": "Melta Weapon", "id": "c8f0-7644-7376-1e45", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}
+        ],
         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
         "infoLinks": [{"name": "Melta", "id": "c623-1037-36e0-ca5d", "hidden": false, "targetId": "7cdb-fb99-44a9-8849", "type": "rule"}],
         "profiles": [
@@ -2698,7 +2715,10 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "categoryLinks": [{"name": "Attacks Dx Weapon", "id": "a223-d841-cd7a-3a9d", "hidden": false, "primary": false, "targetId": "e993-e086-6de1-12af"}],
+        "categoryLinks": [
+          {"name": "Attacks Dx Weapon", "id": "a223-d841-cd7a-3a9d", "hidden": false, "primary": false, "targetId": "e993-e086-6de1-12af"},
+          {"name": "Flame Weapon", "id": "7417-7688-a788-025c", "hidden": false, "primary": false, "targetId": "d218-baab-30ac-67f9"}
+        ],
         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
         "infoLinks": [
           {"name": "Ignores Cover", "id": "220d-1c8d-15ff-ad45", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"},
@@ -4299,7 +4319,10 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "categoryLinks": [{"name": "Damage Dx Weapon", "id": "e6a2-cb6c-3de8-b293", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
+        "categoryLinks": [
+          {"name": "Damage Dx Weapon", "id": "e6a2-cb6c-3de8-b293", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"},
+          {"name": "Melta Weapon", "id": "f64d-1fb4-1465-5ad2", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}
+        ],
         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
         "infoLinks": [{"name": "Melta", "id": "31bf-9cc3-348-3d13", "hidden": false, "targetId": "7cdb-fb99-44a9-8849", "type": "rule"}],
         "profiles": [
@@ -5933,6 +5956,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Volkite Weapon", "id": "30fa-06b6-9104-c159", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
         "infoLinks": [
           {"name": "Devastating Wounds", "id": "83b0-c69a-3c21-9297", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
@@ -11733,6 +11757,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Melta Weapon", "id": "9f04-2bdc-b6e7-a500", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}],
                 "constraints": [
                   {"id": "e82e-a69a-8337-73da", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "1d00-df8f-1b99-6a3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -12221,7 +12246,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "categoryLinks": [{"name": "Damage Dx Weapon", "id": "634b-a121-9983-44ac", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
+                "categoryLinks": [
+                  {"name": "Damage Dx Weapon", "id": "634b-a121-9983-44ac", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"},
+                  {"name": "Melta Weapon", "id": "2005-b660-f1d8-9d1b", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}
+                ],
                 "constraints": [
                   {"id": "76d0-f62f-6bd8-8a6", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "fa90-3325-2210-c7e2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -15334,6 +15362,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Volkite Weapon", "id": "fd78-9e20-36b7-50cb", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
         "infoLinks": [{"name": "Devastating Wounds", "id": "7ca7-98ee-eaa8-1612", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
         "profiles": [
           {
@@ -17730,6 +17759,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Volkite Weapon", "id": "1cc6-b8dc-4aeb-0e8d", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
         "infoLinks": [
           {"name": "Devastating Wounds", "id": "1892-64da-4870-4152", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
           {"name": "Sustained Hits", "id": "b607-7531-353a-b776", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}
@@ -19147,7 +19177,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "categoryLinks": [{"name": "Damage Dx Weapon", "id": "f86b-72a5-da1d-878e", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
+                "categoryLinks": [
+                  {"name": "Damage Dx Weapon", "id": "f86b-72a5-da1d-878e", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"},
+                  {"name": "Melta Weapon", "id": "e13b-3ac9-dc94-6c49", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}
+                ],
                 "constraints": [
                   {"id": "286c-17ae-4ea3-6c65", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "a0e9-cab8-d987-241e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -19954,6 +19987,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Volkite Weapon", "id": "2073-2301-3d0e-2715", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -20155,6 +20189,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Flame Weapon", "id": "62fa-1f32-ab38-78a4", "hidden": false, "primary": false, "targetId": "d218-baab-30ac-67f9"}],
                 "constraints": [
                   {"id": "c9fe-86f1-250a-b157", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "bc44-6153-7123-b7db", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -20623,6 +20658,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Volkite Weapon", "id": "41fc-e120-ba5f-ee57", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
                 "constraints": [
                   {"id": "3a7e-770c-5ca5-512b", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "0b6e-02d7-12b7-e093", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
