@@ -8013,7 +8013,7 @@
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "D", "$text": "D3+4", "typeId": "a354-c1c8-a745-f9e3"},
                           {"name": "Keywords", "$text": "Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
@@ -8111,10 +8111,84 @@
                           {"name": "A", "$text": "D6+4", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
                           {"name": "Keywords", "$text": "Blast, Heavy, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Overlord Lightning Cannon",
+                    "id": "7282-5e71-ff2c-875f",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "infoLinks": [
+                      {"name": "Sustained Hits", "id": "eb05-c62f-a222-d1dc", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
+                      {"name": "Conversion", "id": "56ac-83c5-ec2d-7003", "hidden": false, "targetId": "a07b-d883-9916-4288", "type": "rule"},
+                      {"name": "Heavy", "id": "3d22-9a3d-ac37-ac55", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"},
+                      {"name": "Ignores Cover", "id": "da48-61c1-8c03-b918", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"}
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditions": [
+                          {
+                            "childId": "9d3b-38d9-2d95-fac7",
+                            "childName": "Show Custom Units",
+                            "field": "selections",
+                            "includeChildForces": true,
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Overlord Lightning Cannon",
+                        "id": "d4bb-aab2-a60d-4fa8",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "5+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Heavy, Ignores Cover, Sustained Hits 2D3+3", "typeId": "7f1b-8591-2fcf-d01c"}
+                        ]
+                      },
+                      {
+                        "name": "Chain Lightning",
+                        "id": "bf79-4cff-1765-b05a",
+                        "hidden": false,
+                        "noindex": true,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [
+                          {
+                            "name": "Description",
+                            "$text": "In your Shooting phase, each time you select a target for this model's Overlord Lightning Cannon, roll one D6 for each other enemy unit within 6\" of the target unit. On a 5+, with +1 for Monster/Vehicle units and +2 for titanic units, the unit being rolled for is struck by arcing energies; after resolving all of this model's attacks against the target unit, you may target each unit struck by arcing energies with another attack from this weapon, regardless of this model being in range or line of sight of the targeted unit. Each enemy unit can only be affected by the ability once per turn.",
+                            "typeId": "9b8f-694b-e5e-b573"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Overlord Lightning Cannon",
+                        "id": "cf8d-b2e2-51d2-1bf3",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [{"name": "Description", "$text": "This weapon's attacks crit on 5s", "typeId": "9b8f-694b-e5e-b573"}]
                       }
                     ]
                   }

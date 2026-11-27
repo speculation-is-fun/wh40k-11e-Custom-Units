@@ -6699,6 +6699,14 @@
         "import": true,
         "targetId": "0a98-815b-9c94-9984",
         "type": "selectionEntry"
+      },
+      {
+        "name": "Leviathan Dreadnought [Legends]",
+        "id": "1259-cfb1-bf57-0631",
+        "hidden": false,
+        "import": true,
+        "targetId": "0646-8688-abe6-b492",
+        "type": "selectionEntry"
       }
     ],
     "infoLinks": [
@@ -90396,8 +90404,8 @@
                 "includeChildSelections": true,
                 "scope": "roster",
                 "shared": true,
-                "type": "lessThan",
-                "value": 1
+                "type": "greaterThan",
+                "value": 0
               }
             ]
           }
