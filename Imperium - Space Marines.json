@@ -6707,6 +6707,22 @@
         "import": true,
         "targetId": "0646-8688-abe6-b492",
         "type": "selectionEntry"
+      },
+      {
+        "name": "Assault Squad [Custom Units]",
+        "id": "3181-7072-e859-78db",
+        "hidden": false,
+        "import": true,
+        "targetId": "a152-f7ac-daeb-50c5",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Assault Squad with Jump Packs [Custom Units]",
+        "id": "e92c-40cf-5e4c-bcf2",
+        "hidden": false,
+        "import": true,
+        "targetId": "831f-e1ff-f15f-eb5c",
+        "type": "selectionEntry"
       }
     ],
     "infoLinks": [
