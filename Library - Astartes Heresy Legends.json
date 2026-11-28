@@ -2688,7 +2688,6 @@
           {"name": "Twin-linked", "id": "ec41-4295-7747-9ff8", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"},
           {"name": "Sustained Hits", "id": "d3e7-7e8f-454c-b4d2", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}
         ],
-        "modifiers": [{"affects": "profiles.Ranged Weapons", "field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
         "profiles": [
           {
             "name": "Twin heavy bolter",
@@ -13079,7 +13078,7 @@
           {
             "field": "category",
             "type": "add",
-            "value": "40a7-5157-ad85-fb50",
+            "value": "6706-3f48-8160-6a51",
             "conditions": [
               {
                 "childId": "470a-6daa-9014-12df",
@@ -21216,7 +21215,7 @@
           {
             "field": "category",
             "type": "add",
-            "value": "40a7-5157-ad85-fb50",
+            "value": "6706-3f48-8160-6a51",
             "conditions": [
               {
                 "childId": "470a-6daa-9014-12df",

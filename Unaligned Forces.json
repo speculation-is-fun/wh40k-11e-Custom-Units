@@ -114,7 +114,6 @@
         "targetId": "cabe-2c66-c8b6-de6c",
         "type": "selectionEntry"
       },
-      {"name": "Primaris Redoubt [Legends]", "id": "984f-d7af-c493-9c5a", "hidden": false, "import": true, "targetId": "f39-fc54-f95a-8395", "type": "selectionEntry"},
       {
         "name": "Skyshield Landing Pad [Legends]",
         "id": "f0b7-283f-7d6e-6812",
@@ -2002,330 +2001,6 @@
         ]
       },
       {
-        "name": "Primaris Redoubt [Legends]",
-        "id": "f39-fc54-f95a-8395",
-        "hidden": false,
-        "import": true,
-        "type": "model",
-        "categoryLinks": [
-          {"name": "Fortification", "id": "2af-2f4e-f879-7505", "primary": true, "targetId": "19d7-9c74-2140-5851"},
-          {"name": "Faction: Unaligned Forces", "id": "b1c5-523c-f9bf-283e", "primary": false, "targetId": "e1ff-c0fa-2ca7-3466"},
-          {"name": "Vehicle", "id": "51d0-8bd-212f-431e", "primary": false, "targetId": "dbd4-63-af05-998"},
-          {"name": "Primaris Redoubt", "id": "a298-e947-63ac-432d", "primary": false, "targetId": "62e0-9a0b-b965-9df1"}
-        ],
-        "constraints": [{"id": "e212-4085-42eb-0efa", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 3}],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 220}],
-        "entryLinks": [
-          {
-            "name": "Heavy bolter",
-            "id": "f271-c70e-dbf1-bb1c",
-            "collective": false,
-            "hidden": false,
-            "targetId": "9772-d936-9e34-8549",
-            "type": "selectionEntry",
-            "constraints": [{"id": "6c0d-c99f-67ca-ef22", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
-          }
-        ],
-        "infoLinks": [
-          {"name": "Reinforced Cover", "id": "6ec5-bb67-ec46-104b", "hidden": false, "targetId": "241c-8bed-ca28-f77", "type": "profile"},
-          {
-            "name": "Deadly Demise",
-            "id": "3b2-2b91-6ebc-3282",
-            "hidden": false,
-            "targetId": "b68a-5ded-65ac-98c",
-            "type": "rule",
-            "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
-          },
-          {"name": "Gates", "id": "f8ff-6545-642a-6f2f", "hidden": false, "targetId": "f791-bfaa-d110-9379", "type": "profile"},
-          {"name": "Battlements", "id": "faf3-5a9-c2da-204f", "hidden": false, "targetId": "f644-db15-d1f0-3c48", "type": "profile"},
-          {"name": "Fortification", "id": "24e1-99b5-f583-7a25", "hidden": false, "targetId": "fa4e-5ac8-11a6-78d2", "type": "profile"},
-          {"name": "Damaged: 1-6 Wounds Remaining", "id": "eacc-bc70-2e7e-7aa7", "hidden": false, "targetId": "39db-fc02-9b22-388d", "type": "profile"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "9ed-cbf4-bfe5-90bf",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  },
-                  {
-                    "childId": "e916-2cf4-a49d-b8c4",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "e212-4085-42eb-0efa",
-            "type": "set",
-            "value": 2,
-            "conditions": [
-              {
-                "childId": "d62d-db22-4893-4bc0",
-                "childName": "1. Incursion (1000 Point limit)",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ],
-        "profiles": [
-          {
-            "name": "Primaris Redoubt",
-            "id": "f45f-a0c7-9c25-85d7",
-            "hidden": false,
-            "typeId": "c547-1836-d8a-ff4f",
-            "typeName": "Unit",
-            "characteristics": [
-              {"name": "M", "$text": "-", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "12", "typeId": "d29d-cf75-fc2d-34a4"},
-              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
-              {"name": "W", "$text": "18", "typeId": "750a-a2ec-90d3-21fe"},
-              {"name": "LD", "$text": "7+", "typeId": "58d2-b879-49c7-43bc"},
-              {"name": "OC", "$text": "0", "typeId": "bef7-942a-1a23-59f8"},
-              {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
-          }
-        ],
-        "selectionEntries": [
-          {
-            "name": "Primaris Redoubt turbo-laser destructor",
-            "id": "b6ab-e70d-f8f3-731a",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "constraints": [
-              {"id": "5c75-6534-272d-48a5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "b44e-5a03-a5d-24e6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-            ],
-            "infoLinks": [{"name": "Blast", "id": "a553-8b3f-c92a-8bba", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}],
-            "profiles": [
-              {
-                "name": "Primaris Redoubt turbo-laser destructor",
-                "id": "9b49-efd7-71e3-762a",
-                "hidden": false,
-                "typeId": "f77d-b953-8fa4-b762",
-                "typeName": "Ranged Weapons",
-                "characteristics": [
-                  {"name": "Range", "$text": "96\"", "typeId": "9896-9419-16a1-92fc"},
-                  {"name": "A", "$text": "D3+1", "typeId": "3bb-c35f-f54-fb08"},
-                  {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                  {"name": "S", "$text": "16", "typeId": "2229-f494-25db-c5d3"},
-                  {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                  {"name": "D", "$text": "D6+3", "typeId": "a354-c1c8-a745-f9e3"},
-                  {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
-                ]
-              }
-            ]
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Seconday Weapon",
-            "id": "bca0-9eff-5e78-5f16",
-            "hidden": false,
-            "constraints": [{"id": "e1ed-7644-2333-529", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "entryLinks": [
-              {"name": "Battle cannon", "id": "6624-49e6-ab77-33a4", "hidden": false, "import": true, "targetId": "837d-5927-b2f1-d4b8", "type": "selectionEntry"},
-              {"name": "Multi-melta", "id": "f5-b408-3074-48e9", "hidden": false, "import": true, "targetId": "9caf-4cf9-3a99-5e84", "type": "selectionEntry"},
-              {"name": "Twin lascannon", "id": "16e2-abe1-a564-a8f5", "hidden": false, "import": true, "targetId": "475-eb92-56f5-9f9f", "type": "selectionEntry"},
-              {"name": "Twin heavy bolter", "id": "8cec-fe90-d8a2-be83", "hidden": false, "import": true, "targetId": "9c32-9f63-8d26-8ec9", "type": "selectionEntry"},
-              {"name": "Twin heavy flamer", "id": "7a6f-b9c4-89ce-bdd9", "hidden": false, "import": true, "targetId": "ad83-5e8f-6f3f-37b2", "type": "selectionEntry"}
-            ],
-            "selectionEntries": [
-              {
-                "name": "Primaris air defence missiles",
-                "id": "2b2d-2d80-c99a-50bc",
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "infoLinks": [{"name": "Anti", "id": "1c57-cd93-da17-d39c", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}],
-                "profiles": [
-                  {
-                    "name": "Primaris air defence missiles",
-                    "id": "d0f1-59-950-988b",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "D6", "typeId": "3bb-c35f-f54-fb08"},
-                      {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                      {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Anti-Fly 2+", "typeId": "7f1b-8591-2fcf-d01c"}
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Primaris Icarus lascannon",
-                "id": "82f9-177b-779e-7780",
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "infoLinks": [{"name": "Anti", "id": "c5-75fb-f8c7-a06b", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}],
-                "profiles": [
-                  {
-                    "name": "Primaris Icarus lascannon",
-                    "id": "6ad2-3453-8b7a-1b14",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
-                      {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                      {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Anti-Fly 2+", "typeId": "7f1b-8591-2fcf-d01c"}
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Primaris Icarus quad lascannon",
-                "id": "663c-1233-84a9-8909",
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "infoLinks": [
-                  {"name": "Twin-linked", "id": "68ae-ce52-6d9e-5fd7", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"},
-                  {"name": "Anti", "id": "6c5a-75a5-308f-ff87", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}
-                ],
-                "profiles": [
-                  {
-                    "name": "Primaris Icarus quad lascannon",
-                    "id": "6824-7bc4-f903-ae56",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
-                      {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                      {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Anti-Fly 2+, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Primaris quad-gun",
-                "id": "6f21-792e-17c6-c9dc",
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "profiles": [
-                  {
-                    "name": "Primaris quad-gun",
-                    "id": "a2c8-8592-c8f1-f4ca",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
-                      {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                      {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Primaris castellan launcher",
-                "id": "2cde-a0ef-d7e0-53b3",
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "infoLinks": [
-                  {"name": "Indirect Fire", "id": "b8c7-5da0-fbc-8474", "hidden": false, "targetId": "4ddd-4e29-acdd-5e6d", "type": "rule"},
-                  {"name": "Blast", "id": "cc2a-7a3-9c1e-c642", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}
-                ],
-                "profiles": [
-                  {
-                    "name": "Primaris castellan launcher",
-                    "id": "23cc-baa3-860-9a55",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Range", "$text": "72\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "D6+1", "typeId": "3bb-c35f-f54-fb08"},
-                      {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                      {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Blast, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Primaris vengeance launcher",
-                "id": "e500-1c20-8d3d-e4c5",
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "infoLinks": [
-                  {"name": "Indirect Fire", "id": "4832-9738-9aaf-d3ed", "hidden": false, "targetId": "4ddd-4e29-acdd-5e6d", "type": "rule"},
-                  {"name": "Blast", "id": "123b-7709-5067-91da", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}
-                ],
-                "profiles": [
-                  {
-                    "name": "Primaris vengeance launcher",
-                    "id": "aa0d-fbea-c259-1e13",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Range", "$text": "72\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "D3+1", "typeId": "3bb-c35f-f54-fb08"},
-                      {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                      {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Blast, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
         "name": "Skyshield Landing Pad [Legends]",
         "id": "54c-8b9f-b1d8-93c3",
         "hidden": false,
@@ -3369,10 +3044,10 @@
                 "characteristics": [
                   {"name": "Range", "$text": "72\"", "typeId": "9896-9419-16a1-92fc"},
                   {"name": "A", "$text": "D6+3", "typeId": "3bb-c35f-f54-fb08"},
-                  {"name": "BS", "$text": "5+", "typeId": "94d-8a98-cf90-183e"},
+                  {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
                   {"name": "S", "$text": "16", "typeId": "2229-f494-25db-c5d3"},
                   {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                  {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+                  {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
                   {"name": "Keywords", "$text": "Blast, Devastating Wounds, Hazardous, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
                 ]
               }
@@ -3769,11 +3444,11 @@
             "typeName": "Ranged Weapons",
             "characteristics": [
               {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
-              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
-              {"name": "BS", "$text": "5+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-              {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Anti-Fly 2+", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
@@ -3799,7 +3474,7 @@
             "characteristics": [
               {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
               {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
-              {"name": "BS", "$text": "5+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
