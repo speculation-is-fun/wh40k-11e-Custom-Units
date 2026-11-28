@@ -95690,7 +95690,17 @@
                         "targetId": "da38-da4f-dc42-7758",
                         "type": "selectionEntry",
                         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
-                      }
+                      },
+                      {
+                        "name": "Volkite Charger",
+                        "id": "333d-262f-d66d-b802",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "e985-3311-3429-cfcf",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+                      },
+                      {"name": "Volkite Blaster", "id": "9e80-8c4c-e40d-3a90", "hidden": false, "import": true, "targetId": "c5fa-2e02-6ab4-2df4", "type": "selectionEntry"}
                     ],
                     "selectionEntries": [
                       {
@@ -96580,6 +96590,16 @@
                         "type": "selectionEntry",
                         "constraints": [{"id": "310d-5157-0da9-8733", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                      },
+                      {"name": "Volkite Blaster", "id": "91d8-efa1-a373-abda", "hidden": false, "import": true, "targetId": "c5fa-2e02-6ab4-2df4", "type": "selectionEntry"},
+                      {
+                        "name": "Volkite Charger",
+                        "id": "716a-f8e8-946e-b958",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "e985-3311-3429-cfcf",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
                       }
                     ],
                     "selectionEntries": [
