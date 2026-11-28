@@ -2043,7 +2043,7 @@
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
                           {"name": "Keywords", "$text": "Melta 2", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
@@ -2688,7 +2688,7 @@
           {"name": "Twin-linked", "id": "ec41-4295-7747-9ff8", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"},
           {"name": "Sustained Hits", "id": "d3e7-7e8f-454c-b4d2", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}
         ],
-        "modifiers": [{"field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
+        "modifiers": [{"affects": "profiles.Ranged Weapons", "field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
         "profiles": [
           {
             "name": "Twin heavy bolter",
@@ -3263,6 +3263,33 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "name": "Melta lance",
+                    "id": "d11c-349c-bd3c-0c03",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "categoryLinks": [{"name": "Melta Weapon", "id": "625e-896e-2b97-02a5", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}],
+                    "infoLinks": [{"name": "Melta", "id": "495c-39a2-3a27-c71c", "hidden": false, "targetId": "7cdb-fb99-44a9-8849", "type": "rule"}],
+                    "profiles": [
+                      {
+                        "name": "Melta lance",
+                        "id": "a6a7-7394-71f4-ff36",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "30\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "5", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Melta 2", "typeId": "7f1b-8591-2fcf-d01c"}
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -3478,8 +3505,8 @@
                       {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
                       {"name": "A", "$text": "2D6", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                      {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
                     ],
@@ -3503,10 +3530,10 @@
                       {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
                       {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                      {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
                     ],
                     "modifiers": [
                       {
@@ -3766,7 +3793,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "D3", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
@@ -3782,7 +3809,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "D3", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
@@ -3837,7 +3864,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
@@ -4338,7 +4365,7 @@
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-              {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Melta 2", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
@@ -5680,7 +5707,7 @@
                       {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   },
                   {
@@ -5694,7 +5721,7 @@
                       {"name": "A", "$text": "D6+4", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Blast, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
@@ -5860,7 +5887,10 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
-                        "categoryLinks": [{"name": "Damage Dx Weapon", "id": "7c21-5312-2601-0a62", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
+                        "categoryLinks": [
+                          {"name": "Damage Dx Weapon", "id": "7c21-5312-2601-0a62", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"},
+                          {"name": "Melta Weapon", "id": "877f-fe4f-2812-8ffd", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}
+                        ],
                         "constraints": [
                           {"id": "29c4-adb-b4ed-5a78", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
                           {"id": "2ee3-3c8b-416b-ee1f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
@@ -5891,9 +5921,9 @@
                               {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
                               {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
                               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
                               {"name": "Keywords", "$text": "Melta 2, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
                             ]
                           }
@@ -6531,7 +6561,10 @@
                     "type": "selectionEntryGroup"
                   }
                 ],
-                "infoLinks": [{"name": "Indirect Fire", "id": "f0f9-e10e-b4fd-a2e5", "hidden": false, "targetId": "4ddd-4e29-acdd-5e6d", "type": "rule"}],
+                "infoLinks": [
+                  {"name": "Blast", "id": "f0f9-e10e-b4fd-a2e5", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+                  {"name": "Indirect Fire", "id": "d48a-650d-ef04-09d9", "hidden": false, "targetId": "4ddd-4e29-acdd-5e6d", "type": "rule"}
+                ],
                 "profiles": [
                   {
                     "name": "Arcus multi-launcher",
@@ -6541,12 +6574,12 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "2D6", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "A", "$text": "D6+4", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Blast 2, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   }
                 ]
@@ -7251,7 +7284,7 @@
                       {"name": "A", "$text": "18", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
@@ -8638,7 +8671,7 @@
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "D6+3", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "D", "$text": "2D3+3", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Hazardous", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   },
@@ -8898,7 +8931,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "categoryLinks": [{"name": "Damage Dx Weapon", "id": "497a-bde8-ccf4-3c49", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
+                "categoryLinks": [
+                  {"name": "Damage Dx Weapon", "id": "497a-bde8-ccf4-3c49", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"},
+                  {"name": "Melta Weapon", "id": "ae7e-140c-3153-28a0", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}
+                ],
                 "constraints": [
                   {"id": "7277-a52b-87e2-d4d1", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "3ab6-8f81-7a1f-56f8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -8926,9 +8962,9 @@
                       {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
                       {"name": "A", "$text": "5", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                      {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Melta 2", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   }
@@ -9079,7 +9115,17 @@
           {"name": "Aircraft", "id": "5c78-1f11-5608-ceb8", "primary": false, "targetId": "63f1-e6e8-f6f6-a4f0"},
           {"name": "Xiphon Interceptor", "id": "7711-c7b1-68ad-d392", "primary": false, "targetId": "4ad9-c3f1-cf62-4585"}
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 115}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0}
+        ],
         "infoLinks": [
           {"name": "Damaged: 1-4 wounds remaining", "id": "fad0-32ef-f8d1-a704", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
           {
@@ -9138,7 +9184,7 @@
             "typeId": "c547-1836-d8a-ff4f",
             "typeName": "Unit",
             "characteristics": [
-              {"name": "M", "$text": "20+", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "M", "$text": "-", "typeId": "e703-ecb6-5ce7-aec1"},
               {"name": "T", "$text": "9", "typeId": "d29d-cf75-fc2d-34a4"},
               {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
               {"name": "W", "$text": "12", "typeId": "750a-a2ec-90d3-21fe"},
@@ -9526,7 +9572,10 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "categoryLinks": [{"name": "Damage Dx Weapon", "id": "6cf0-a18d-0870-36ed", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
+                    "categoryLinks": [
+                      {"name": "Damage Dx Weapon", "id": "6cf0-a18d-0870-36ed", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"},
+                      {"name": "Melta Weapon", "id": "939b-cb6c-1c42-bfa0", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -10295,7 +10344,7 @@
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   }
@@ -11113,8 +11162,8 @@
                               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                               {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"}
+                              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
                             ]
                           }
                         ]
@@ -11163,7 +11212,7 @@
                               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                               {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "D", "$text": "D3+4", "typeId": "a354-c1c8-a745-f9e3"},
                               {"name": "Keywords", "$text": "Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
                             ]
                           }
@@ -12707,7 +12756,7 @@
           {"name": "Aircraft", "id": "0fb2-01d2-38c8-bc0c", "hidden": false, "primary": false, "targetId": "63f1-e6e8-f6f6-a4f0"}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 800},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 750},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -12724,7 +12773,7 @@
             "hidden": false,
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
-            "modifiers": [{"field": "name", "type": "append", "value": "2D6+2"}]
+            "modifiers": [{"field": "name", "type": "append", "value": "5D3+2"}]
           },
           {"name": "Combat Doctrines", "id": "dd02-21f2-5857-bdf3", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}
         ],
@@ -12839,7 +12888,7 @@
             "characteristics": [
               {
                 "name": "Capacity",
-                "$text": "This model has a transport capacity of 55 <FACTION> Infantry or <FACTION> MOUNTED models. Each JUMP PACK, WULFEN, GRAVIS, POSSESSED or TERMINATOR model takes up the space of 2 models and each MOUNTED, CENTURION or OBLITERATOR model takes up the space of 3 models. This model can also transport up to 1 RHINO model (this model – and any models embarked within it – take up the space of 25 models).",
+                "$text": "This model has a transport capacity of 55 <FACTION> Infantry or <FACTION> MOUNTED models. Each JUMP PACK, WULFEN, GRAVIS, POSSESSED or TERMINATOR model takes up the space of 2 models and each MOUNTED, CENTURION or OBLITERATOR model takes up the space of 3 models. This model can also transport up to 1 RHINO, RAZORBACK, or PREDATOR model (this model – and any models embarked within it – take up the space of 25 models).",
                 "typeId": "30f2-be70-861d-1b84"
               }
             ]
@@ -15068,7 +15117,7 @@
                       {"name": "WS", "$text": "4+", "typeId": "95d1-95f-45b4-11d6"},
                       {"name": "S", "$text": "12", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-4", "typeId": "41a0-1301-112a-e2f2"},
-                      {"name": "D", "$text": "D6+2", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "D", "$text": "D3+4", "typeId": "3254-9fe6-d824-513e"},
                       {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"}
                     ]
                   }
@@ -15897,7 +15946,8 @@
                     "type": "upgrade",
                     "categoryLinks": [
                       {"name": "Attacks Dx Weapon", "id": "6bc5-a291-fd77-cb1c", "hidden": false, "primary": false, "targetId": "e993-e086-6de1-12af"},
-                      {"name": "Damage Dx Weapon", "id": "f6b2-4af2-17a1-4ec8", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}
+                      {"name": "Damage Dx Weapon", "id": "f6b2-4af2-17a1-4ec8", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"},
+                      {"name": "Melta Weapon", "id": "cea8-b3da-9504-90c4", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}
                     ],
                     "constraints": [
                       {
@@ -15934,11 +15984,11 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "D6", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                          {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
                           {"name": "Keywords", "$text": "Melta 2", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }

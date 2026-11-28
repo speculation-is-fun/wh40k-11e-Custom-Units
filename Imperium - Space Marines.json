@@ -45903,7 +45903,7 @@
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "D3", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
                           {"name": "Keywords", "$text": "Anti-Fly 2+, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
@@ -46359,7 +46359,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "D3", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
@@ -46375,7 +46375,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "D3", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
@@ -59894,7 +59894,7 @@
           {"id": "1a39-e0b9-42cf-4fd1", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 850},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 650},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -59902,6 +59902,7 @@
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
           {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
           {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
         ],
@@ -60198,21 +60199,6 @@
                 ]
               },
               {
-                "name": "Lascannon",
-                "id": "fbbc-ad9f-e5bd-c7f9",
-                "hidden": false,
-                "import": true,
-                "targetId": "8676-2808-bf8f-a6af",
-                "type": "selectionEntry",
-                "constraints": [
-                  {"id": "dc0e-323-91fb-67d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                  {"id": "6a1e-4f47-6196-c1a3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
-                ],
-                "entryLinks": [
-                  {"name": "Weapon Modifications", "id": "00c9-c72c-fe1f-5a9f", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                ]
-              },
-              {
                 "name": "Twin heavy bolter",
                 "id": "597-fb0b-ca5a-8364",
                 "hidden": false,
@@ -60225,6 +60211,40 @@
                 ],
                 "entryLinks": [
                   {"name": "Weapon Modifications", "id": "689d-11da-f54f-7844", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Lascannon",
+                "id": "4f60-b5de-097a-7fa4",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "046a-e6b8-be8e-338a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2},
+                  {"id": "118e-1138-b6b6-09fa", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2}
+                ],
+                "entryLinks": [
+                  {"name": "Weapon Modifications", "id": "1968-4bd9-fbae-e9dd", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                ],
+                "profiles": [
+                  {
+                    "name": "Lascannon",
+                    "id": "f0e1-a2c4-1b77-2c9a",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
+                    ]
+                  }
                 ]
               }
             ],
@@ -61892,7 +61912,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "D3", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
@@ -61908,7 +61928,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "D3", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
@@ -61929,8 +61949,9 @@
                       {"name": "Weapon Modifications", "id": "1ba1-cf9b-b354-a97d", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                     ],
                     "infoLinks": [
-                      {"name": "Ignores Cover", "id": "af68-5fd3-edd7-ad24", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"},
-                      {"name": "Torrent", "id": "367f-4d9d-deea-4947", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"}
+                      {"name": "Blast", "id": "af68-5fd3-edd7-ad24", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+                      {"name": "Torrent", "id": "367f-4d9d-deea-4947", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"},
+                      {"name": "Ignores Cover", "id": "069d-206a-3a6d-200c", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"}
                     ],
                     "profiles": [
                       {
@@ -61941,12 +61962,12 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "2D6", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "D6+6", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "N/A", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Ignores Cover, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Blast 2, Ignores Cover, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -61980,7 +62001,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
@@ -61996,7 +62017,10 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "categoryLinks": [{"name": "Damage Dx Weapon", "id": "993e-1013-6bb6-5f8a", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
+                    "categoryLinks": [
+                      {"name": "Damage Dx Weapon", "id": "993e-1013-6bb6-5f8a", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"},
+                      {"name": "Melta Weapon", "id": "2f5d-1e13-707e-9051", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}
+                    ],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "3ef0-8e6f-7a38-0d08", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                     ],
@@ -62014,7 +62038,7 @@
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
                           {"name": "Keywords", "$text": "Melta 4", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
@@ -63157,7 +63181,19 @@
           {"id": "3dc5-0a75-cff1-9380", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0},
           {"id": "e48c-d050-d787-9748", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 215}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 195},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
         "entryLinks": [
           {
             "name": "Crusade",
@@ -63470,7 +63506,7 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "2D6", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "A", "$text": "D6+6", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
@@ -63486,7 +63522,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "categoryLinks": [{"name": "Damage Dx Weapon", "id": "311d-f514-5c50-3bc5", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
+                "categoryLinks": [
+                  {"name": "Damage Dx Weapon", "id": "311d-f514-5c50-3bc5", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"},
+                  {"name": "Melta Weapon", "id": "25e5-aaf9-4322-4ab7", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}
+                ],
                 "constraints": [
                   {"id": "fb2-8c77-c8ec-71df", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "7811-b8d2-6379-5765", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -63511,7 +63550,7 @@
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Melta 4, Twin-Linked", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   }
@@ -69554,7 +69593,19 @@
           {"id": "29ae-336b-ac5a-9c2b", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0},
           {"id": "399f-db52-65c9-a543", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 495}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 395},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
         "entryLinks": [
           {
             "name": "Crusade",
@@ -116850,16 +116901,31 @@
                     "field": "hidden",
                     "type": "set",
                     "value": true,
-                    "conditions": [
+                    "conditionGroups": [
                       {
-                        "childId": "63f1-e6e8-f6f6-a4f0",
-                        "childName": "Aircraft",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "ancestor",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "dbd4-63-af05-998",
+                            "childName": "Vehicle",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "ancestor",
+                            "shared": true,
+                            "type": "notInstanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "c619-2086-bbcf-69c9",
+                            "childName": "Fly",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "ancestor",
+                            "shared": true,
+                            "type": "notInstanceOf",
+                            "value": 1
+                          }
+                        ]
                       }
                     ]
                   },
@@ -116875,7 +116941,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Adeptus Astartes Aircraft unit only. This unit:\n▪ Has a [Ignores Cover]\n▪ At the end of your movement phase you can select one enemy unit within 24\" of this unit. That unit has +6\" detection range.",
+                        "$text": "Adeptus Astartes Fly Vehicle unit only. This unit:\n▪ Has [Ignores Cover]\n▪ At the end of your movement phase you can select one enemy unit within 24\" of this unit. That unit has +6\" detection range.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
