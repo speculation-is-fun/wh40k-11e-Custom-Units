@@ -5585,7 +5585,7 @@
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-              {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Blast, Melta 6", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
@@ -5614,7 +5614,7 @@
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-6", "typeId": "9ead-8a10-520-de15"},
-              {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Anti-Titanic 4+, Devastating Wounds", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
@@ -6160,7 +6160,7 @@
                       {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Anti-Infantry 2+, Blast, Ignores Cover, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Anti-Infantry 2+, Blast 2, Ignores Cover, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   }
                 ]
@@ -6570,7 +6570,7 @@
                               {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
                               {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
                               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                               {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
                               {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
@@ -6611,7 +6611,7 @@
                               {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
                               {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
                               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                               {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
                               {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
@@ -6645,7 +6645,7 @@
                               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                               {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
                               {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
                             ]
                           }
@@ -6686,7 +6686,7 @@
                               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                               {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
                               {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
                             ]
                           }
@@ -6732,9 +6732,9 @@
                           {"name": "A", "$text": "D6+6", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Blast, Heavy, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Blast 2, Heavy, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -6766,7 +6766,7 @@
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
                           {"name": "Keywords", "$text": "Anti-Fly 2+, Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
@@ -7120,7 +7120,8 @@
                 "infoLinks": [
                   {"name": "Sustained Hits", "id": "73ea-6957-4c99-d10d", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
                   {"name": "Assault", "id": "71dd-1ff6-1422-eaa0", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"},
-                  {"name": "Lance", "id": "540d-2501-1224-f724", "hidden": false, "targetId": "2ebc-abdf-8129-6c57", "type": "rule"}
+                  {"name": "Cleave", "id": "540d-2501-1224-f724", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"},
+                  {"name": "Lance", "id": "0ef6-4f15-5dbc-0bf0", "hidden": false, "targetId": "2ebc-abdf-8129-6c57", "type": "rule"}
                 ],
                 "profiles": [
                   {
@@ -7168,7 +7169,7 @@
                       {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Cleave", "typeId": "893f-9000-ccf7-648e"}
                     ]
                   }
                 ],
@@ -7586,6 +7587,7 @@
                   {"id": "b875-4b7a-26a8-ec1e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "3699-c7df-e81e-81f1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
+                "infoLinks": [{"name": "Cleave", "id": "8e61-5657-d09f-b3de", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"}],
                 "profiles": [
                   {
                     "name": "➤ Tempest warblade - strike",
@@ -7616,7 +7618,7 @@
                       {"name": "S", "$text": "9", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Cleave", "typeId": "893f-9000-ccf7-648e"}
                     ]
                   }
                 ],
@@ -8050,7 +8052,7 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "2D6", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "A", "$text": "D6+6", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "N/A", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
@@ -8090,6 +8092,7 @@
                   {"id": "5d12-df18-1113-cfde", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "f77c-f221-2d8-6042", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
+                "infoLinks": [{"name": "Cleave", "id": "4b7e-67d5-f1c7-0326", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"}],
                 "profiles": [
                   {
                     "name": "➤ Reaper chainfist - strike",
@@ -8120,7 +8123,7 @@
                       {"name": "S", "$text": "9", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Cleave", "typeId": "893f-9000-ccf7-648e"}
                     ]
                   }
                 ],
@@ -8195,6 +8198,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Melee Weapon", "id": "4440-0f48-5404-af35", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+        "infoLinks": [{"name": "Cleave", "id": "3c58-2c41-8270-159f", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"}],
         "profiles": [
           {
             "name": "➤ Thunderstrike gauntlet - strike",
@@ -8225,7 +8229,7 @@
               {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+              {"name": "Keywords", "$text": "Cleave", "typeId": "893f-9000-ccf7-648e"}
             ]
           }
         ]
@@ -8569,7 +8573,10 @@
                   {"id": "b3e0-686c-c777-edb2", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "93f1-582-b3cf-7efa", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
-                "infoLinks": [{"name": "Sustained Hits", "id": "c921-9fa-a985-6fe4", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
+                "infoLinks": [
+                  {"name": "Sustained Hits", "id": "c921-9fa-a985-6fe4", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
+                  {"name": "Cleave", "id": "94b3-c19d-a13e-a0c7", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"}
+                ],
                 "profiles": [
                   {
                     "name": "➤ Atrapos lascutter - high intensity (melee)",
@@ -8584,7 +8591,7 @@
                       {"name": "S", "$text": "14", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "4", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Cleave, Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"}
                     ]
                   },
                   {
@@ -8600,7 +8607,7 @@
                       {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "Cleave 2, Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"}
                     ]
                   },
                   {
@@ -8636,21 +8643,12 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "2D6", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "A", "$text": "D6+4", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"}
-                    ],
-                    "modifiers": [
-                      {
-                        "field": "3bb-c35f-f54-fb08",
-                        "join": "",
-                        "type": "append",
-                        "value": "+0",
-                        "conditions": [{"childId": "2801-9f1c-645d-cb3d", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
-                      }
                     ]
                   }
                 ],
@@ -8702,11 +8700,11 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "D3", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "16", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "D", "$text": "D6+3", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Blast, Devastating Wounds, Hazardous", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   },
@@ -8718,7 +8716,7 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "D3", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "16", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
@@ -11506,6 +11504,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Melee Weapon", "id": "721a-dcf2-4531-51e6", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+        "infoLinks": [{"name": "Cleave", "id": "bc9c-dd71-43a5-9d36", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"}],
         "profiles": [
           {
             "name": "➤ Bellatus reaper chainsword - strike",
@@ -11536,7 +11535,7 @@
               {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+              {"name": "Keywords", "$text": "Cleave 2", "typeId": "893f-9000-ccf7-648e"}
             ]
           }
         ]
@@ -11548,7 +11547,10 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Melee Weapon", "id": "ef9e-0692-072f-78cd", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
-        "infoLinks": [{"name": "Lance", "id": "0892-33b0-6241-15e6", "hidden": false, "targetId": "2ebc-abdf-8129-6c57", "type": "rule"}],
+        "infoLinks": [
+          {"name": "Cleave", "id": "0892-33b0-6241-15e6", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"},
+          {"name": "Lance", "id": "12da-b1f0-1c61-32fa", "hidden": false, "targetId": "2ebc-abdf-8129-6c57", "type": "rule"}
+        ],
         "profiles": [
           {
             "name": "➤ Thundershock spear - strike",
@@ -11579,7 +11581,7 @@
               {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "$text": "Lance", "typeId": "893f-9000-ccf7-648e"}
+              {"name": "Keywords", "$text": "Cleave, Lance", "typeId": "893f-9000-ccf7-648e"}
             ]
           }
         ]
