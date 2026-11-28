@@ -9723,8 +9723,8 @@
               {"name": "Range", "$text": "9\"", "typeId": "9896-9419-16a1-92fc"},
               {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "-", "typeId": "94d-8a98-cf90-183e"},
-              {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
-              {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Close-quarters, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
@@ -14214,8 +14214,8 @@
               {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
               {"name": "A", "$text": "D6", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "N/A", "typeId": "94d-8a98-cf90-183e"},
-              {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
-              {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Ignores Cover, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
@@ -14246,7 +14246,7 @@
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-              {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Melta 2", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
@@ -26474,7 +26474,7 @@
       {
         "name": "Assault Squad [Legends]",
         "id": "ca4e-47d5-a704-8e5a",
-        "hidden": false,
+        "hidden": true,
         "import": true,
         "type": "unit",
         "categoryLinks": [
@@ -26490,7 +26490,19 @@
           {"id": "0efe-0662-d8af-9100", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0},
           {"id": "0ed9-676e-19e6-bcb5", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 95}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 95},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
         "entryLinks": [
           {
             "name": "Crusade",
@@ -27247,7 +27259,7 @@
       {
         "name": "Assault Squad with Jump Packs [Legends]",
         "id": "bfe7-b726-9158-d5ad",
-        "hidden": false,
+        "hidden": true,
         "import": true,
         "type": "unit",
         "categoryLinks": [
@@ -44514,6 +44526,18 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Storm bolter",
+            "id": "275f-3f9d-615e-90ed",
+            "hidden": false,
+            "import": true,
+            "targetId": "eb61-5cd0-5242-74cc",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "eda8-eb14-3918-bdc7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+              {"id": "4f10-ddc3-6310-b31d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+            ]
           }
         ],
         "infoLinks": [
@@ -72500,7 +72524,7 @@
               {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
               {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
               {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
-              {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
               {"name": "Keywords", "$text": "Twin-linked", "typeId": "893f-9000-ccf7-648e"}
@@ -113906,6 +113930,1538 @@
                   {"id": "1717-c102-67fb-472e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "entryLinks": [{"name": "Weapon Upgrades", "id": "0afc-7ace-22a4-5b46", "hidden": false, "import": true, "targetId": "8cf2-a48c-58d2-cb4e", "type": "selectionEntryGroup"}]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Assault Squad [Custom Units]",
+        "id": "a152-f7ac-daeb-50c5",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Infantry", "id": "8df9-848e-225c-79a1", "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Grenades", "id": "46b5-1c5f-6874-f509", "primary": false, "targetId": "5a61-81ac-eb7c-a87e"},
+          {"name": "Imperium", "id": "5ffe-add1-cd1c-5484", "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
+          {"name": "Assault Squad", "id": "0b20-8b05-e74a-5067", "primary": false, "targetId": "ebce-cb56-76a4-afe1"},
+          {"name": "Faction: Adeptus Astartes", "id": "51c4-90ff-e374-edb0", "primary": false, "targetId": "6e7-40c-58d9-e402"},
+          {"name": "Battleline", "id": "71eb-8bf4-548d-5788", "hidden": false, "primary": true, "targetId": "e338-111e-d0c6-b687"}
+        ],
+        "constraints": [
+          {"id": "5ba4-bd5c-a83c-00c8", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 3},
+          {"id": "3085-7198-a43b-5c43", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 0},
+          {"id": "84ca-2d1b-b797-207f", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0},
+          {"id": "0b76-e212-8f14-cada", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 6}
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Crusade",
+            "id": "58c6-6aa3-676b-8dbd",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "9a99-f13c-a667-e698",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {"name": "Combat Doctrines", "id": "8cdb-19bd-eb38-1f46", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
+          {"name": "Templar Vows", "id": "397d-eb16-4c87-13b6", "hidden": false, "targetId": "f26c-4b28-aaea-40cf", "type": "rule"}
+        ],
+        "modifierGroups": [
+          {
+            "comment": "Crusade modifiers",
+            "type": "and",
+            "modifiers": [
+              {
+                "field": "5ba4-bd5c-a83c-00c8",
+                "type": "set",
+                "value": 6,
+                "conditions": [{"childId": "1511-18fe-f51e-7b9d", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+              },
+              {
+                "field": "3085-7198-a43b-5c43",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "d1a5-4297-168b-11cd",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "self",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "84ca-2d1b-b797-207f",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "d1a5-4297-168b-11cd",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "self",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Battle-ready)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 5},
+                      {
+                        "childId": "cac3-71d1-ea4b-795d",
+                        "field": "forces",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Blooded)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 5},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 15}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Battle-hardened)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 15},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 30}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Heroic)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 30},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 50}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Legendary)",
+                "conditions": [{"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 50}]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 180,
+            "conditions": [
+              {
+                "id": "d184-2e3b-2e4f-ad7b",
+                "childId": "e702-d8eb-4f18-38e1",
+                "field": "selections",
+                "scope": "a152-f7ac-daeb-50c5",
+                "shared": true,
+                "type": "atLeast",
+                "value": 6
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "id": "4934-eeba-b99d-531a",
+                "childId": "9d3b-38d9-2d95-fac7",
+                "childName": "Show Custom Units",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "0b76-e212-8f14-cada",
+            "type": "set",
+            "value": 4,
+            "conditions": [
+              {
+                "childId": "d62d-db22-4893-4bc0",
+                "childName": "1. Incursion (1000 Point limit)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Chainsword Doctrines",
+            "id": "292a-7297-6018-a15d",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time this unit is selected to fight, select one of the following abilities to apply to all Astartes chainswords equipped by models in this unit until the end of the phase: \n\n■ [SUSTAINED HITS 1]\n■ [LETHAL HITS]\n■ [LANCE]",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Assault Marines",
+            "id": "e702-d8eb-4f18-38e1",
+            "defaultSelectionEntryId": "da46-4e78-bf9a-6eac",
+            "hidden": false,
+            "sortIndex": 2,
+            "constraints": [
+              {"id": "f1ab-91ae-37f3-cef4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 5},
+              {"id": "7c48-aee3-bca7-312d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Assault Sergeant",
+                "id": "9b5a-9096-9add-4950",
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "constraints": [
+                  {"id": "dec7-4ab4-db1f-1631", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "6b25-08d2-edff-c3ef", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Terminator Honours upgrade",
+                    "id": "5bc2-559b-f9db-d198",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "e7f9-66f5-9b9e-c587",
+                    "type": "selectionEntry"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Assault Sergeant",
+                    "id": "5905-741d-7965-7e4e",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                      {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                      {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                      {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Pistol Option",
+                    "id": "fd64-5cd0-ddd6-d3ef",
+                    "defaultSelectionEntryId": "ad8a-8104-dc08-4f0e",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "25bd-f1e6-bd68-31ee", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "03b7-5f62-754a-6ab4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Bolt pistol",
+                        "id": "5640-0966-b5e8-8c36",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "18b0-8c2-173f-5",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "1f08-da58-9a20-4e25", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Grav-pistol",
+                        "id": "c4e4-7107-5fac-e209",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1f74-a1b-2835-ccdd",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "48a4-ee7f-a18a-0993", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Plasma pistol",
+                        "id": "4a2e-dbc0-0f61-ab1d",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "25c2-104f-fa0c-809e",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "e528-0902-500a-3bc9", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Inferno Pistol",
+                        "id": "0259-c631-1333-4fd3",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "d8bf-e17f-d6fa-b7e8",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "410d-c8f4-1c02-b46c", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Hand flamer",
+                        "id": "bdc4-0965-e13c-7387",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "9dc6-6ad8-818e-db2e",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "6211-a0db-6f34-b0b9", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {"name": "Neo-volkite Pistol", "id": "de2b-2254-7b1b-148a", "hidden": false, "import": true, "targetId": "7644-d9c7-8e85-f953", "type": "selectionEntry"}
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "25bd-f1e6-bd68-31ee",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [
+                          {
+                            "id": "0123-7e8c-cb63-627f",
+                            "childId": "12dc-fcb6-2ac2-7354",
+                            "field": "selections",
+                            "scope": "9b5a-9096-9add-4950",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      },
+                      {
+                        "field": "03b7-5f62-754a-6ab4",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [
+                          {
+                            "id": "3bb2-9842-b80c-3df5",
+                            "childId": "12dc-fcb6-2ac2-7354",
+                            "field": "selections",
+                            "scope": "9b5a-9096-9add-4950",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Melee Option",
+                    "id": "fab7-90a6-3807-6593",
+                    "defaultSelectionEntryId": "1383-101b-7642-c011",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "42f0-ba3b-0597-51e5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "33d2-3e2e-3513-e990", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Eviscerator",
+                        "id": "e3ab-2bf2-4d92-9381",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "515e-8dca-b455-dc02",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "72f3-52b9-5178-4484", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "060d-b568-2cfb-9556", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "72f3-52b9-5178-4484",
+                            "type": "set",
+                            "value": 0,
+                            "conditions": [
+                              {
+                                "id": "934a-a54d-be7e-a9e0",
+                                "childId": "8f8b-d871-8864-a5ea",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Power fist",
+                        "id": "3177-6af8-1a77-6021",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "f8d8-7e77-4b71-faac",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "afc7-794c-e064-9807", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Thunder Hammer",
+                        "id": "f7b3-8f07-1994-5ed3",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "4913-96d4-2b1f-2c21",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "1b27-4bbe-9225-5aec", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Power weapon",
+                        "id": "acae-2cb8-4b5b-d01c",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "50dd-3e76-d993-4d1a",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "e301-6518-feeb-3f1c", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Chainsword",
+                        "id": "3660-8223-8bf7-6af7",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "efcd-180-d07-b4d6",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "6935-2312-872d-7542", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "42f0-ba3b-0597-51e5",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [
+                          {
+                            "id": "8fbd-1a9a-cb9c-4bd3",
+                            "childId": "12dc-fcb6-2ac2-7354",
+                            "field": "selections",
+                            "scope": "9b5a-9096-9add-4950",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      },
+                      {
+                        "field": "33d2-3e2e-3513-e990",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [
+                          {
+                            "id": "dade-6d48-f0a5-20b5",
+                            "childId": "12dc-fcb6-2ac2-7354",
+                            "field": "selections",
+                            "scope": "9b5a-9096-9add-4950",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Options",
+                    "id": "c563-7f4f-ddf1-1e5b",
+                    "hidden": false,
+                    "constraints": [{"id": "199a-47e2-8749-20c4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "entryLinks": [
+                      {
+                        "name": "Twin lightning claws",
+                        "id": "f1b2-e389-359b-e4c9",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "12dc-fcb6-2ac2-7354",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "6cb2-63d6-1d9a-537c", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      }
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Astartes Shield",
+                        "id": "97ed-68bf-f9d8-0395",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "profiles": [
+                          {
+                            "name": "Astartes Shield",
+                            "id": "2564-dc30-a1c2-3677",
+                            "hidden": false,
+                            "typeId": "9cc3-6d83-4dd3-9b64",
+                            "typeName": "Abilities",
+                            "characteristics": [{"name": "Description", "$text": "The bearer has a 4+ invulnerable save.", "typeId": "9b8f-694b-e5e-b573"}]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Assault Marine w/ Eviscerator",
+                "id": "8f8b-d871-8864-a5ea",
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "constraints": [{"id": "75dc-e88f-2145-bd92", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "entryLinks": [
+                  {
+                    "name": "Eviscerator",
+                    "id": "43e8-543a-7df6-2cb7",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "515e-8dca-b455-dc02",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "09bc-2c60-b0b7-7d88", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "911c-29fa-073b-861e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "75dc-e88f-2145-bd92",
+                    "type": "increment",
+                    "value": 1,
+                    "conditions": [
+                      {
+                        "id": "629f-672e-6b36-cfcf",
+                        "childId": "e702-d8eb-4f18-38e1",
+                        "field": "selections",
+                        "scope": "a152-f7ac-daeb-50c5",
+                        "shared": true,
+                        "type": "equalTo",
+                        "value": 10
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Assault Squad",
+                    "id": "afc7-c752-ff8e-351f",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                      {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                      {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                      {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Pistol Option",
+                    "id": "1a75-4774-fe60-36d2",
+                    "defaultSelectionEntryId": "6cfc-4a4c-8040-c830",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "cc0c-6e60-3132-dfb4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "111d-95ad-4be5-5c3e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Bolt pistol", "id": "d054-650b-ba25-ef18", "hidden": false, "import": true, "targetId": "18b0-8c2-173f-5", "type": "selectionEntry"},
+                      {"name": "Plasma pistol", "id": "8393-08eb-6b26-6a76", "hidden": false, "import": true, "targetId": "25c2-104f-fa0c-809e", "type": "selectionEntry"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Assault Marine w/ Special Weapon",
+                "id": "a7c3-7ea0-d685-3aec",
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "constraints": [{"id": "ab73-2d53-25d4-dff1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                "profiles": [
+                  {
+                    "name": "Assault Squad",
+                    "id": "67de-1331-011a-0327",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                      {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                      {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                      {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Weapon Option",
+                    "id": "4b73-dd1d-e51c-ef4f",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "5717-ea99-72af-cfea", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "c24f-fca4-071f-7a45", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Flamer", "id": "f49b-4f7d-4278-a80c", "hidden": false, "import": true, "targetId": "469c-6259-59a5-64c1", "type": "selectionEntry"},
+                      {"name": "Plasma gun", "id": "64b2-176d-45c9-d49d", "hidden": false, "import": true, "targetId": "4f0e-770d-bae4-bfc3", "type": "selectionEntry"},
+                      {"name": "Meltagun", "id": "86d4-cf28-d9d3-7228", "hidden": false, "import": true, "targetId": "958-24c7-8843-459f", "type": "selectionEntry"},
+                      {"name": "Volkite Blaster", "id": "a75f-a687-e280-dd0c", "hidden": false, "import": true, "targetId": "c5fa-2e02-6ab4-2df4", "type": "selectionEntry"}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Plasma Pistol & Astartes Chainsword",
+                        "id": "920b-d416-82a7-be78",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "entryLinks": [
+                          {
+                            "name": "Plasma pistol",
+                            "id": "b626-2666-298f-bbee",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "25c2-104f-fa0c-809e",
+                            "type": "selectionEntry",
+                            "constraints": [
+                              {"id": "7306-dc62-beea-5744", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                              {"id": "ff0d-e5af-e261-3413", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                            ]
+                          },
+                          {
+                            "name": "Chainsword",
+                            "id": "e298-5b7f-01d4-9ea5",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "efcd-180-d07-b4d6",
+                            "type": "selectionEntry",
+                            "constraints": [
+                              {"id": "714c-697c-ea52-e696", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                              {"id": "4925-bfba-aebb-e6ee", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Assault Marine",
+                "id": "e75c-fc11-2d8c-3d87",
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "entryLinks": [
+                  {
+                    "name": "Chainsword",
+                    "id": "3f4d-d4dc-6b05-b51b",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "efcd-180-d07-b4d6",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "4a7d-6fe6-0074-19a8", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "ea4d-478a-adde-b23c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Bolt pistol",
+                    "id": "f20e-1b30-e030-9858",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "18b0-8c2-173f-5",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "1a31-5eec-2675-2ebe", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "99c3-80be-015a-0966", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Assault Squad",
+                    "id": "4a45-9d55-3770-3585",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                      {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                      {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                      {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Assault Squad with Jump Packs [Custom Units]",
+        "id": "831f-e1ff-f15f-eb5c",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Infantry", "id": "f9ac-febb-f6e3-9a89", "primary": true, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Grenades", "id": "5b2f-d895-3ba0-a0f3", "primary": false, "targetId": "5a61-81ac-eb7c-a87e"},
+          {"name": "Imperium", "id": "d54c-d1ef-f726-7c53", "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
+          {"name": "Faction: Adeptus Astartes", "id": "78cf-04d3-b36e-7f89", "primary": false, "targetId": "6e7-40c-58d9-e402"},
+          {"name": "Assault Squad with Jump Packs", "id": "9b2b-cf66-71f7-2edb", "primary": false, "targetId": "21e8-92f1-9d9a-8c49"},
+          {"name": "Jump Pack", "id": "1689-48e7-1cb5-e2cc", "primary": false, "targetId": "dda2-bb0a-215e-ad9c"},
+          {"name": "Fly", "id": "ee65-e190-9699-0a20", "primary": false, "targetId": "c619-2086-bbcf-69c9"}
+        ],
+        "constraints": [
+          {"id": "f197-1c1c-c064-6489", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 3},
+          {"id": "6610-f8da-b4c6-9b74", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 0},
+          {"id": "4a17-1a12-20c2-5afd", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0},
+          {"id": "2be2-6878-ec47-4e2e", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 110},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Crusade",
+            "id": "63b6-b144-d236-1bac",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "9a99-f13c-a667-e698",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {"name": "Deep Strike", "id": "0d03-dd57-317f-6737", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {"name": "Combat Doctrines", "id": "84d5-fa0b-f1a6-1079", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
+          {"name": "Templar Vows", "id": "4c40-e692-ba7e-37ae", "hidden": false, "targetId": "f26c-4b28-aaea-40cf", "type": "rule"}
+        ],
+        "modifierGroups": [
+          {
+            "comment": "Crusade modifiers",
+            "type": "and",
+            "modifiers": [
+              {
+                "field": "f197-1c1c-c064-6489",
+                "type": "set",
+                "value": 6,
+                "conditions": [{"childId": "1511-18fe-f51e-7b9d", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+              },
+              {
+                "field": "6610-f8da-b4c6-9b74",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "d1a5-4297-168b-11cd",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "self",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "4a17-1a12-20c2-5afd",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "d1a5-4297-168b-11cd",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "self",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Battle-ready)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 5},
+                      {
+                        "childId": "cac3-71d1-ea4b-795d",
+                        "field": "forces",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Blooded)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 5},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 15}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Battle-hardened)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 15},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 30}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Heroic)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 30},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 50}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Legendary)",
+                "conditions": [{"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 50}]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 230,
+            "conditions": [
+              {
+                "id": "26d3-eb70-5481-e5f7",
+                "childId": "77c3-0565-dbca-063c",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "831f-e1ff-f15f-eb5c",
+                "shared": true,
+                "type": "atLeast",
+                "value": 6
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "id": "1854-d9a6-6a51-b907",
+                "childId": "9d3b-38d9-2d95-fac7",
+                "childName": "Show Custom Units",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "2be2-6878-ec47-4e2e",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "d62d-db22-4893-4bc0",
+                "childName": "1. Incursion (1000 Point limit)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Hammer of Wrath",
+            "id": "a005-fcb6-1735-b979",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time this unit ends a Charge move, select one enemy unit within Engagement Range of it and roll one D6 for each model in this unit: for each 4+, that enemy unit suffers 1 mortal wound.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Assault Marines with Jump Packs",
+            "id": "77c3-0565-dbca-063c",
+            "defaultSelectionEntryId": "da46-4e78-bf9a-6eac",
+            "hidden": false,
+            "sortIndex": 2,
+            "constraints": [
+              {"id": "99d1-02ef-0fea-a45a", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 5},
+              {"id": "7c45-0ff7-77ad-db0d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Assault Sergeant with Jump Pack",
+                "id": "0804-7abb-9685-9978",
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "constraints": [
+                  {"id": "0fa4-e2dc-5362-8668", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d1c9-a0f1-7785-8325", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Terminator Honours upgrade",
+                    "id": "3e25-274f-fe24-8aea",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "e7f9-66f5-9b9e-c587",
+                    "type": "selectionEntry"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Assault Sergeant with Jump Pack",
+                    "id": "9e1d-b4d4-993b-eec0",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                      {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                      {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                      {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Pistol Option",
+                    "id": "e71f-3906-f27e-e7c1",
+                    "defaultSelectionEntryId": "ad8a-8104-dc08-4f0e",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "fecd-c4c5-3e0f-efee", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "f19a-411e-0611-b72f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Bolt pistol",
+                        "id": "0a5d-640a-9231-b6de",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "18b0-8c2-173f-5",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "c753-dec5-38c2-65cf", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Grav-pistol",
+                        "id": "d541-2a60-ac49-f866",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "1f74-a1b-2835-ccdd",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "9817-8b2e-72da-d3f3", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Plasma pistol",
+                        "id": "ba73-104f-e837-7c3a",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "25c2-104f-fa0c-809e",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "886c-f5c8-64c7-3a68", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Inferno Pistol",
+                        "id": "6068-37da-355a-1087",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "d8bf-e17f-d6fa-b7e8",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "bb41-f36c-b84d-ec2e", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Hand flamer",
+                        "id": "511f-fe92-41d9-34a5",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "9dc6-6ad8-818e-db2e",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "cc17-ffcd-6079-2bad", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {"name": "Neo-volkite Pistol", "id": "1ee4-2caf-a2f8-ac9f", "hidden": false, "import": true, "targetId": "7644-d9c7-8e85-f953", "type": "selectionEntry"}
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "fecd-c4c5-3e0f-efee",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [
+                          {
+                            "id": "8735-c1ab-2f2b-a081",
+                            "childId": "12dc-fcb6-2ac2-7354",
+                            "field": "selections",
+                            "scope": "0804-7abb-9685-9978",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      },
+                      {
+                        "field": "f19a-411e-0611-b72f",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [
+                          {
+                            "id": "701c-ae39-a7ea-7b61",
+                            "childId": "12dc-fcb6-2ac2-7354",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "0804-7abb-9685-9978",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Melee Option",
+                    "id": "ef2c-012c-bbe9-d504",
+                    "defaultSelectionEntryId": "840b-79ea-cca8-4c37",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "064e-41b4-6db1-0f84", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "ce1f-ff8a-497a-1744", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Eviscerator",
+                        "id": "d618-70c6-d3ed-6847",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "515e-8dca-b455-dc02",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "d4c6-f7e0-3e0f-5973", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "6a9b-5761-41e0-cece", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "d4c6-f7e0-3e0f-5973",
+                            "type": "set",
+                            "value": 0,
+                            "conditions": [
+                              {
+                                "id": "f8b2-ee7e-7f88-854f",
+                                "childId": "50c2-3ed4-ef56-6fac",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Power fist",
+                        "id": "e390-e251-4054-6f09",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "f8d8-7e77-4b71-faac",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "c1ca-ee7d-6ba0-b392", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Thunder Hammer",
+                        "id": "452f-903a-9312-705e",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "4913-96d4-2b1f-2c21",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "b800-1fb6-8275-04a1", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Power weapon",
+                        "id": "9fff-bd30-1f0f-5630",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "50dd-3e76-d993-4d1a",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "7aae-4354-01f4-5bf7", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Chainsword",
+                        "id": "1f7f-34be-b391-4b7e",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "efcd-180-d07-b4d6",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "f5d3-067b-43de-dac1", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "064e-41b4-6db1-0f84",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [
+                          {
+                            "id": "221d-6cb1-e00d-8711",
+                            "childId": "12dc-fcb6-2ac2-7354",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "0804-7abb-9685-9978",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      },
+                      {
+                        "field": "ce1f-ff8a-497a-1744",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [
+                          {
+                            "id": "f4b4-2372-f651-cdac",
+                            "childId": "12dc-fcb6-2ac2-7354",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "0804-7abb-9685-9978",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Options",
+                    "id": "f12f-be87-ab8b-6e97",
+                    "hidden": false,
+                    "constraints": [{"id": "5f0d-c39d-1809-dcc9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "entryLinks": [
+                      {
+                        "name": "Twin lightning claws",
+                        "id": "711a-5ba3-c942-76e3",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "12dc-fcb6-2ac2-7354",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "777a-1748-ed1a-0436", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      }
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Astartes Shield",
+                        "id": "ecdf-00a8-779e-fb85",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "profiles": [
+                          {
+                            "name": "Astartes Shield",
+                            "id": "28e2-3980-d607-4354",
+                            "hidden": false,
+                            "typeId": "9cc3-6d83-4dd3-9b64",
+                            "typeName": "Abilities",
+                            "characteristics": [{"name": "Description", "$text": "The bearer has a 4+ invulnerable save.", "typeId": "9b8f-694b-e5e-b573"}]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Assault Marine with Jump Pack w/ Eviscerator",
+                "id": "d113-cd0c-e50b-8d05",
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "constraints": [{"id": "f5a8-42ee-10b9-2f21", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "entryLinks": [
+                  {
+                    "name": "Eviscerator",
+                    "id": "9afa-d7f5-b701-f961",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "515e-8dca-b455-dc02",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "0af0-e368-dd14-e9e5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "69f8-e28c-9e9e-75e1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f5a8-42ee-10b9-2f21",
+                    "type": "increment",
+                    "value": 1,
+                    "conditions": [
+                      {
+                        "id": "1527-0566-f5d6-7ad6",
+                        "childId": "model",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "831f-e1ff-f15f-eb5c",
+                        "shared": true,
+                        "type": "equalTo",
+                        "value": 10
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Assault Squad with Jump Packs",
+                    "id": "936a-cacf-0464-d027",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                      {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                      {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                      {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Pistol Option",
+                    "id": "f59f-dcfb-d2a7-668a",
+                    "defaultSelectionEntryId": "6cfc-4a4c-8040-c830",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "a99f-cd98-1edf-1ff4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "36d8-4f75-aa4e-669a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Bolt pistol", "id": "09f7-116a-db9a-c5a5", "hidden": false, "import": true, "targetId": "18b0-8c2-173f-5", "type": "selectionEntry"},
+                      {"name": "Plasma pistol", "id": "198c-8445-655f-7141", "hidden": false, "import": true, "targetId": "25c2-104f-fa0c-809e", "type": "selectionEntry"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Assault Marine with Jump Pack w/ Special Weapon",
+                "id": "f74b-30ce-19a3-e619",
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "constraints": [{"id": "18ee-79b3-7621-3c15", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                "profiles": [
+                  {
+                    "name": "Assault Squad with Jump Packs",
+                    "id": "b01b-9e6f-f34c-37f3",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                      {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                      {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                      {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Weapon Option",
+                    "id": "cf20-6b85-dbc1-7bac",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "c4fb-e175-fe61-8e9b", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "979f-2967-2a0d-7f68", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Flamer", "id": "c3dc-e35f-83a8-0877", "hidden": false, "import": true, "targetId": "469c-6259-59a5-64c1", "type": "selectionEntry"},
+                      {"name": "Plasma gun", "id": "2a71-53cd-5010-0075", "hidden": false, "import": true, "targetId": "4f0e-770d-bae4-bfc3", "type": "selectionEntry"},
+                      {"name": "Meltagun", "id": "1efd-dbac-95e1-9c12", "hidden": false, "import": true, "targetId": "958-24c7-8843-459f", "type": "selectionEntry"},
+                      {"name": "Volkite Blaster", "id": "8083-ee3d-c873-0eb6", "hidden": false, "import": true, "targetId": "c5fa-2e02-6ab4-2df4", "type": "selectionEntry"}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Plasma Pistol & Astartes Chainsword",
+                        "id": "fd38-10de-58e8-ee3d",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "entryLinks": [
+                          {
+                            "name": "Plasma pistol",
+                            "id": "9203-0436-2f78-5f5c",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "25c2-104f-fa0c-809e",
+                            "type": "selectionEntry",
+                            "constraints": [
+                              {"id": "0424-154b-fe8b-32b7", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                              {"id": "b950-fbbe-9d31-72d8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                            ]
+                          },
+                          {
+                            "name": "Chainsword",
+                            "id": "50bb-a6ee-6f77-f5b4",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "efcd-180-d07-b4d6",
+                            "type": "selectionEntry",
+                            "constraints": [
+                              {"id": "fcb0-008f-b57a-038e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                              {"id": "0f01-211e-a3a7-dc36", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Assault Marine with Jump Pack",
+                "id": "3be3-0418-9783-a7fc",
+                "defaultAmount": 4,
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "entryLinks": [
+                  {
+                    "name": "Chainsword",
+                    "id": "5689-7606-5e01-ef56",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "efcd-180-d07-b4d6",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "8e7a-55d0-e39e-8875", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "2d8c-0ddd-8f7c-add2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  },
+                  {
+                    "name": "Bolt pistol",
+                    "id": "b411-82a8-8899-77c3",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "18b0-8c2-173f-5",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "fcbf-ec48-a0fa-1e82", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "cb2b-50f8-3a8d-78e2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Assault Squad with Jump Packs",
+                    "id": "0eda-ddcd-3154-826b",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                      {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                      {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                      {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+                    ]
+                  }
+                ]
               }
             ]
           }
