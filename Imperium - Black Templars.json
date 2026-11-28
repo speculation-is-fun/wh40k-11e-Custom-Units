@@ -82,7 +82,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Centurion Retribution Squad [Legends] [Custom Units]",
+        "name": "Centurion Retribution Squad [Custom Units]",
         "id": "0663-08eb-ca19-bff1",
         "hidden": false,
         "import": true,
@@ -11960,6 +11960,7 @@
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
           {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
           {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
         ],
@@ -12210,7 +12211,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Intercessor Sergeant",
+                    "name": "Templar Brethren Sergeant",
                     "id": "5655-0fc4-3751-2aed",
                     "hidden": false,
                     "typeId": "c547-1836-d8a-ff4f",
@@ -12219,7 +12220,7 @@
                       {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
                       {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
                       {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
-                      {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
                       {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
@@ -12431,7 +12432,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Intercessor Squad",
+                    "name": "Templar Brethren",
                     "id": "f508-a7b2-181c-5a72",
                     "hidden": false,
                     "typeId": "c547-1836-d8a-ff4f",
@@ -12440,7 +12441,7 @@
                       {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
                       {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
                       {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
-                      {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
                       {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
@@ -12512,7 +12513,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Intercessor Squad",
+                    "name": "Templar Brethren",
                     "id": "77ba-9727-830b-5e11",
                     "hidden": false,
                     "typeId": "c547-1836-d8a-ff4f",
@@ -12521,7 +12522,7 @@
                       {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
                       {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
                       {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
-                      {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
                       {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
