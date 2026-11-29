@@ -6723,6 +6723,22 @@
         "import": true,
         "targetId": "831f-e1ff-f15f-eb5c",
         "type": "selectionEntry"
+      },
+      {
+        "name": "Stone Falcon Gunship [Custom Units]",
+        "id": "e525-5980-37c8-30e1",
+        "hidden": false,
+        "import": true,
+        "targetId": "cb03-92fe-5621-4d7c",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Lightning Falcon Gunship [Custom Units]",
+        "id": "d4fd-8efe-a28a-9059",
+        "hidden": false,
+        "import": true,
+        "targetId": "fe84-1c89-8ff4-f59d",
+        "type": "selectionEntry"
       }
     ],
     "infoLinks": [
