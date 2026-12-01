@@ -9360,7 +9360,15 @@
           {"name": "Hover", "id": "8734-cf-7c0f-8c36", "hidden": false, "targetId": "eec5-5f54-9c03-c305", "type": "rule"},
           {"name": "Combat Doctrines", "id": "2288-f524-a2f2-6eff", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
           {"name": "Assault Ramp", "id": "1bd4-53d1-79e9-6247", "hidden": false, "targetId": "b1c6-8391-4b18-5d57", "type": "profile"},
-          {"name": "Deep Strike", "id": "34a1-234e-78cc-a682", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
+          {"name": "Deep Strike", "id": "34a1-234e-78cc-a682", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {
+            "name": "Firing Deck",
+            "id": "6ac3-5d1c-3a11-15fd",
+            "hidden": false,
+            "targetId": "13b2-6518-dab3-7ea1",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "5"}]
+          }
         ],
         "modifiers": [
           {

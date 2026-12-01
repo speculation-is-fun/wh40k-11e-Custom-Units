@@ -95758,9 +95758,9 @@
                         "id": "7d38-713e-dcd5-760a",
                         "hidden": false,
                         "import": true,
-                        "targetId": "1c19-102c-9058-c35d",
+                        "targetId": "2752-6861-666a-b6b6",
                         "type": "selectionEntry",
-                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
                       },
                       {
                         "name": "Multi-melta",
@@ -96282,11 +96282,11 @@
                     ]
                   },
                   {
-                    "name": "Stalker-pattern boltgun",
+                    "name": "Kraken Bolter",
                     "id": "fe34-bf62-6759-f69f",
                     "hidden": false,
                     "import": true,
-                    "targetId": "c5b3-535d-4e49-4c05",
+                    "targetId": "93a0-ac79-8f6d-9e1a",
                     "type": "selectionEntry",
                     "categoryLinks": [{"name": "Bolt Weapon", "id": "01d1-3ef4-feda-db6a", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "constraints": [
@@ -96295,11 +96295,11 @@
                     ]
                   },
                   {
-                    "name": "Ceramite Fists",
+                    "name": "Power Dagger",
                     "id": "ffe9-ab70-c16a-a2cb",
                     "hidden": false,
                     "import": true,
-                    "targetId": "3a9a-05a5-41e6-7e70",
+                    "targetId": "86ee-de2b-9b29-be9e",
                     "type": "selectionEntry",
                     "constraints": [
                       {"id": "308a-8a3a-26b8-7e28", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -96347,11 +96347,11 @@
                     "type": "selectionEntry"
                   },
                   {
-                    "name": "Stalker-pattern boltgun",
+                    "name": "Kraken Bolter",
                     "id": "302b-dab2-0211-eec9",
                     "hidden": false,
                     "import": true,
-                    "targetId": "c5b3-535d-4e49-4c05",
+                    "targetId": "93a0-ac79-8f6d-9e1a",
                     "type": "selectionEntry",
                     "categoryLinks": [{"name": "Bolt Weapon", "id": "0601-c9b4-3a5e-8e6b", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "constraints": [
@@ -96563,11 +96563,11 @@
                     ]
                   },
                   {
-                    "name": "Ceramite Fists",
+                    "name": "Power Dagger",
                     "id": "e87d-048b-4b91-deda",
                     "hidden": false,
                     "import": true,
-                    "targetId": "3a9a-05a5-41e6-7e70",
+                    "targetId": "86ee-de2b-9b29-be9e",
                     "type": "selectionEntry",
                     "constraints": [
                       {"id": "00a5-1bdd-2c30-2962", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -96657,7 +96657,7 @@
                         "id": "3238-9a88-c205-fa2d",
                         "hidden": false,
                         "import": true,
-                        "targetId": "1c19-102c-9058-c35d",
+                        "targetId": "2752-6861-666a-b6b6",
                         "type": "selectionEntry",
                         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
                       },
@@ -115874,6 +115874,109 @@
                   }
                 ]
               }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Power Dagger",
+        "id": "86ee-de2b-9b29-be9e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Melee Weapon", "id": "63e6-b1af-63ac-bb58", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"},
+          {"name": "Power Weapon", "id": "a358-114f-13a9-cb2e", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}
+        ],
+        "infoLinks": [{"name": "Precision", "id": "632b-4a82-44cc-4f38", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Power Dagger",
+            "id": "1909-9c80-f344-dbd6",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+              {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
+              {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+              {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kraken Bolter",
+        "id": "93a0-ac79-8f6d-9e1a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Bolt Weapon", "id": "4201-72ae-af20-c3f1", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
+        "infoLinks": [
+          {"name": "Precision", "id": "1f88-2a9d-6422-9fa5", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
+          {"name": "Heavy", "id": "e28a-984b-faa5-5e47", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Kraken Bolter",
+            "id": "3bfc-88d9-95a0-11df",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "30\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Heavy, Precision", "typeId": "7f1b-8591-2fcf-d01c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Missile Launcher",
+        "id": "2752-6861-666a-b6b6",
+        "comment": "Good",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Blast", "id": "8192-6973-0ced-c32d", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "➤ Missile Launcher - Frag",
+            "id": "88dd-611b-9b03-8926",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Blast 2", "typeId": "7f1b-8591-2fcf-d01c"}
+            ]
+          },
+          {
+            "name": "➤ Missile Launcher - Krak",
+            "id": "697c-25e4-50a0-fa75",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
         ]
