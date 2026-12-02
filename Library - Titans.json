@@ -3409,8 +3409,8 @@
                 "id": "9d8d-bbca-1012-9c93",
                 "hidden": false,
                 "constraints": [
-                  {"id": "1052-019f-6846-b3cf", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
-                  {"id": "d754-0472-dc84-b564", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                  {"id": "1052-019f-6846-b3cf", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2},
+                  {"id": "d754-0472-dc84-b564", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                 ],
                 "selectionEntries": [
                   {
