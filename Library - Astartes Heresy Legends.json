@@ -3038,7 +3038,8 @@
                         "targetId": "f9da-852a-d7f0-92e9",
                         "type": "selectionEntryGroup"
                       }
-                    ]
+                    ],
+                    "modifiers": [{"affects": "ac6f-47d-9903-9037", "field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}]
                   },
                   {
                     "name": "Twin heavy flamer",
@@ -3114,6 +3115,7 @@
                       }
                     ],
                     "infoLinks": [{"name": "Twin-linked", "id": "b6f0-7fa5-42ec-d4ec", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
+                    "modifiers": [{"affects": "9f7e-9f17-a4f6-6ca3", "field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
                     "profiles": [
                       {
                         "name": "Anvilus autocannon battery",
@@ -3613,7 +3615,8 @@
                         "targetId": "f9da-852a-d7f0-92e9",
                         "type": "selectionEntryGroup"
                       }
-                    ]
+                    ],
+                    "modifiers": [{"affects": "31ca-7f03-a7b2-443c", "field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}]
                   },
                   {
                     "name": "Twin heavy bolter",
@@ -3646,7 +3649,8 @@
                         "targetId": "f9da-852a-d7f0-92e9",
                         "type": "selectionEntryGroup"
                       }
-                    ]
+                    ],
+                    "modifiers": [{"affects": "f1a6-b394-5bc5-a3cb", "field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}]
                   },
                   {
                     "name": "Twin lascannon",
@@ -3908,6 +3912,7 @@
                       }
                     ],
                     "infoLinks": [{"name": "Devastating Wounds", "id": "5873-e5f-cdbd-792d", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
+                    "modifiers": [{"affects": "9a59-36d-319-123c", "field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
                     "profiles": [
                       {
                         "name": "Kheres assault cannon",
@@ -4195,6 +4200,7 @@
                       }
                     ],
                     "infoLinks": [{"name": "Rapid Fire", "id": "f75c-6b85-cff2-8bdf", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}],
+                    "modifiers": [{"affects": "7eac-8778-74b6-8c60", "field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
                     "profiles": [
                       {
                         "name": "Combi-bolter",
@@ -16039,6 +16045,7 @@
                       }
                     ],
                     "infoLinks": [{"name": "Twin-linked", "id": "b3a7-2c17-7447-ea69", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
+                    "modifiers": [{"affects": "5c7d-edc6-49be-d0f7", "field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
                     "profiles": [
                       {
                         "name": "Storm cannon",
@@ -16169,6 +16176,7 @@
                             "type": "selectionEntryGroup"
                           }
                         ],
+                        "infoLinks": [{"name": "Cleave", "id": "21e7-b3cd-6097-e3e8", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"}],
                         "profiles": [
                           {
                             "name": "Leviathan siege claw",
@@ -16183,7 +16191,7 @@
                               {"name": "S", "$text": "12", "typeId": "ab33-d393-96ce-ccba"},
                               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                               {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
-                              {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                              {"name": "Keywords", "$text": "Cleave ", "typeId": "893f-9000-ccf7-648e"}
                             ]
                           }
                         ]
