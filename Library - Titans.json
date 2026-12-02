@@ -3311,8 +3311,8 @@
                 "import": true,
                 "type": "upgrade",
                 "constraints": [
-                  {"id": "bd34-7751-b720-1d9d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                  {"id": "23cb-052e-99ec-c368", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                  {"id": "23cb-052e-99ec-c368", "field": "selections", "includeChildSelections": false, "scope": "0374-a13c-c60e-cb3b", "shared": true, "type": "max", "value": 1},
+                  {"id": "647c-24f2-9ff8-bde2", "field": "selections", "includeChildSelections": false, "scope": "0374-a13c-c60e-cb3b", "shared": true, "type": "min", "value": 1}
                 ],
                 "selectionEntries": [
                   {
