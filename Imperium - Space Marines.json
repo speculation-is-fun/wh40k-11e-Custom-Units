@@ -49167,8 +49167,10 @@
                     "type": "instanceOf",
                     "value": 1
                   },
+                  {"childId": "8e00-8bb0-f163-8aa3", "childName": "Veteran Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
+                  {"childId": "799c-9dd8-858d-4dd3", "childName": "Tactical Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
                   {"childId": "01ec-25ac-7d1a-1d51", "childName": "Seeker Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
-                  {"childId": "799c-9dd8-858d-4dd3", "childName": "Tactical Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                  {"childId": "8e00-8bb0-f163-8aa3", "childName": "Veteran Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
                 ]
               }
             ]
