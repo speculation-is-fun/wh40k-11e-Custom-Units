@@ -3303,29 +3303,32 @@
                     ]
                   }
                 ]
-              },
+              }
+            ],
+            "selectionEntryGroups": [
               {
-                "name": "Carapace Weapon",
-                "id": "0374-a13c-c60e-cb3b",
+                "name": "Weapons",
+                "id": "9d8d-bbca-1012-9c93",
                 "hidden": false,
-                "import": true,
-                "type": "upgrade",
                 "constraints": [
-                  {"id": "23cb-052e-99ec-c368", "field": "selections", "includeChildSelections": false, "scope": "0374-a13c-c60e-cb3b", "shared": true, "type": "max", "value": 1},
-                  {"id": "647c-24f2-9ff8-bde2", "field": "selections", "includeChildSelections": false, "scope": "0374-a13c-c60e-cb3b", "shared": true, "type": "min", "value": 1}
+                  {"id": "1052-019f-6846-b3cf", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2},
+                  {"id": "d754-0472-dc84-b564", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                 ],
                 "selectionEntries": [
                   {
-                    "name": "Volcano cannon",
-                    "id": "92d2-754a-0db0-8667",
+                    "name": "Ardex mega-bolter",
+                    "id": "c410-186c-c045-d86c",
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "constraints": [{"id": "35d4-d0ef-f4bb-3e8d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "constraints": [
+                      {"id": "75ea-a7a2-d59c-d9f2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2},
+                      {"id": "491c-f3ce-2ba0-2458", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2}
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
-                        "id": "9ce1-016c-04c3-3330",
+                        "id": "0865-5e43-4197-d8b0",
                         "flatten": false,
                         "hidden": false,
                         "import": true,
@@ -3333,29 +3336,37 @@
                         "type": "selectionEntryGroup"
                       }
                     ],
-                    "infoLinks": [
-                      {"name": "Blast", "id": "4ff8-cb08-fd71-3218", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
-                      {"name": "Heavy", "id": "fdad-0bdb-8f61-c343", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"}
-                    ],
+                    "infoLinks": [{"name": "Sustained Hits", "id": "3b87-2a5d-9b36-ec86", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
                     "profiles": [
                       {
-                        "name": "Volcano cannon",
-                        "id": "b9b1-92f5-aa60-d76a",
+                        "name": "Ardex mega-bolter",
+                        "id": "6065-5f87-11be-ba0f",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "characteristics": [
-                          {"name": "Range", "$text": "120\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "D3+1", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "15", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                          {"name": "S", "$text": "24", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "-5", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "14", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Blast, Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Sustained Hits 2", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
-                  },
+                  }
+                ]
+              },
+              {
+                "name": "Carapace Weapon",
+                "id": "0b6d-a620-794e-5cf0",
+                "hidden": false,
+                "constraints": [
+                  {"id": "23cb-052e-99ec-c368", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "647c-24f2-9ff8-bde2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "selectionEntries": [
                   {
                     "name": "Conversion Beam Dissipator",
                     "id": "d4e5-8974-2b07-0198",
@@ -3439,34 +3450,18 @@
                         ]
                       }
                     ]
-                  }
-                ]
-              }
-            ],
-            "selectionEntryGroups": [
-              {
-                "name": "Weapons",
-                "id": "9d8d-bbca-1012-9c93",
-                "hidden": false,
-                "constraints": [
-                  {"id": "1052-019f-6846-b3cf", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2},
-                  {"id": "d754-0472-dc84-b564", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
-                ],
-                "selectionEntries": [
+                  },
                   {
-                    "name": "Ardex mega-bolter",
-                    "id": "c410-186c-c045-d86c",
+                    "name": "Volcano cannon",
+                    "id": "92d2-754a-0db0-8667",
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "constraints": [
-                      {"id": "75ea-a7a2-d59c-d9f2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2},
-                      {"id": "491c-f3ce-2ba0-2458", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2}
-                    ],
+                    "constraints": [{"id": "35d4-d0ef-f4bb-3e8d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
-                        "id": "0865-5e43-4197-d8b0",
+                        "id": "9ce1-016c-04c3-3330",
                         "flatten": false,
                         "hidden": false,
                         "import": true,
@@ -3474,22 +3469,25 @@
                         "type": "selectionEntryGroup"
                       }
                     ],
-                    "infoLinks": [{"name": "Sustained Hits", "id": "3b87-2a5d-9b36-ec86", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
+                    "infoLinks": [
+                      {"name": "Blast", "id": "4ff8-cb08-fd71-3218", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+                      {"name": "Heavy", "id": "fdad-0bdb-8f61-c343", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"}
+                    ],
                     "profiles": [
                       {
-                        "name": "Ardex mega-bolter",
-                        "id": "6065-5f87-11be-ba0f",
+                        "name": "Volcano cannon",
+                        "id": "b9b1-92f5-aa60-d76a",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "characteristics": [
-                          {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "15", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "Range", "$text": "120\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "D3+1", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                          {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Sustained Hits 2", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "S", "$text": "24", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-5", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "14", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Blast, Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
