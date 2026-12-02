@@ -317,6 +317,26 @@
           {"name": "Allies: Titanicus Traitoris", "id": "2b11-667e-eea3-605a", "hidden": false, "primary": true, "targetId": "24fa-8caf-cd68-31fb"},
           {"name": "Faction: Titanicus Traitoris", "id": "ab9f-cd68-70a8-60e4", "hidden": false, "primary": false, "targetId": "fe43-3689-1f33-b408"},
           {"name": "Chaos", "id": "b358-e812-9ac8-93ba", "hidden": false, "primary": false, "targetId": "4c00-2578-faf5-6918"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {"childId": "d265-877b-e03d-30ca", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1},
+                  {"childId": "46d8-abc8-ef3a-9f85", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1},
+                  {"childId": "c8da-e875-58f7-f6d6", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1},
+                  {"childId": "5108-f98-63c2-53cb", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1},
+                  {"childId": "1069-10ff-3ba9-873b", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1},
+                  {"childId": "df9a-59b2-f464-59ad", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -332,6 +352,26 @@
           {"name": "Faction: Adeptus Titanicus", "id": "6d31-4034-0281-3fa3", "hidden": false, "primary": false, "targetId": "169a-d3f4-23b5-ba7"},
           {"name": "Titanic Support", "id": "f9d3-0601-323b-7631", "hidden": false, "primary": false, "targetId": "c4de-48cd-335f-8a7f"},
           {"name": "Imperium", "id": "95a3-9f85-0ec4-f9f8", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {"childId": "d265-877b-e03d-30ca", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1},
+                  {"childId": "46d8-abc8-ef3a-9f85", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1},
+                  {"childId": "c8da-e875-58f7-f6d6", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1},
+                  {"childId": "5108-f98-63c2-53cb", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1},
+                  {"childId": "1069-10ff-3ba9-873b", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1},
+                  {"childId": "df9a-59b2-f464-59ad", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1}
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
