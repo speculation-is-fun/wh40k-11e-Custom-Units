@@ -116291,10 +116291,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
-                        "constraints": [
-                          {"id": "ad6d-7222-6fc6-0811", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "7fd2-9e83-068c-71a7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                        ],
+                        "constraints": [{"id": "7fd2-9e83-068c-71a7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "infoLinks": [
                           {"name": "Ignores Cover", "id": "06c2-9ca4-e55b-e03d", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"},
                           {"name": "Close-quarters", "id": "af98-a1d4-9222-6fbf", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"}
@@ -116324,10 +116321,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
-                        "constraints": [
-                          {"id": "578d-274a-0eba-29d8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "58b6-5574-bebd-d4f9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                        ],
+                        "constraints": [{"id": "58b6-5574-bebd-d4f9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "costs": [
                           {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
