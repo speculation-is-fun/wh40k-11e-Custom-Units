@@ -118751,8 +118751,8 @@
             "import": true,
             "type": "upgrade",
             "categoryLinks": [
-              {"name": "Purge the Foe", "id": "5f34-756e-5b7f-9e32", "hidden": false, "primary": false, "targetId": "6fe0-3dbe-f7e0-10bb"},
-              {"name": "Airborne Insertion", "id": "9068-2c8f-93fb-d519", "hidden": false, "primary": false, "targetId": "5154-3ad1-fc2c-0158"}
+              {"name": "Airborne Insertion", "id": "9068-2c8f-93fb-d519", "hidden": false, "primary": false, "targetId": "5154-3ad1-fc2c-0158"},
+              {"name": "Take and Hold", "id": "d8a5-1157-c358-83bb", "hidden": false, "primary": false, "targetId": "1cc1-f11a-4e8f-1bcc"}
             ],
             "constraints": [{"id": "97ca-b540-8fd7-dc62", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [
