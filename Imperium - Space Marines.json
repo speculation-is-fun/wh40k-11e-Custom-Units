@@ -116194,7 +116194,7 @@
                     "value": 2,
                     "conditions": [
                       {"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "before", "value": 1},
-                      {"childId": "84bd-23df-b29a-d4aa", "childName": "Damned Legionnaries", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                      {"childId": "0c05-b64f-496a-a426", "childName": "Damned Legionnaires", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
                     ]
                   }
                 ]
