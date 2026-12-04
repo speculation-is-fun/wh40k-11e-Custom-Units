@@ -153,7 +153,8 @@
         "hidden": false,
         "import": true,
         "targetId": "b167-dae2-2035-0be5",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Ironwing", "id": "25e6-abd2-80fe-cc57", "hidden": false, "primary": false, "targetId": "0a82-2ca2-6290-7d07"}]
       },
       {
         "name": "Avenger Inferno [Custom Units]",
@@ -208,7 +209,8 @@
         "categoryLinks": [{"name": "Dreadwing", "id": "8323-ed9a-c62f-e6a2", "hidden": false, "primary": false, "targetId": "6706-3f48-8160-6a51"}],
         "entryLinks": [
           {"name": "Crusade", "id": "5298-8408-6c6d-ef15", "hidden": false, "import": true, "targetId": "9a99-f13c-a667-e698", "type": "selectionEntryGroup"},
-          {"name": "Enhancements", "id": "4e4a-fea5-4657-938a", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "4e4a-fea5-4657-938a", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
+          {"name": "Hexagrammaton", "id": "6c7a-e82d-d92d-cab9", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ]
       },
       {
@@ -11831,7 +11833,6 @@
           {"name": "Land Raider", "id": "a468-0292-8788-67b4", "hidden": false, "primary": false, "targetId": "8c5e-74f4-e3cf-56ed"},
           {"name": "Frame", "id": "736c-575e-e56b-54a1", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"},
           {"name": "Explosives", "id": "efd5-2ea0-75c0-4245", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
-          {"name": "Ironwing", "id": "cd50-6bb1-8230-6e78", "hidden": false, "primary": false, "targetId": "0a82-2ca2-6290-7d07"},
           {"name": "Custom Units", "id": "b25c-0436-67f8-ae1a", "hidden": false, "primary": false, "targetId": "e875-4d09-70f8-e315"}
         ],
         "constraints": [
@@ -17001,6 +17002,243 @@
             "targetId": "7d6a-2f26-fc2e-ca69",
             "type": "selectionEntry",
             "constraints": [{"id": "6a7f-87d3-c1f1-1f96", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Hexagrammaton",
+        "id": "d779-7811-3bfe-44d7",
+        "hidden": false,
+        "constraints": [{"id": "58f8-91ce-1414-4f1c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "aab1-4f05-fabe-5ba5",
+                "childName": "Faction: Dark Angels",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Deathwing",
+            "id": "6f83-4c41-41b8-0735",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+            ],
+            "profiles": [
+              {
+                "name": "Deathwing",
+                "id": "3772-72c0-b365-d87c",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has the Deathwing keyword and +1 to wound rolls while within 6\" of another Deathwing unit",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dreadwing",
+            "id": "66cb-eefb-7ac9-149e",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+            ],
+            "profiles": [
+              {
+                "name": "Dreadwing",
+                "id": "120b-57fe-a3be-60f6",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has the Dreadwing keyword and can reroll 1s to wound against enemy units below half strength.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Firewing",
+            "id": "de6b-b19a-9ec6-afc2",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+            ],
+            "profiles": [
+              {
+                "name": "Firewing",
+                "id": "290d-4c78-2bdf-e64b",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [{"name": "Description", "$text": "This unit has the Firewing keyword and can reroll 1s to wound against character models.", "typeId": "9b8f-694b-e5e-b573"}]
+              }
+            ]
+          },
+          {
+            "name": "Ironwing",
+            "id": "0d8d-b298-0d31-4bad",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+            ],
+            "profiles": [
+              {
+                "name": "Ironwing",
+                "id": "3909-afd2-2f4e-9bef",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has the Ironwing keyword and has +1 to Sv rolls while on an objective you don't control",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Stormwing",
+            "id": "e100-8583-3e69-1e94",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+            ],
+            "profiles": [
+              {
+                "name": "Stormwing",
+                "id": "53c7-f5a0-cc9d-1968",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has the Stormwing Keyword and gets +1 to hit rolls when on an objective you control ",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ravenwing",
+            "id": "53a4-9d3b-bd60-b3c6",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+            ],
+            "profiles": [
+              {
+                "name": "Ravenwing",
+                "id": "1379-fb00-b221-a8b3",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "This unit has the Ravenwing keyword, and can reroll advance rolls of 1, charge rolls of 2 or 3.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              }
+            ]
           }
         ]
       }

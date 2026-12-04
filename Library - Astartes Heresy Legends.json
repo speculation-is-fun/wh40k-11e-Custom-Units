@@ -1528,23 +1528,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "0a82-2ca2-6290-7d07",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
-              }
-            ]
           }
         ],
         "profiles": [
@@ -2937,12 +2920,12 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "D6+3", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Blast 2", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -2980,7 +2963,7 @@
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
                           {"name": "Keywords", "$text": "Anti-FLY 2+", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
@@ -3114,8 +3097,11 @@
                         "type": "selectionEntryGroup"
                       }
                     ],
-                    "infoLinks": [{"name": "Twin-linked", "id": "b6f0-7fa5-42ec-d4ec", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
-                    "modifiers": [{"affects": "9f7e-9f17-a4f6-6ca3", "field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
+                    "infoLinks": [
+                      {"name": "Rapid Fire", "id": "b6f0-7fa5-42ec-d4ec", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"},
+                      {"name": "Twin-linked", "id": "810a-e241-0be2-b25c", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}
+                    ],
+                    "modifiers": [{"affects": "9f7e-9f17-a4f6-6ca3.profiles.Ranged Weapons", "field": "category", "scope": "parent", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
                     "profiles": [
                       {
                         "name": "Anvilus autocannon battery",
@@ -3127,10 +3113,10 @@
                           {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
                           {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                          {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Rapid Fire 4, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -3167,8 +3153,8 @@
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -3284,12 +3270,12 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "30\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "5", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Melta 2", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Melta 1]", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -4421,23 +4407,6 @@
                 "shared": true,
                 "type": "lessThan",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "e9c7-1590-1bda-bf7f",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
               }
             ]
           }
@@ -8280,23 +8249,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "0a82-2ca2-6290-7d07",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
-              }
-            ]
           }
         ],
         "profiles": [
@@ -9164,23 +9116,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "e9c7-1590-1bda-bf7f",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
-              }
-            ]
           }
         ],
         "profiles": [
@@ -9392,23 +9327,6 @@
                 "shared": true,
                 "type": "lessThan",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "e9c7-1590-1bda-bf7f",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
               }
             ]
           },
@@ -9897,23 +9815,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "e9c7-1590-1bda-bf7f",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
-              }
-            ]
           }
         ],
         "profiles": [
@@ -10245,23 +10146,6 @@
                 "shared": true,
                 "type": "lessThan",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "0a82-2ca2-6290-7d07",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
               }
             ]
           }
@@ -10913,23 +10797,6 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "0a82-2ca2-6290-7d07",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
               }
             ]
           }
@@ -12260,23 +12127,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "0a82-2ca2-6290-7d07",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
-              }
-            ]
           }
         ],
         "profiles": [
@@ -12811,23 +12661,6 @@
                 "shared": true,
                 "type": "lessThan",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "e9c7-1590-1bda-bf7f",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
               }
             ]
           },
@@ -15788,7 +15621,7 @@
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "4", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
-              {"name": "Base", "$text": "~60mm", "typeId": "nr-base-size"}
+              {"name": "Base", "$text": "~80mm", "typeId": "nr-base-size"}
             ]
           },
           {
@@ -15945,10 +15778,10 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "2D3", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "2D3+2", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
                           {"name": "Keywords", "$text": "Anti-Vehicle 2+, Blast", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
@@ -16002,12 +15835,12 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Melta 2", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Melta 3", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -16044,8 +15877,11 @@
                         "type": "selectionEntryGroup"
                       }
                     ],
-                    "infoLinks": [{"name": "Twin-linked", "id": "b3a7-2c17-7447-ea69", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
-                    "modifiers": [{"affects": "5c7d-edc6-49be-d0f7", "field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
+                    "infoLinks": [
+                      {"name": "Rapid Fire", "id": "b3a7-2c17-7447-ea69", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"},
+                      {"name": "Twin-linked", "id": "9ebe-4dc3-466c-59ee", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}
+                    ],
+                    "modifiers": [{"affects": "5c7d-edc6-49be-d0f7.profiles.Ranged Weapons", "field": "category", "scope": "parent", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
                     "profiles": [
                       {
                         "name": "Storm cannon",
@@ -16060,7 +15896,7 @@
                           {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Rapid Fire 4, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -16191,7 +16027,7 @@
                               {"name": "S", "$text": "12", "typeId": "ab33-d393-96ce-ccba"},
                               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                               {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
-                              {"name": "Keywords", "$text": "Cleave ", "typeId": "893f-9000-ccf7-648e"}
+                              {"name": "Keywords", "$text": "Cleave 2", "typeId": "893f-9000-ccf7-648e"}
                             ]
                           }
                         ]
@@ -18089,23 +17925,6 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 2
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "0a82-2ca2-6290-7d07",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
               }
             ]
           },
@@ -21230,23 +21049,6 @@
                 "shared": true,
                 "type": "lessThan",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "6706-3f48-8160-6a51",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
               }
             ]
           }
