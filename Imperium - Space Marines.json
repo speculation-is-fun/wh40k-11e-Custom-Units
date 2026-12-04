@@ -7746,7 +7746,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "f2f6-8ed7-e2fa-2daa", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Strategic Acumen", "id": "45a1-2057-438c-ad00", "hidden": false, "targetId": "90c7-c55c-21e2-2232", "type": "profile"},
@@ -8635,7 +8636,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "58df-4dcc-7645-a4de", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Leader", "id": "8517-2efc-51d2-b682", "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
@@ -9121,7 +9123,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "89f6-548f-7ed0-9f76", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Strategic Acumen", "id": "c640-c9f1-37b7-4716", "hidden": false, "targetId": "90c7-c55c-21e2-2232", "type": "profile"},
@@ -9783,7 +9786,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "a704-f838-0fbf-b2de", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "33bd-c265-dcdb-3482", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
@@ -10429,7 +10433,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "770b-d002-e0de-1e66", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "302c-3b21-8448-92f9", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -11353,7 +11358,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "427d-608f-4d06-e695", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "494d-f50c-1c28-bf5b", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -11842,7 +11848,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "9907-90f9-9955-81f7", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "b66f-c2d-bb43-26ac", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -12343,7 +12350,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "b1b5-fbcd-7641-d43b", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "d75b-2949-d37b-b2d6", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -12933,7 +12941,8 @@
             "sortIndex": 4,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "ee19-be69-a58c-c50c", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Infiltrators", "id": "90bd-5bb5-aa42-2260", "hidden": false, "targetId": "c05d-f4c3-f091-4938", "type": "rule"},
@@ -13436,7 +13445,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "322a-af30-dd5c-99b0", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Scouts 6\"", "id": "a0ef-a5eb-8b96-f1d9", "hidden": false, "targetId": "08fb-4cb5-36fb-d638", "type": "rule"},
@@ -15446,7 +15456,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "d2df-58ed-cda9-998b", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Scouts 6\"", "id": "802b-4ab1-f5dc-f11b", "hidden": false, "targetId": "08fb-4cb5-36fb-d638", "type": "rule"},
@@ -17222,7 +17233,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "e2f7-f366-d4ba-b976", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "1b66-81fc-29a2-4dd5", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -17896,7 +17908,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "0ee3-900b-376d-1e98", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "f37-ca71-61f2-b6d0", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -19608,7 +19621,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "3964-25bb-49ee-2816", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "39a2-c61b-ed41-a396", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -20273,7 +20287,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "c7db-8883-9e13-c4b0", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "65a3-8163-ad61-f5d7", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
@@ -20953,7 +20968,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "4581-79aa-36ec-6add", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "2014-9419-e969-ecb8", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
@@ -22453,7 +22469,8 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "297c-c3ab-c6ba-d3b0", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "297c-c3ab-c6ba-d3b0", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
+          {"name": "Hexagrammaton", "id": "2a54-1db0-b13a-47b1", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "f172-d1b6-cdf6-aa28", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -22941,7 +22958,8 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "23b5-6842-3960-e5b3", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "23b5-6842-3960-e5b3", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
+          {"name": "Hexagrammaton", "id": "84fd-ab3a-592b-f9ec", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "ec88-70b1-c4ad-d49a", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -23682,7 +23700,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "2d0c-5b9b-ded5-c118", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -24126,7 +24145,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "2c84-08c7-e6fc-a373", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -24726,7 +24746,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "b0a1-a508-0516-db12", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -25334,7 +25355,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "83c8-5dbe-f080-5247", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -25900,7 +25922,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "7819-c8bf-1c64-bf59", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -26335,7 +26358,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "7541-9d7d-9504-c914", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -30929,7 +30953,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "98f4-d576-7e4d-cd0b", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "6018-6d3e-99e4-778f", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
@@ -31355,7 +31380,8 @@
             "sortIndex": 2,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "270c-17b6-56e6-1671", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "52fa-a07-76c3-2d65", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
@@ -31964,7 +31990,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "6710-5e00-d25d-24df", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "91a8-51df-c956-ffd5", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
@@ -32324,7 +32351,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "fcac-17e3-7926-c638", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -32728,7 +32756,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "ea62-1e9b-2afa-cfac", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "ef87-3499-48ee-8f31", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
@@ -33907,7 +33936,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "311d-4aaf-7d58-9f32", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "d589-833c-9a86-5681", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -34416,7 +34446,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "47f3-26ae-430b-4449", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Infiltrators", "id": "1112-52de-569e-9825", "hidden": false, "targetId": "c05d-f4c3-f091-4938", "type": "rule"},
@@ -34938,7 +34969,8 @@
             "sortIndex": 2,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "016d-a4c3-992a-b971", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "74d6-c0de-a85f-4256", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -35483,7 +35515,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "c491-e25c-a008-1e0e", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "9b8c-37eb-2a47-7f8c", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -36157,7 +36190,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "da55-636f-a41e-0cf4", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "a27f-2f-fa7b-68a2", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -36739,7 +36773,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "aa63-4814-e154-4a40", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "f0d4-aedb-4311-967", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -37253,7 +37288,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "d168-88a8-0941-a8cb", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [{"name": "Combat Doctrines", "id": "3e0d-e496-5702-69ae", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}],
         "modifierGroups": [
@@ -37637,7 +37673,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "2cde-02a7-d980-3089", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -38003,7 +38040,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "d918-563b-5c49-47e3", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Damaged: 1-4 Wounds Remaining", "id": "4a58-99a8-759-1b", "hidden": false, "targetId": "ee64-aaaf-75df-8da9", "type": "profile"},
@@ -38349,7 +38387,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "2655-6013-deca-e18b", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -38726,7 +38765,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "5eba-4acc-1d0b-c5cd", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Damaged: 1-4 Wounds Remaining", "id": "3808-cc68-8a46-5b24", "hidden": false, "targetId": "ee64-aaaf-75df-8da9", "type": "profile"},
@@ -39159,7 +39199,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "efc4-6f12-df1e-2ea8", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -39610,7 +39651,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "55ff-a840-c429-b815", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -40000,7 +40042,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "a40b-fa2e-dc9d-3e18", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -40386,7 +40429,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "6356-b3e0-0135-4dfd", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -40745,7 +40789,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "7838-f0d6-f657-297c", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -41135,7 +41180,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "d252-2b3a-4289-24c7", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -42485,7 +42531,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "17ce-f36d-3957-44db", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -42978,7 +43025,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "be18-bd21-57ef-d698", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -43447,7 +43495,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "edb5-7c06-b94f-dd72", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -43792,7 +43841,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "2ae7-d886-cdf3-96c2", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -44179,7 +44229,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "c3db-f731-73ee-3671", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -46628,6 +46679,7 @@
         ],
         "constraints": [{"id": "f68f-a5a8-64d8-cbaf", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 175}],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "0980-de64-c8fc-e17d", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -47752,7 +47804,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "f65f-a179-eb93-0720", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Support", "id": "a044-bd4a-8c06-5183", "targetId": "3342-2180-9c5d-925f", "type": "rule"},
@@ -48351,7 +48404,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "5181-b880-d581-da3a", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -48746,7 +48800,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "1c74-f18c-b377-2823", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Infiltrators", "id": "a94e-913f-6d5e-80b8", "targetId": "c05d-f4c3-f091-4938", "type": "rule"},
@@ -49344,7 +49399,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "95a8-b2ee-afcf-af2c", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Leader", "id": "e885-d127-435a-d3d8", "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
@@ -54143,7 +54199,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "e713-e4c3-c790-d3a4", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Feel No Pain 5+", "id": "1133-143f-e1b0-9b72", "targetId": "5e10-6d62-2624-80a8", "type": "rule"},
@@ -57054,7 +57111,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "257b-52c3-8924-d844", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "d9fb-9096-ed39-7be6", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -58288,7 +58346,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "81e2-62ed-92ec-b7e1", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Support", "id": "ce13-3e00-844b-87b8", "hidden": false, "targetId": "3342-2180-9c5d-925f", "type": "rule"},
@@ -58933,7 +58992,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "e04a-ad23-b7a5-b1e6", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Finest Hour", "id": "891a-e8c7-6549-4399", "targetId": "fdf1-64a5-906c-3474", "type": "profile"},
@@ -59558,7 +59618,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "6840-e233-c57f-44e8", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -60087,7 +60148,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "3448-ccc5-3071-47f9", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -61109,7 +61171,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "263f-9b7e-19ea-c56f", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "432a-e156-5802-b53d", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -61639,7 +61702,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "3e65-9028-300c-b4df", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -64087,7 +64151,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "343d-81a6-97e5-e57f", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -66226,7 +66291,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "0d4b-8b2f-7f64-a9a1", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -69710,7 +69776,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "0a2a-2418-fe21-d1bd", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Hover", "id": "656-a755-7735-a91b", "hidden": false, "targetId": "eec5-5f54-9c03-c305", "type": "rule"},
@@ -70467,7 +70534,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "2320-f9e3-6d50-a0bc", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "bb81-2d2d-7c2e-afef", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -71081,7 +71149,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "6aee-12c8-afa6-0a9b", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "fb75-80ba-871f-155d", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -76981,7 +77050,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "5c0c-2804-b0f2-a8fb", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "modifiers": [
           {
@@ -77280,7 +77350,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "c619-0758-1512-98da", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "35f6-c8e0-7507-0742", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -78490,7 +78561,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "2f40-2be1-04b9-941a", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Leader", "id": "f44e-798b-5eb1-ffd1", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
@@ -79327,7 +79399,8 @@
             "sortIndex": 2,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "77fe-8e8c-a46a-dfe2", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -88565,7 +88638,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "8402-004c-c579-241d", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "508a-4288-c287-c677", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
@@ -90192,7 +90266,8 @@
               }
             ]
           },
-          {"name": "Enhancements", "id": "a2fd-7f07-eb14-f3f9", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "a2fd-7f07-eb14-f3f9", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
+          {"name": "Hexagrammaton", "id": "246b-4318-c54f-5479", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "8283-14a5-0a72-c501", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -94556,7 +94631,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "d0f9-7bc2-4858-ec18", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Support", "id": "dd75-60f1-4098-9669", "targetId": "3342-2180-9c5d-925f", "type": "rule"},
@@ -95020,7 +95096,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "2731-54a0-3a9d-6702", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [{"name": "Combat Doctrines", "id": "9680-4893-7840-6ca3", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}],
         "modifierGroups": [
@@ -95890,7 +95967,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "559d-413a-d113-543c", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "6b21-c8f5-d188-d710", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -96765,7 +96843,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "2e56-21f1-2470-06e6", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "4d7c-1caf-73a1-1599", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -97690,7 +97769,9 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "3891-70b9-b677-ff8f", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"},
+          {"name": "Warlord", "id": "6bd0-ba61-26ed-00c9", "hidden": false, "import": true, "targetId": "caa-f869-3cbd-b48e", "type": "selectionEntry"}
         ],
         "infoLinks": [
           {"name": "Transhuman Strategist", "id": "61e9-9532-987a-61ef", "hidden": false, "targetId": "c6cc-c38c-dfe6-dbb8", "type": "rule"},
@@ -98393,7 +98474,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "f6d7-9d6b-4a7a-6d80", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "cb5f-30fe-232e-ceb6", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -98983,7 +99065,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "2d47-29a4-32ac-a809", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [{"name": "Combat Doctrines", "id": "00a4-0759-8c3e-5cba", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}],
         "modifierGroups": [
@@ -113093,7 +113176,8 @@
             "sortIndex": 3,
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "5ae6-d13e-7428-0692", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -113564,7 +113648,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "0ef6-5376-3b20-3d52", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Leader", "id": "5f61-620e-152c-d626", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
@@ -113876,7 +113961,9 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "4e4c-91b3-c41f-d844", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"},
+          {"name": "Hexagrammaton", "id": "b43c-7989-bad9-b9fc", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "8cdb-19bd-eb38-1f46", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
@@ -114639,7 +114726,8 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "a8ea-964f-6da6-0c06", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "0d03-dd57-317f-6737", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},

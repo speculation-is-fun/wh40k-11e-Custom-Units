@@ -1498,6 +1498,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "3da9-07ad-cab0-4169", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-6 wounds remaining", "id": "1f4e-974a-976c-4513", "hidden": false, "targetId": "8edb-b088-4c26-2fef", "type": "profile"},
           {
@@ -2778,6 +2779,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "2875-d6f5-5d43-2bbd", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-4 wounds remaining", "id": "d19a-848c-1ea3-a8f4", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
           {
@@ -3358,6 +3360,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "15dd-ef7d-f565-01be", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -4379,6 +4382,7 @@
           {"name": "Javelin Attack Speeder", "id": "cb5e-3fc8-1e9f-412b", "hidden": false, "primary": false, "targetId": "8f99-5633-e6f3-970d"}
         ],
         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 110}],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "b93e-9e78-3840-7c2f", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -6006,6 +6010,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "1ba8-9643-b3e4-fe0f", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-5 wounds remaining", "id": "945b-df58-49a-f6ee", "hidden": false, "targetId": "3106-d752-30b8-b24d", "type": "profile"},
           {
@@ -6361,6 +6366,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "be77-26f0-a0b7-0434", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-5 wounds remaining", "id": "1c5b-8d39-e3b8-8ba7", "hidden": false, "targetId": "3106-d752-30b8-b24d", "type": "profile"},
           {
@@ -6718,6 +6724,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "283e-f2c7-f3b8-1ec4", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-5 wounds remaining", "id": "8ad9-131d-5315-5f4b", "hidden": false, "targetId": "3106-d752-30b8-b24d", "type": "profile"},
           {
@@ -7071,6 +7078,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "0f39-2c35-25b9-9d63", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-5 wounds remaining", "id": "5625-626e-5cce-ba52", "hidden": false, "targetId": "3106-d752-30b8-b24d", "type": "profile"},
           {
@@ -7427,6 +7435,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "165d-e7b6-8285-9060", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-5 wounds remaining", "id": "ee54-8efc-7059-8ebd", "hidden": false, "targetId": "3106-d752-30b8-b24d", "type": "profile"},
           {
@@ -7797,6 +7806,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "463d-635d-8c8b-067a", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [{"name": "Combat Doctrines", "id": "9678-247e-22b0-0ac8", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}],
         "modifiers": [
           {
@@ -8219,6 +8229,7 @@
           {"name": "Whirlwind Scorpius", "id": "50ec-f60f-b6b1-e203", "primary": false, "targetId": "d71a-cb33-26eb-9b49"}
         ],
         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 115}],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "cd16-2e2f-c0ab-2ca9", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-4 wounds remaining", "id": "5aa9-c667-9f6e-7c28", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
           {
@@ -8464,6 +8475,7 @@
           {"name": "Vindicator Laser Destroyer", "id": "43bd-4587-6691-dc2", "primary": false, "targetId": "5e44-f9e3-7d42-e512"}
         ],
         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 175}],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "0aca-4dd9-07c8-4ebd", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-4 wounds remaining", "id": "b8c4-a99d-8a61-9d00", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
           {
@@ -9085,6 +9097,7 @@
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
           {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "7a21-6c30-bf24-f146", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-4 wounds remaining", "id": "fad0-32ef-f8d1-a704", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
           {
@@ -9288,6 +9301,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "4f2c-de76-e126-a18a", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -9783,6 +9797,7 @@
           {"name": "Fire Raptor Gunship", "id": "3bdd-0e37-99d2-3a8a", "hidden": false, "primary": false, "targetId": "2f3c-b429-17fd-f5ea"}
         ],
         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 290}],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "28b1-e582-cfc5-51a2", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -10433,6 +10448,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "c220-ac1d-cb4e-a677", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-6 wounds remaining", "id": "b37e-d97a-31b1-4392", "hidden": false, "targetId": "8edb-b088-4c26-2fef", "type": "profile"},
           {
@@ -10749,6 +10765,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "0033-7015-d4bb-9cca", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-6 wounds remaining", "id": "4762-47eb-615-b538", "hidden": false, "targetId": "8edb-b088-4c26-2fef", "type": "profile"},
           {
@@ -11131,6 +11148,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "ba5a-bc67-9135-2310", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -11666,6 +11684,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "41d8-d3bc-7c22-12f8", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -12079,6 +12098,7 @@
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "e1fa-306e-1ad3-52ee", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -12634,6 +12654,7 @@
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
           {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "bc7b-f1c0-6e58-c356", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -12907,6 +12928,7 @@
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "94a5-6a1b-4960-76ac", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [{"name": "Combat Doctrines", "id": "3fed-8bdc-bc9e-a798", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}],
         "modifiers": [
           {
@@ -12924,23 +12946,6 @@
                 "shared": true,
                 "type": "lessThan",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "6706-3f48-8160-6a51",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
               }
             ]
           }
@@ -15574,6 +15579,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "0a90-e9b6-1682-487a", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -16364,6 +16370,7 @@
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "b838-b2fe-5e83-aa10", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -17880,6 +17887,7 @@
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "b3a8-5bac-3363-49ab", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-4 wounds remaining", "id": "0cbc-45c1-053e-bf12", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
           {
@@ -18309,6 +18317,7 @@
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "789f-970f-1484-f2ad", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-5 wounds remaining", "id": "11a9-3bad-4248-55de", "hidden": false, "targetId": "3106-d752-30b8-b24d", "type": "profile"},
           {
@@ -18337,23 +18346,6 @@
                 "shared": true,
                 "type": "lessThan",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "0a82-2ca2-6290-7d07",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
               }
             ]
           },
@@ -18946,6 +18938,7 @@
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
           {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "24b8-a2ee-98c8-2247", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -18993,23 +18986,6 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "0a82-2ca2-6290-7d07",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
               }
             ]
           },
@@ -20034,6 +20010,7 @@
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
           {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "e8f0-8fc2-91e7-1626", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -20509,6 +20486,7 @@
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
           {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "3426-9835-3f23-507c", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -21002,6 +20980,7 @@
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
           {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "4c53-9d3d-3944-4e64", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Deadly Demise",
@@ -21548,6 +21527,7 @@
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
           {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "7931-78cd-5d9f-3157", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Deep Strike", "id": "0dcf-3037-a0f6-0f81", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Combat Doctrines", "id": "3b31-a0c8-8332-6acf", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}
@@ -23042,245 +23022,6 @@
                         ]
                       }
                     ]
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "sharedSelectionEntryGroups": [
-      {
-        "name": "Hexagrammaton",
-        "id": "d779-7811-3bfe-44d7",
-        "hidden": false,
-        "constraints": [{"id": "58f8-91ce-1414-4f1c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "aab1-4f05-fabe-5ba5",
-                "childName": "Faction: Dark Angels",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
-        "selectionEntries": [
-          {
-            "name": "Deathwing",
-            "id": "6f83-4c41-41b8-0735",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "costs": [
-              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
-              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
-              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
-              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
-              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
-              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
-              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
-              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
-              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
-              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
-              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
-            ],
-            "profiles": [
-              {
-                "name": "Deathwing",
-                "id": "3772-72c0-b365-d87c",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "This unit has the Deathwing keyword and +1 to wound rolls while within 6\" of another Deathwing unit",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Dreadwing",
-            "id": "66cb-eefb-7ac9-149e",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "costs": [
-              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
-              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
-              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
-              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
-              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
-              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
-              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
-              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
-              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
-              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
-              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
-            ],
-            "profiles": [
-              {
-                "name": "Dreadwing",
-                "id": "120b-57fe-a3be-60f6",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "This unit has the Dreadwing keyword and can reroll 1s to wound against enemy units below half strength.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Firewing",
-            "id": "de6b-b19a-9ec6-afc2",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "costs": [
-              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
-              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
-              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
-              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
-              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
-              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
-              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
-              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
-              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
-              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
-              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
-            ],
-            "profiles": [
-              {
-                "name": "Firewing",
-                "id": "290d-4c78-2bdf-e64b",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [{"name": "Description", "$text": "This unit has the Firewing keyword and can reroll 1s to wound against character models.", "typeId": "9b8f-694b-e5e-b573"}]
-              }
-            ]
-          },
-          {
-            "name": "Ironwing",
-            "id": "0d8d-b298-0d31-4bad",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "costs": [
-              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
-              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
-              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
-              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
-              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
-              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
-              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
-              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
-              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
-              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
-              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
-            ],
-            "profiles": [
-              {
-                "name": "Ironwing",
-                "id": "3909-afd2-2f4e-9bef",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "This unit has the Ironwing keyword and has +1 to Sv rolls while on an objective you don't control",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Stormwing",
-            "id": "e100-8583-3e69-1e94",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "costs": [
-              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
-              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
-              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
-              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
-              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
-              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
-              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
-              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
-              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
-              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
-              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
-            ],
-            "profiles": [
-              {
-                "name": "Stormwing",
-                "id": "53c7-f5a0-cc9d-1968",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "This unit has the Stormwing Keyword and gets +1 to hit rolls when on an objective you control ",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Ravenwing",
-            "id": "53a4-9d3b-bd60-b3c6",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "costs": [
-              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
-              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
-              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
-              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
-              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
-              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
-              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
-              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
-              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
-              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
-              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
-            ],
-            "profiles": [
-              {
-                "name": "Ravenwing",
-                "id": "1379-fb00-b221-a8b3",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "This unit has the Ravenwing keyword, and can reroll advance rolls of 1, charge rolls of 2 or 3.",
-                    "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
               }

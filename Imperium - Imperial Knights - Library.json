@@ -640,7 +640,8 @@
             "sortIndex": 2,
             "targetId": "185a-a9e3-9df5-c62f",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "a155-2ae6-1944-0ae7", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -1224,7 +1225,8 @@
             "sortIndex": 2,
             "targetId": "185a-a9e3-9df5-c62f",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "d5b7-8004-03b2-6fcb", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -9984,7 +9986,8 @@
             "sortIndex": 2,
             "targetId": "185a-a9e3-9df5-c62f",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Hexagrammaton", "id": "54d2-556f-780c-e815", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Invulnerable Save (5+*)", "id": "5527-5c2e-23b3-de58", "hidden": false, "targetId": "8552-862d-6a49-4879", "type": "profile"},
