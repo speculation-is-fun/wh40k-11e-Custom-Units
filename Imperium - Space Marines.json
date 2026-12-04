@@ -116230,6 +116230,14 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Damned Legionnaires points",
+            "id": "8492-ced4-cd27-0536",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "The 2nd+ unit is supposed to be 180 pts, cant figure out the point incrementing", "typeId": "9b8f-694b-e5e-b573"}]
           }
         ],
         "selectionEntryGroups": [
