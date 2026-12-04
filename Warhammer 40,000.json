@@ -20369,8 +20369,9 @@
                 "childId": "9249-acae-2882-d95",
                 "childName": "Faction: Black Templars",
                 "field": "selections",
+                "includeChildForces": true,
                 "includeChildSelections": true,
-                "scope": "force",
+                "scope": "roster",
                 "shared": true,
                 "type": "greaterThan",
                 "value": 0
