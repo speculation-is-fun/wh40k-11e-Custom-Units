@@ -20366,14 +20366,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "aab1-4f05-fabe-5ba5",
-                "childName": "Faction: Dark Angels",
+                "childId": "9249-acae-2882-d95",
+                "childName": "Faction: Black Templars",
                 "field": "selections",
                 "includeChildSelections": true,
                 "scope": "force",
                 "shared": true,
-                "type": "notEqualTo",
-                "value": 1
+                "type": "greaterThan",
+                "value": 0
               }
             ]
           }
