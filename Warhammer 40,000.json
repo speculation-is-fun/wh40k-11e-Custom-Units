@@ -20370,7 +20370,7 @@
                 "childName": "Faction: Dark Angels",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "roster",
+                "scope": "root-entry",
                 "shared": true,
                 "type": "lessThan",
                 "value": 1
