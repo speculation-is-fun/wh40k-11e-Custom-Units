@@ -20371,7 +20371,7 @@
                 "childName": "Faction: Dark Angels",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "bb9d-299a-ed60-2d8a",
+                "scope": "4ac9-fd30-1e3d-b249",
                 "shared": true,
                 "type": "lessThan",
                 "value": 1
