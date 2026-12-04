@@ -20361,7 +20361,6 @@
         "constraints": [{"id": "58f8-91ce-1414-4f1c", "field": "selections", "scope": "unit", "shared": true, "type": "max", "value": 1}],
         "modifiers": [
           {
-            "affects": "recursive",
             "field": "hidden",
             "type": "set",
             "value": true,
@@ -20371,9 +20370,9 @@
                 "childName": "Faction: Dark Angels",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "4ac9-fd30-1e3d-b249",
+                "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notEqualTo",
                 "value": 1
               }
             ]
