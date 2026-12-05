@@ -20369,9 +20369,9 @@
                 "childId": "aab1-4f05-fabe-5ba5",
                 "childName": "Faction: Dark Angels",
                 "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
                 "shared": true,
                 "type": "lessThan",
                 "value": 1
