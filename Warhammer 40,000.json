@@ -20359,7 +20359,6 @@
         "id": "d779-7811-3bfe-44d7",
         "collapsible": true,
         "hidden": true,
-        "categoryLinks": [{"name": "Faction: Dark Angels", "id": "faa1-9875-b42e-171c", "hidden": false, "primary": false, "targetId": "aab1-4f05-fabe-5ba5"}],
         "constraints": [{"id": "58f8-91ce-1414-4f1c", "field": "selections", "scope": "unit", "shared": true, "type": "max", "value": 1}],
         "modifiers": [
           {
