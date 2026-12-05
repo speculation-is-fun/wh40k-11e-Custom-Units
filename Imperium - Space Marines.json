@@ -26382,8 +26382,9 @@
       {
         "name": "Assault Squad [Legends]",
         "id": "ca4e-47d5-a704-8e5a",
+        "exportable": false,
         "hidden": false,
-        "import": true,
+        "import": false,
         "type": "unit",
         "categoryLinks": [
           {"name": "Infantry", "id": "242b-855c-a40d-2e91", "primary": true, "targetId": "cf47-a0d7-7207-29dc"},
@@ -27167,8 +27168,9 @@
       {
         "name": "Assault Squad with Jump Packs [Legends]",
         "id": "bfe7-b726-9158-d5ad",
+        "exportable": false,
         "hidden": false,
-        "import": true,
+        "import": false,
         "type": "unit",
         "categoryLinks": [
           {"name": "Infantry", "id": "24c6-a522-61cc-a876", "primary": true, "targetId": "cf47-a0d7-7207-29dc"},
