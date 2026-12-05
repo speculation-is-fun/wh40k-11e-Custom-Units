@@ -20408,7 +20408,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "This unit has the Deathwing keyword and +1 to wound rolls while within 6\" of another Deathwing unit",
+                    "$text": "This unit has the Deathwing keyword and +1 to wound rolls while within 3\" of another Deathwing unit",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -20444,7 +20444,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "This unit has the Dreadwing keyword and can reroll 1s to wound against enemy units below half strength.",
+                    "$text": "This unit has the Dreadwing keyword and can reroll 1s to hit against enemy units below half strength.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
