@@ -20371,7 +20371,7 @@
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": false,
-                "scope": "roster",
+                "scope": "primary-catalogue",
                 "shared": true,
                 "type": "lessThan",
                 "value": 1
