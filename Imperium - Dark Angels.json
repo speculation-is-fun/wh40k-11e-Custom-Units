@@ -209,8 +209,7 @@
         "categoryLinks": [{"name": "Dreadwing", "id": "8323-ed9a-c62f-e6a2", "hidden": false, "primary": false, "targetId": "6706-3f48-8160-6a51"}],
         "entryLinks": [
           {"name": "Crusade", "id": "5298-8408-6c6d-ef15", "hidden": false, "import": true, "targetId": "9a99-f13c-a667-e698", "type": "selectionEntryGroup"},
-          {"name": "Enhancements", "id": "4e4a-fea5-4657-938a", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "6c7a-e82d-d92d-cab9", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "4e4a-fea5-4657-938a", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ]
       },
       {

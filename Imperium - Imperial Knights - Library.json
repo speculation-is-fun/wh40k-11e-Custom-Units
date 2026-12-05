@@ -57,22 +57,8 @@
     "entryLinks": [
       {"name": "Knight Destrier", "id": "a482-c98a-21ce-b96e", "targetId": "10d8-d702-f556-5d3c", "type": "selectionEntry"},
       {"name": "Canis Rex", "id": "ef2c-2932-39f4-7228", "import": true, "targetId": "55fb-9c91-1a4f-3037", "type": "selectionEntry"},
-      {
-        "name": "Armiger Warglaive",
-        "id": "7d6e-b355-910c-aec4",
-        "import": true,
-        "targetId": "5bbd-c5d3-58d7-e391",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "5fd5-85c9-d2f6-e71a", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Armiger Helverin",
-        "id": "f36e-db42-6153-920a",
-        "import": true,
-        "targetId": "7314-3c4a-36ab-a594",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "c97e-00a3-13f0-e09f", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Armiger Warglaive", "id": "7d6e-b355-910c-aec4", "import": true, "targetId": "5bbd-c5d3-58d7-e391", "type": "selectionEntry"},
+      {"name": "Armiger Helverin", "id": "f36e-db42-6153-920a", "import": true, "targetId": "7314-3c4a-36ab-a594", "type": "selectionEntry"},
       {"name": "Knight Paladin", "id": "d717-5be0-9461-2123", "import": true, "targetId": "8441-8356-5e7c-69ee", "type": "selectionEntry"},
       {"name": "Knight Errant", "id": "2ae1-6c0d-8333-e82a", "import": true, "targetId": "9efd-ec72-353f-4b23", "type": "selectionEntry"},
       {"name": "Knight Gallant", "id": "680e-2d0-a218-c077", "import": true, "targetId": "eb4-4a67-11e9-3cb8", "type": "selectionEntry"},
@@ -96,15 +82,7 @@
       {"name": "Cerastus Knight Atrapos", "id": "fb98-f509-dbe3-8a3b", "hidden": false, "import": true, "targetId": "37a7-d156-1e4c-8fe1", "type": "selectionEntry"},
       {"name": "Questoris Knight Magaera", "id": "3aea-b57b-7630-6561", "hidden": false, "import": true, "targetId": "adfa-19fc-7337-7350", "type": "selectionEntry"},
       {"name": "Questoris Knight Styrix", "id": "a84-c96a-1763-fc13", "hidden": false, "import": true, "targetId": "f8f3-a438-1212-93e8", "type": "selectionEntry"},
-      {
-        "name": "Armiger Moirax",
-        "id": "f024-18c1-b49-9677",
-        "hidden": false,
-        "import": true,
-        "targetId": "e3dd-7e90-140a-b3ab",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "e3b4-8c5e-9942-15f7", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Armiger Moirax", "id": "f024-18c1-b49-9677", "hidden": false, "import": true, "targetId": "e3dd-7e90-140a-b3ab", "type": "selectionEntry"},
       {"name": "Code Chivalric", "id": "3a0d-e5af-8b23-bf11", "hidden": false, "import": true, "targetId": "9508-a2b1-713f-cf7b", "type": "selectionEntry"},
       {"name": "Knight Defender", "id": "91e0-4a0d-e473-991d", "import": true, "targetId": "f12b-ca2a-9c87-79bb", "type": "selectionEntry"},
       {"name": "Unseated Pilot", "id": "d76d-2328-f794-e832", "hidden": false, "import": true, "targetId": "d00a-8b19-9550-8388", "type": "selectionEntry"}

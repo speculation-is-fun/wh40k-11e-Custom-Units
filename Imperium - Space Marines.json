@@ -433,15 +433,7 @@
     ],
     "entryLinks": [
       {"name": "Detachment", "id": "e9ed-6763-ea0d-39fe", "hidden": false, "import": true, "targetId": "82cb-ba1-1aae-3b1d", "type": "selectionEntry"},
-      {
-        "name": "Aggressor Squad",
-        "id": "d0e-d643-2621-7cc9",
-        "hidden": false,
-        "import": true,
-        "targetId": "129d-2da5-66f3-f4ec",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "ba82-74b1-812d-57e6", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Aggressor Squad", "id": "d0e-d643-2621-7cc9", "hidden": false, "import": true, "targetId": "129d-2da5-66f3-f4ec", "type": "selectionEntry"},
       {
         "name": "Ancient in Terminator Armour",
         "id": "13b9-6251-7254-4b83",
@@ -451,15 +443,7 @@
         "type": "selectionEntry"
       },
       {"name": "Apothecary Biologis", "id": "63c3-df64-ac9f-cae", "hidden": false, "import": true, "targetId": "c6e9-c0c8-5f13-5771", "type": "selectionEntry"},
-      {
-        "name": "Assault Intercessor Squad",
-        "id": "c432-5254-8a25-6c8a",
-        "hidden": false,
-        "import": true,
-        "targetId": "a10b-fbfe-b1fa-6f0c",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "10b2-3af6-7d11-9fd9", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Assault Intercessor Squad", "id": "c432-5254-8a25-6c8a", "hidden": false, "import": true, "targetId": "a10b-fbfe-b1fa-6f0c", "type": "selectionEntry"},
       {
         "name": "Assault Squad [Legends]",
         "id": "db5-450b-5c4b-5743",
@@ -531,72 +515,30 @@
           }
         ]
       },
-      {
-        "name": "Ballistus Dreadnought",
-        "id": "fa66-cda4-10fa-4c69",
-        "hidden": false,
-        "import": true,
-        "targetId": "5dc7-aa6c-7053-cede",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "0bb5-e5f4-1b3c-6f24", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Ballistus Dreadnought", "id": "fa66-cda4-10fa-4c69", "hidden": false, "import": true, "targetId": "5dc7-aa6c-7053-cede", "type": "selectionEntry"},
       {"name": "Bike Squad [Legends]", "id": "b6b0-9449-1f70-6cfe", "hidden": false, "import": true, "targetId": "e6c4-3c73-1f0e-816d", "type": "selectionEntry"},
       {"name": "Bladeguard Ancient", "id": "b596-18b1-d905-fd1d", "hidden": false, "import": true, "targetId": "9ca5-e5f4-f85d-bcca", "type": "selectionEntry"},
       {"name": "Bladeguard Veteran Squad", "id": "be1a-7188-94e5-3cfe", "hidden": false, "import": true, "targetId": "7044-bf1-f949-c32d", "type": "selectionEntry"},
-      {
-        "name": "Brutalis Dreadnought",
-        "id": "f6b9-71b1-297a-c13a",
-        "hidden": false,
-        "import": true,
-        "targetId": "1c00-9398-b9e7-446a",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "e9cf-2f3d-70ce-4e28", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Captain in Gravis Armour",
-        "id": "152d-fdb1-dfcd-2251",
-        "hidden": false,
-        "import": true,
-        "targetId": "1d56-1cc3-de57-10e2",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "9dbb-6987-e3fe-7ea2", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Captain in Phobos Armour",
-        "id": "2632-9483-b17f-ff52",
-        "hidden": false,
-        "import": true,
-        "targetId": "a976-7cd5-9657-d91a",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "f198-3e59-1e85-aed2", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Brutalis Dreadnought", "id": "f6b9-71b1-297a-c13a", "hidden": false, "import": true, "targetId": "1c00-9398-b9e7-446a", "type": "selectionEntry"},
+      {"name": "Captain in Gravis Armour", "id": "152d-fdb1-dfcd-2251", "hidden": false, "import": true, "targetId": "1d56-1cc3-de57-10e2", "type": "selectionEntry"},
+      {"name": "Captain in Phobos Armour", "id": "2632-9483-b17f-ff52", "hidden": false, "import": true, "targetId": "a976-7cd5-9657-d91a", "type": "selectionEntry"},
       {
         "name": "Captain in Terminator Armour",
         "id": "5e35-ae82-23e4-bcef",
         "hidden": false,
         "import": true,
         "targetId": "dc24-dd64-5d97-df3c",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "d3a9-ff74-476a-19bb", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {"name": "Captain on Bike [Legends]", "id": "3497-256c-f286-a424", "hidden": false, "import": true, "targetId": "faf9-bf62-8eb5-a3cb", "type": "selectionEntry"},
-      {
-        "name": "Captain with Jump Pack",
-        "id": "959a-a3bc-4814-fa9a",
-        "hidden": false,
-        "import": true,
-        "targetId": "1319-45d-bb95-dfd4",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "2a59-fea6-29a1-2ea3", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Captain with Jump Pack", "id": "959a-a3bc-4814-fa9a", "hidden": false, "import": true, "targetId": "1319-45d-bb95-dfd4", "type": "selectionEntry"},
       {
         "name": "Centurion Assault Squad [Legends]",
         "id": "61b4-2eed-923d-90b1",
         "hidden": false,
         "import": true,
         "targetId": "2a8a-522d-51e4-3abc",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "1224-f9da-d997-5469", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Centurion Devastator Squad [Legends]",
@@ -604,8 +546,7 @@
         "hidden": false,
         "import": true,
         "targetId": "6ba0-cede-e278-f86b",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "378e-e0fe-14dc-eeb5", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Chaplain in Terminator Armour",
@@ -617,24 +558,8 @@
       },
       {"name": "Chaplain on Bike", "id": "618c-29ed-bec5-bd81", "hidden": false, "import": true, "targetId": "5d1d-2230-8199-3ab3", "type": "selectionEntry"},
       {"name": "Chaplain with Jump Pack", "id": "6b65-2af1-d055-eb4d", "hidden": false, "import": true, "targetId": "23f1-2df2-7085-cf41", "type": "selectionEntry"},
-      {
-        "name": "Command Squad [Legends]",
-        "id": "5303-3b14-f6dd-81f9",
-        "hidden": false,
-        "import": true,
-        "targetId": "78ae-14b4-56d0-cc9d",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "0e41-2556-b6dc-b42b", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Desolation Squad",
-        "id": "d7cd-4833-9dc7-6857",
-        "hidden": false,
-        "import": true,
-        "targetId": "a3ea-7a0d-fef8-23bf",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "3bb8-bcd3-99f0-418d", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Command Squad [Legends]", "id": "5303-3b14-f6dd-81f9", "hidden": false, "import": true, "targetId": "78ae-14b4-56d0-cc9d", "type": "selectionEntry"},
+      {"name": "Desolation Squad", "id": "d7cd-4833-9dc7-6857", "hidden": false, "import": true, "targetId": "a3ea-7a0d-fef8-23bf", "type": "selectionEntry"},
       {
         "name": "Dreadnought [Legends]",
         "id": "2d11-749e-9510-6657",
@@ -642,93 +567,32 @@
         "import": true,
         "targetId": "d204-13c6-dab1-ecdc",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Enhancements", "id": "6fe9-7fcf-50a5-566f", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "366f-50c5-f27b-b7d0", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "6fe9-7fcf-50a5-566f", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
       {"name": "Drop Pod", "id": "c4d5-4a1b-2b29-d473", "hidden": false, "import": true, "targetId": "4d57-c5c8-c1a1-e8a6", "type": "selectionEntry"},
-      {
-        "name": "Eliminator Squad",
-        "id": "be63-b837-d723-d3c6",
-        "hidden": false,
-        "import": true,
-        "targetId": "d6c3-e9d2-430d-6c2f",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "b9b4-0aa7-e9a0-b48d", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Eliminator Squad", "id": "be63-b837-d723-d3c6", "hidden": false, "import": true, "targetId": "d6c3-e9d2-430d-6c2f", "type": "selectionEntry"},
       {
         "name": "Eradicator Squad with Melta Rifles",
         "id": "1b37-d674-f2ef-6d3b",
         "hidden": false,
         "import": true,
         "targetId": "c570-c6ba-c9dc-5a44",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "80a8-a2b4-40d5-a6e1", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
-      {
-        "name": "Firestrike Servo-Turrets",
-        "id": "7d2-9663-8ccc-8595",
-        "hidden": false,
-        "import": true,
-        "targetId": "edf8-643b-cd1-3c11",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "7d70-406d-bb45-1f2b", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Gladiator Lancer",
-        "id": "774e-1b48-d9b4-84b8",
-        "hidden": false,
-        "import": true,
-        "targetId": "7814-107b-a498-96f6",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "ca8c-668e-5c97-62e5", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Gladiator Reaper",
-        "id": "67b0-bbc-b17-24f4",
-        "hidden": false,
-        "import": true,
-        "targetId": "ed20-824b-7419-aebc",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "aea2-25e5-6f85-fcb1", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Gladiator Valiant",
-        "id": "af30-8cda-c8d2-4ac3",
-        "hidden": false,
-        "import": true,
-        "targetId": "6b89-8147-9b6b-6db1",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "f9e6-6dd7-e078-b526", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Firestrike Servo-Turrets", "id": "7d2-9663-8ccc-8595", "hidden": false, "import": true, "targetId": "edf8-643b-cd1-3c11", "type": "selectionEntry"},
+      {"name": "Gladiator Lancer", "id": "774e-1b48-d9b4-84b8", "hidden": false, "import": true, "targetId": "7814-107b-a498-96f6", "type": "selectionEntry"},
+      {"name": "Gladiator Reaper", "id": "67b0-bbc-b17-24f4", "hidden": false, "import": true, "targetId": "ed20-824b-7419-aebc", "type": "selectionEntry"},
+      {"name": "Gladiator Valiant", "id": "af30-8cda-c8d2-4ac3", "hidden": false, "import": true, "targetId": "6b89-8147-9b6b-6db1", "type": "selectionEntry"},
       {
         "name": "Hammerfall Bunker [Legends]",
         "id": "75dd-d7a5-f45c-f90c",
         "hidden": false,
         "import": true,
         "targetId": "5882-9143-e7c5-ac11",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "dca8-8487-2cdb-8a48", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
-      {
-        "name": "Heavy Intercessor Squad",
-        "id": "44a8-9703-5aed-64f",
-        "hidden": false,
-        "import": true,
-        "targetId": "7324-e591-939b-b675",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "d943-fae0-90c3-ee96", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Hellblaster Squad",
-        "id": "4c8-e877-566b-a1ee",
-        "hidden": false,
-        "import": true,
-        "targetId": "7102-b3a4-9bfc-1b84",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "1c8d-e253-6fd9-a3c4", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Heavy Intercessor Squad", "id": "44a8-9703-5aed-64f", "hidden": false, "import": true, "targetId": "7324-e591-939b-b675", "type": "selectionEntry"},
+      {"name": "Hellblaster Squad", "id": "4c8-e877-566b-a1ee", "hidden": false, "import": true, "targetId": "7102-b3a4-9bfc-1b84", "type": "selectionEntry"},
       {
         "name": "Hunter [Legends]",
         "id": "d318-96c5-d134-fa02",
@@ -736,83 +600,16 @@
         "import": true,
         "targetId": "3ad-729-3235-4777",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Enhancements", "id": "46f1-4431-4d72-60ec", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "1e40-2d57-7aa8-9a61", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "46f1-4431-4d72-60ec", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
-      {
-        "name": "Impulsor",
-        "id": "3fe5-fdf6-5abc-c60f",
-        "hidden": false,
-        "import": true,
-        "targetId": "bfb1-7512-e1a3-9fa2",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "272d-047b-6385-aeba", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Inceptor Squad",
-        "id": "28ff-a147-b488-2411",
-        "hidden": false,
-        "import": true,
-        "targetId": "3e14-2a-d358-6ada",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "f772-c865-eb7f-5048", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Incursor Squad",
-        "id": "19ec-f615-a22c-431",
-        "hidden": false,
-        "import": true,
-        "targetId": "527c-120e-9e4e-9bfe",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "0f98-6df1-0814-511a", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Infernus Squad",
-        "id": "20b3-f504-9c79-bc74",
-        "hidden": false,
-        "import": true,
-        "targetId": "b007-fc7b-8e4a-b017",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "b6de-7559-c4ea-8b29", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Infiltrator Squad",
-        "id": "5c31-c468-f354-c0a6",
-        "hidden": false,
-        "import": true,
-        "targetId": "70dc-ed18-2788-b35a",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "b698-5799-092a-00dc", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Intercessor Squad",
-        "id": "85b1-eb9a-17a6-e5be",
-        "hidden": false,
-        "import": true,
-        "targetId": "8da0-4570-c3c-819f",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "4848-eaa9-b0c7-6d92", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Invictor Tactical Warsuit",
-        "id": "868c-850d-ca57-b4b7",
-        "hidden": false,
-        "import": true,
-        "targetId": "24df-fdd6-4d7b-fc0e",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "2231-0852-2165-fcaf", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Invader ATVs",
-        "id": "8b71-580f-ad19-83d7",
-        "hidden": false,
-        "import": true,
-        "targetId": "9c0c-18cf-0037-d2a2",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "3a52-bd6f-1bc2-f5f8", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Impulsor", "id": "3fe5-fdf6-5abc-c60f", "hidden": false, "import": true, "targetId": "bfb1-7512-e1a3-9fa2", "type": "selectionEntry"},
+      {"name": "Inceptor Squad", "id": "28ff-a147-b488-2411", "hidden": false, "import": true, "targetId": "3e14-2a-d358-6ada", "type": "selectionEntry"},
+      {"name": "Incursor Squad", "id": "19ec-f615-a22c-431", "hidden": false, "import": true, "targetId": "527c-120e-9e4e-9bfe", "type": "selectionEntry"},
+      {"name": "Infernus Squad", "id": "20b3-f504-9c79-bc74", "hidden": false, "import": true, "targetId": "b007-fc7b-8e4a-b017", "type": "selectionEntry"},
+      {"name": "Infiltrator Squad", "id": "5c31-c468-f354-c0a6", "hidden": false, "import": true, "targetId": "70dc-ed18-2788-b35a", "type": "selectionEntry"},
+      {"name": "Intercessor Squad", "id": "85b1-eb9a-17a6-e5be", "hidden": false, "import": true, "targetId": "8da0-4570-c3c-819f", "type": "selectionEntry"},
+      {"name": "Invictor Tactical Warsuit", "id": "868c-850d-ca57-b4b7", "hidden": false, "import": true, "targetId": "24df-fdd6-4d7b-fc0e", "type": "selectionEntry"},
+      {"name": "Invader ATVs", "id": "8b71-580f-ad19-83d7", "hidden": false, "import": true, "targetId": "9c0c-18cf-0037-d2a2", "type": "selectionEntry"},
       {
         "name": "Ironclad Dreadnought [Legends]",
         "id": "de65-a660-340f-96e8",
@@ -830,24 +627,8 @@
         "targetId": "760c-24f2-ac1e-162b",
         "type": "selectionEntry"
       },
-      {
-        "name": "Judiciar",
-        "id": "219b-58dd-df81-b99e",
-        "hidden": false,
-        "import": true,
-        "targetId": "8dcb-987c-1ab4-b976",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "5936-20e7-73bb-ec73", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Land Raider",
-        "id": "8c40-7f05-28ff-5e1a",
-        "hidden": false,
-        "import": true,
-        "targetId": "8cca-9318-3bec-d360",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "9afd-d072-803a-c037", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Judiciar", "id": "219b-58dd-df81-b99e", "hidden": false, "import": true, "targetId": "8dcb-987c-1ab4-b976", "type": "selectionEntry"},
+      {"name": "Land Raider", "id": "8c40-7f05-28ff-5e1a", "hidden": false, "import": true, "targetId": "8cca-9318-3bec-d360", "type": "selectionEntry"},
       {"name": "Land Raider Crusader", "id": "e7d6-b926-8592-d625", "hidden": false, "import": true, "targetId": "1d65-c592-2e16-b045", "type": "selectionEntry"},
       {"name": "Land Raider Redeemer", "id": "2b9d-9c13-9277-d157", "hidden": false, "import": true, "targetId": "d361-a36e-1448-264d", "type": "selectionEntry"},
       {
@@ -889,8 +670,7 @@
         "hidden": false,
         "import": true,
         "targetId": "f1b9-b2e8-4ccf-d6cb",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "efe3-9e9a-4850-35c0", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Librarian with Jump Pack [Legends]",
@@ -914,8 +694,7 @@
         "hidden": false,
         "import": true,
         "targetId": "fe0e-6070-e7b-d4b8",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "1ee9-7bd0-197d-4893", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {"name": "Apothecary", "id": "a74c-27a6-a054-e13c", "hidden": false, "import": true, "targetId": "8a9d-11f-fad-bd0f", "type": "selectionEntry"},
       {
@@ -924,18 +703,9 @@
         "hidden": false,
         "import": true,
         "targetId": "6dfd-beb0-5b01-b21e",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "f388-34a8-23ca-f888", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
-      {
-        "name": "Lieutenant with Combi-weapon",
-        "id": "ec05-3b74-7fd8-343",
-        "hidden": false,
-        "import": true,
-        "targetId": "109f-f71d-56-d9eb",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "05b4-8072-148a-9992", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Lieutenant with Combi-weapon", "id": "ec05-3b74-7fd8-343", "hidden": false, "import": true, "targetId": "109f-f71d-56-d9eb", "type": "selectionEntry"},
       {
         "name": "Thunderfire Cannon [Legends]",
         "id": "c0c8-ed41-35d7-d004",
@@ -943,10 +713,7 @@
         "import": true,
         "targetId": "2fa7-e488-c012-4af1",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Enhancements", "id": "f80a-6325-79a6-038c", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "1d24-8c57-86f2-acef", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "f80a-6325-79a6-038c", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
       {
         "name": "Outrider Squad",
@@ -965,15 +732,7 @@
         "targetId": "699f-a59e-baa6-ba8b",
         "type": "selectionEntry"
       },
-      {
-        "name": "Rhino",
-        "id": "efc9-2aff-c5b-6790",
-        "hidden": false,
-        "import": true,
-        "targetId": "a14e-75ca-ef91-397f",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "37db-115a-6636-924e", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Rhino", "id": "efc9-2aff-c5b-6790", "hidden": false, "import": true, "targetId": "a14e-75ca-ef91-397f", "type": "selectionEntry"},
       {
         "name": "Predator Annihilator [Legends]",
         "id": "57a1-1350-9b3c-9452",
@@ -981,29 +740,10 @@
         "import": true,
         "targetId": "31a-6c3e-5843-4023",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Enhancements", "id": "761b-7cc4-be96-7254", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "10f4-cfb8-3196-c156", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "761b-7cc4-be96-7254", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
-      {
-        "name": "Repulsor Executioner",
-        "id": "6d49-e23e-978b-7160",
-        "hidden": false,
-        "import": true,
-        "targetId": "9259-f166-15f2-7f79",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "dabd-33a3-66bd-9a92", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Lieutenant",
-        "id": "9770-3a56-619e-f390",
-        "hidden": false,
-        "import": true,
-        "targetId": "ce15-e87e-7cff-b129",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "9fde-7bac-5456-692b", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Repulsor Executioner", "id": "6d49-e23e-978b-7160", "hidden": false, "import": true, "targetId": "9259-f166-15f2-7f79", "type": "selectionEntry"},
+      {"name": "Lieutenant", "id": "9770-3a56-619e-f390", "hidden": false, "import": true, "targetId": "ce15-e87e-7cff-b129", "type": "selectionEntry"},
       {
         "name": "Relic Terminator Squad [Legends]",
         "id": "9f08-f0fd-cfdd-57b1",
@@ -1020,20 +760,9 @@
         "import": true,
         "targetId": "d4c8-dd6a-cd7a-ccc3",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Enhancements", "id": "3a38-bcba-7e2d-938f", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "9da8-be4d-f5a0-cdf8", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "3a38-bcba-7e2d-938f", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
-      {
-        "name": "Redemptor Dreadnought",
-        "id": "fcb6-80ca-22a-4771",
-        "hidden": false,
-        "import": true,
-        "targetId": "1d94-b3c8-9205-827e",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "7400-cd9e-b7d4-36b8", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Redemptor Dreadnought", "id": "fcb6-80ca-22a-4771", "hidden": false, "import": true, "targetId": "1d94-b3c8-9205-827e", "type": "selectionEntry"},
       {"name": "Ancient", "id": "cd69-af58-774-d387", "hidden": false, "import": true, "targetId": "6562-d718-b8e0-c457", "type": "selectionEntry"},
       {
         "name": "Primaris Company Champion [Legends]",
@@ -1050,20 +779,9 @@
         "import": true,
         "targetId": "ed11-25b9-a0eb-89f4",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Enhancements", "id": "a3e5-17ed-74ce-fae5", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "f208-7f03-536f-978d", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "a3e5-17ed-74ce-fae5", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
-      {
-        "name": "Librarian",
-        "id": "b62e-cd23-d338-8142",
-        "hidden": false,
-        "import": true,
-        "targetId": "78eb-9334-f5c0-6095",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "45fe-43fd-c7c1-dd8e", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Librarian", "id": "b62e-cd23-d338-8142", "hidden": false, "import": true, "targetId": "78eb-9334-f5c0-6095", "type": "selectionEntry"},
       {"name": "Chaplain", "id": "dfb5-f763-308d-e0d9", "hidden": false, "import": true, "targetId": "ceb5-55c7-2d49-d952", "type": "selectionEntry"},
       {
         "name": "Reiver Squad",
@@ -1074,25 +792,9 @@
         "type": "selectionEntry",
         "entryLinks": [{"name": "Hexagrammaton", "id": "0cd7-71a4-7405-133f", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
       },
-      {
-        "name": "Captain",
-        "id": "91e3-a419-8c58-98f5",
-        "hidden": false,
-        "import": true,
-        "targetId": "6c10-5b51-5bc0-8d2c",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "df70-0d24-0018-db3d", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Captain", "id": "91e3-a419-8c58-98f5", "hidden": false, "import": true, "targetId": "6c10-5b51-5bc0-8d2c", "type": "selectionEntry"},
       {"name": "Techmarine", "id": "c7ef-84b1-fdf5-c5a8", "hidden": false, "import": true, "targetId": "e671-cd3a-2b03-3954", "type": "selectionEntry"},
-      {
-        "name": "Repulsor",
-        "id": "b6f6-3b6d-2508-7c12",
-        "hidden": false,
-        "import": true,
-        "targetId": "e8e-fc5c-c689-99ca",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "81a1-4d01-1ac4-f808", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Repulsor", "id": "b6f6-3b6d-2508-7c12", "hidden": false, "import": true, "targetId": "e8e-fc5c-c689-99ca", "type": "selectionEntry"},
       {
         "name": "Scout Sniper Squad [Legends]",
         "id": "b90d-26e-4e1e-73ab",
@@ -1109,24 +811,8 @@
           }
         ]
       },
-      {
-        "name": "Scout Squad",
-        "id": "3c0a-10a9-8f84-26a3",
-        "hidden": false,
-        "import": true,
-        "targetId": "1117-cda-7f74-196b",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "6f52-3809-a31e-6d6e", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Terminator Squad",
-        "id": "13d8-1933-472c-80ed",
-        "hidden": false,
-        "import": true,
-        "targetId": "4808-a80b-309a-7933",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "fb26-fd83-3942-a669", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Scout Squad", "id": "3c0a-10a9-8f84-26a3", "hidden": false, "import": true, "targetId": "1117-cda-7f74-196b", "type": "selectionEntry"},
+      {"name": "Terminator Squad", "id": "13d8-1933-472c-80ed", "hidden": false, "import": true, "targetId": "4808-a80b-309a-7933", "type": "selectionEntry"},
       {
         "name": "Whirlwind [Legends]",
         "id": "ebdf-f4d8-e8bd-2bb7",
@@ -1134,28 +820,16 @@
         "import": true,
         "targetId": "ae85-3e33-217d-7413",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Enhancements", "id": "e13c-52d5-a3de-66c4", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "8eb8-d794-b5b0-7b1e", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "e13c-52d5-a3de-66c4", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
-      {
-        "name": "Terminator Assault Squad",
-        "id": "adb8-cae3-4bd2-e08e",
-        "hidden": false,
-        "import": true,
-        "targetId": "ae9a-10e3-8091-20",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "975e-e8b0-bcff-b208", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Terminator Assault Squad", "id": "adb8-cae3-4bd2-e08e", "hidden": false, "import": true, "targetId": "ae9a-10e3-8091-20", "type": "selectionEntry"},
       {
         "name": "Vanguard Veteran Squad with Jump Packs",
         "id": "3f75-2c71-6fdb-6fc3",
         "hidden": false,
         "import": true,
         "targetId": "9e9c-bf4d-2d40-be82",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "16fe-bd60-1205-b933", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Stormtalon Gunship [Legends]",
@@ -1173,24 +847,8 @@
         "targetId": "469b-3370-30f3-473a",
         "type": "selectionEntry"
       },
-      {
-        "name": "Suppressor Squad",
-        "id": "dd1b-428a-9463-f1ee",
-        "hidden": false,
-        "import": true,
-        "targetId": "97f6-b1f8-c72d-e826",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "ce9b-31d2-4df5-a8d4", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Storm Speeder Hailstrike",
-        "id": "5cba-2616-bbb4-771d",
-        "hidden": false,
-        "import": true,
-        "targetId": "9cb9-9ab5-727f-80e5",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "c66b-6579-33ae-0bdc", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Suppressor Squad", "id": "dd1b-428a-9463-f1ee", "hidden": false, "import": true, "targetId": "97f6-b1f8-c72d-e826", "type": "selectionEntry"},
+      {"name": "Storm Speeder Hailstrike", "id": "5cba-2616-bbb4-771d", "hidden": false, "import": true, "targetId": "9cb9-9ab5-727f-80e5", "type": "selectionEntry"},
       {
         "name": "Stalker [Legends]",
         "id": "66d7-24ac-9496-23be",
@@ -1198,29 +856,17 @@
         "import": true,
         "targetId": "adcd-2954-5a7f-d7ed",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Enhancements", "id": "d99a-7b73-87b1-87c8", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "b783-af28-228e-2fc4", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "d99a-7b73-87b1-87c8", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
       {"name": "Sternguard Veteran Squad", "id": "bc4e-8331-8179-255b", "hidden": false, "import": true, "targetId": "907f-11-c4d1-ec21", "type": "selectionEntry"},
-      {
-        "name": "Storm Speeder Hammerstrike",
-        "id": "44fa-abe-61ee-c8ab",
-        "hidden": false,
-        "import": true,
-        "targetId": "9489-445c-f950-7292",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "d311-3b72-3de3-7263", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Storm Speeder Hammerstrike", "id": "44fa-abe-61ee-c8ab", "hidden": false, "import": true, "targetId": "9489-445c-f950-7292", "type": "selectionEntry"},
       {
         "name": "Storm Speeder Thunderstrike",
         "id": "e1c7-4bd8-ebad-6154",
         "hidden": false,
         "import": true,
         "targetId": "993a-9cbc-8052-e40",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "d5d5-9bb9-4962-701f", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Stormhawk Interceptor [Legends]",
@@ -1237,10 +883,7 @@
         "import": true,
         "targetId": "cb6d-201f-4888-3027",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Enhancements", "id": "ed42-2fc2-6b75-5922", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "1777-953a-3e9d-eade", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "ed42-2fc2-6b75-5922", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
       {
         "name": "Kratos [Legends]",
@@ -1268,8 +911,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "e946-8b0d-5bad-d7cc", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "8c27-605e-5bdf-8f80", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "e946-8b0d-5bad-d7cc", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -1434,8 +1076,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "7bce-c035-47f8-eea1", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "87d3-ca81-88fc-d410", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "7bce-c035-47f8-eea1", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -1583,8 +1224,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "7745-6bf2-fcc0-eaa0", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "e5d0-5ef6-f35d-fbf6", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "7745-6bf2-fcc0-eaa0", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -1732,8 +1372,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "f1fb-86dd-5247-f0a8", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "8c86-016c-dd67-0ced", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "f1fb-86dd-5247-f0a8", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [{"name": "Blast", "id": "0a23-d583-c991-c8ce", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}],
         "modifierGroups": [
@@ -1877,8 +1516,7 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          },
-          {"name": "Hexagrammaton", "id": "b555-5390-91cc-142a", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          }
         ],
         "modifierGroups": [
           {
@@ -2497,8 +2135,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "2537-3426-1208-8008", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "a834-a513-c35f-5784", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "2537-3426-1208-8008", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -2663,8 +2300,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "6ed6-4c94-d5d2-f1a6", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "bd80-8fad-f36e-cfa3", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "6ed6-4c94-d5d2-f1a6", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -2829,8 +2465,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "e864-46a6-a805-e94d", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "7d27-341c-679e-d5d5", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "e864-46a6-a805-e94d", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -2995,8 +2630,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "d65a-403d-6c80-deec", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "6999-645a-ce3e-4764", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "d65a-403d-6c80-deec", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -3161,8 +2795,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "6493-4f37-a1a9-a3d3", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "bc4d-906c-2b17-d040", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "6493-4f37-a1a9-a3d3", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -3327,8 +2960,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "a7c9-5808-c526-6843", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "ec74-785a-0be8-f195", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "a7c9-5808-c526-6843", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -3493,8 +3125,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "a492-d532-7aef-ac6f", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "c701-19e1-e429-78fb", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "a492-d532-7aef-ac6f", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -4136,8 +3767,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "94e5-8247-f9b2-75ec", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "5512-b7ba-15c1-e995", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "94e5-8247-f9b2-75ec", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -4285,8 +3915,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "60f5-66e6-9c1f-a472", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "bc5c-fe65-a261-0713", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "60f5-66e6-9c1f-a472", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -4434,8 +4063,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "20b3-0aeb-db94-5544", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "4c1a-f92c-dd3a-2789", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "20b3-0aeb-db94-5544", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -4749,8 +4377,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "4ed7-18f6-299a-70e8", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "3f05-1013-4097-f24a", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "4ed7-18f6-299a-70e8", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -4915,8 +4542,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "6a75-46fe-6fbf-745a", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "c8e8-2178-abf4-cc8a", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "6a75-46fe-6fbf-745a", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -5080,8 +4706,7 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          },
-          {"name": "Hexagrammaton", "id": "2cd6-dc46-f168-06ef", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          }
         ],
         "modifierGroups": [
           {
@@ -5245,8 +4870,7 @@
             "sortIndex": 1,
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
-          },
-          {"name": "Hexagrammaton", "id": "61e4-7628-31e5-065c", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          }
         ],
         "modifierGroups": [
           {
@@ -5411,8 +5035,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "839c-d204-9b05-3546", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "956d-2d80-8be0-6c75", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "839c-d204-9b05-3546", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -5577,8 +5200,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "cbb1-23ae-b37b-193e", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "8e1f-ac8b-1e32-f3cf", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "cbb1-23ae-b37b-193e", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -5865,24 +5487,8 @@
           }
         ]
       },
-      {
-        "name": "Astraeus",
-        "id": "32de-a3b5-56f5-60b6",
-        "hidden": false,
-        "import": true,
-        "targetId": "98db-fff3-b1b2-e22f",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "2ea9-7c1c-9861-40ec", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
-      {
-        "name": "Thunderhawk Gunship",
-        "id": "374a-c2f0-2a2c-4d63",
-        "hidden": false,
-        "import": true,
-        "targetId": "3416-dfee-84ee-e21d",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "f48c-1873-5a79-3d3a", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Astraeus", "id": "32de-a3b5-56f5-60b6", "hidden": false, "import": true, "targetId": "98db-fff3-b1b2-e22f", "type": "selectionEntry"},
+      {"name": "Thunderhawk Gunship", "id": "374a-c2f0-2a2c-4d63", "hidden": false, "import": true, "targetId": "3416-dfee-84ee-e21d", "type": "selectionEntry"},
       {
         "name": "Devastator Squad",
         "id": "35c-409a-cf8e-870a",
@@ -5890,7 +5496,6 @@
         "import": true,
         "targetId": "3f4c-1e67-66dc-ffa5",
         "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "cf2a-3e0e-72bd-e76e", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -5932,8 +5537,7 @@
         "hidden": false,
         "import": true,
         "targetId": "525c-7e0-b0de-8a6f",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "95b1-037f-98c0-1c8e", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Deimos Predator [Legends]",
@@ -5942,10 +5546,7 @@
         "import": true,
         "targetId": "534d-4e94-5a8a-75ae",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Enhancements", "id": "378c-bb15-57b6-d460", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "7058-07e0-833f-6034", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "378c-bb15-57b6-d460", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
       {
         "name": "Chaplain Venerable Dreadnought [Legends]",
@@ -6070,10 +5671,7 @@
         "import": true,
         "targetId": "1051-f1e8-4ef2-4575",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Enhancements", "id": "651c-da4b-9279-01a8", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "d6db-41e8-91c8-39fa", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "651c-da4b-9279-01a8", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
       {
         "name": "Tarantula Air Defense Battery [Legends]",
@@ -6090,10 +5688,7 @@
         "import": true,
         "targetId": "60cb-cc1-c820-86f5",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Enhancements", "id": "8e3b-8390-797a-2c84", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "fb44-42ef-7752-6478", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "8e3b-8390-797a-2c84", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
       {
         "name": "Rhino Primaris [Legends]",
@@ -6118,18 +5713,9 @@
         "hidden": false,
         "import": true,
         "targetId": "cdd9-efda-95-e7b2",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "98e8-bdd1-63a9-38e5", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
-      {
-        "name": "Company Heroes",
-        "id": "8a1e-45c9-7719-b8c3",
-        "hidden": false,
-        "import": true,
-        "targetId": "2f2e-d99b-b235-163a",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "41c0-3503-6612-a5f1", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Company Heroes", "id": "8a1e-45c9-7719-b8c3", "hidden": false, "import": true, "targetId": "2f2e-d99b-b235-163a", "type": "selectionEntry"},
       {
         "name": "Order of Battle",
         "id": "b013-5371-9474-ec33",
@@ -6176,23 +5762,14 @@
         "targetId": "3fe2-9d72-8251-adb4",
         "type": "selectionEntry"
       },
-      {
-        "name": "Land Speeder",
-        "id": "031c-5afa-268d-9b47",
-        "hidden": false,
-        "import": true,
-        "targetId": "2e1f-9342-f5e8-37ab",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "b1e4-0026-1b12-eaea", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Land Speeder", "id": "031c-5afa-268d-9b47", "hidden": false, "import": true, "targetId": "2e1f-9342-f5e8-37ab", "type": "selectionEntry"},
       {
         "name": "Eradicator Squad with Heavy Bolters",
         "id": "a5ca-1425-805a-360d",
         "hidden": false,
         "import": true,
         "targetId": "3bc7-8328-a080-3958",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "ac7b-b227-d813-f2ba", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Judiciar Xacharus [Legends]",
@@ -6211,15 +5788,7 @@
         "targetId": "c550-de70-074f-9210",
         "type": "selectionEntry"
       },
-      {
-        "name": "Captain on Bike",
-        "id": "a388-53ee-bb25-8639",
-        "hidden": false,
-        "import": true,
-        "targetId": "83d3-9dad-4b14-9969",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "62a8-6253-eae0-cd65", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Captain on Bike", "id": "a388-53ee-bb25-8639", "hidden": false, "import": true, "targetId": "83d3-9dad-4b14-9969", "type": "selectionEntry"},
       {
         "name": "Watch Captain Artemis",
         "id": "8177-fd99-1158-6ba0",
@@ -6749,8 +6318,7 @@
         "hidden": false,
         "import": true,
         "targetId": "9e12-4df1-1e85-04a7",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "bbc9-d9f5-b265-cef1", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Land Raider Commander [Custom Units]",
@@ -6767,10 +6335,7 @@
         "import": true,
         "targetId": "d6f2-b68c-4df6-c0b5",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Enhancements", "id": "4c9f-9171-dfe8-7f9e", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "6c08-0d03-0b55-c99a", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "4c9f-9171-dfe8-7f9e", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
       {
         "name": "Arquitor Bombard [Legends] [Custom Units]",
@@ -6779,10 +6344,7 @@
         "import": true,
         "targetId": "9ee5-d3ab-1837-88b1",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Enhancements", "id": "d6cc-57ff-d205-8ff4", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "b595-0976-95af-cf49", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "d6cc-57ff-d205-8ff4", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
       {
         "name": "Moritat [Custom Units]",
@@ -6829,15 +6391,7 @@
           }
         ]
       },
-      {
-        "name": "Praetor [Custom Units]",
-        "id": "f70a-2881-cddb-4392",
-        "hidden": false,
-        "import": true,
-        "targetId": "a9d7-a530-4f0d-aca9",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "b90d-c7f8-3812-bd72", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Praetor [Custom Units]", "id": "f70a-2881-cddb-4392", "hidden": false, "import": true, "targetId": "a9d7-a530-4f0d-aca9", "type": "selectionEntry"},
       {
         "name": "Apothecary in Terminator Armour [Custom Unit]",
         "id": "6452-d9fb-6974-9b25",
@@ -6852,8 +6406,7 @@
         "hidden": false,
         "import": true,
         "targetId": "73ae-00ee-af92-7e9a",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "1856-a2a7-00a9-fe22", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Tactical Squad [Custom Units]",
@@ -6861,8 +6414,7 @@
         "hidden": false,
         "import": true,
         "targetId": "799c-9dd8-858d-4dd3",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "b315-5e9f-2af0-9f3f", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Seeker Squad [Custom Units]",
@@ -6870,8 +6422,7 @@
         "hidden": false,
         "import": true,
         "targetId": "7a8d-56b6-26b6-a4af",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "80c5-3146-6416-b9a5", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Heavy Outrider Squad [Custom Units]",
@@ -6879,8 +6430,7 @@
         "hidden": false,
         "import": true,
         "targetId": "6fa3-a462-cf8e-a4e5",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "95b1-40f6-2e05-fdcb", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Siege Breaker [Custom Units]",
@@ -6889,10 +6439,7 @@
         "import": true,
         "targetId": "9b94-0cf5-d6ca-e638",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Warlord", "id": "d48e-c109-809b-8a39", "hidden": false, "import": true, "targetId": "caa-f869-3cbd-b48e", "type": "selectionEntry"},
-          {"name": "Hexagrammaton", "id": "609f-7774-ed0a-5e88", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Warlord", "id": "d48e-c109-809b-8a39", "hidden": false, "import": true, "targetId": "caa-f869-3cbd-b48e", "type": "selectionEntry"}]
       },
       {
         "name": "Jetbike Squadron [Custom Units]",
@@ -6900,8 +6447,7 @@
         "hidden": false,
         "import": true,
         "targetId": "4d9d-1ef0-b920-57de",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "afe1-e02f-6b24-e7b0", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Vindicator Laser Destroyer [Legends]",
@@ -6929,8 +6475,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Enhancements", "id": "dc39-2229-3ae8-2144", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "7861-6de7-9e37-ebf2", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Enhancements", "id": "dc39-2229-3ae8-2144", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "modifierGroups": [
           {
@@ -7075,8 +6620,7 @@
         "hidden": false,
         "import": true,
         "targetId": "b691-d586-45ab-7799",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "9edd-9179-9c5b-1af1", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {"name": "Strats", "id": "7f81-5f0b-58c6-1ff6", "hidden": false, "import": true, "targetId": "bff5-0280-f426-cc52", "type": "selectionEntryGroup"},
       {
@@ -7085,8 +6629,7 @@
         "hidden": false,
         "import": true,
         "targetId": "aa80-cc86-93ac-16e9",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "8ebe-d2d8-f0e4-7e6e", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Glaive [Legends] [Custom Units]",
@@ -7094,8 +6637,7 @@
         "hidden": false,
         "import": true,
         "targetId": "e405-7147-d1bc-d43c",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "5149-8fbe-f6ef-a28f", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Chapter Master [Custom Units]",
@@ -7137,15 +6679,7 @@
         "targetId": "fad7-57e7-0d89-add7",
         "type": "selectionEntry"
       },
-      {
-        "name": "Land Raider Tempest",
-        "id": "6e54-370e-2a05-897e",
-        "hidden": false,
-        "import": true,
-        "targetId": "707e-5dc1-d8ad-5ace",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "18c7-7242-67dd-9ab9", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
-      },
+      {"name": "Land Raider Tempest", "id": "6e54-370e-2a05-897e", "hidden": false, "import": true, "targetId": "707e-5dc1-d8ad-5ace", "type": "selectionEntry"},
       {
         "name": "Araknae Quad Accelerator Platform",
         "id": "460a-4a37-cba0-8cec",
@@ -7183,8 +6717,7 @@
         "hidden": false,
         "import": true,
         "targetId": "0a98-815b-9c94-9984",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "Hexagrammaton", "id": "8c4b-837e-f134-ae6c", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Leviathan Dreadnought [Legends]",
@@ -7201,10 +6734,7 @@
         "import": true,
         "targetId": "a152-f7ac-daeb-50c5",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Hexagrammaton", "id": "0848-21b7-8ff8-4954", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"},
-          {"name": "Enhancements", "id": "bc05-6105-912c-6fa0", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "bc05-6105-912c-6fa0", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
       {
         "name": "Assault Squad with Jump Packs [Custom Units]",
@@ -7213,10 +6743,7 @@
         "import": true,
         "targetId": "831f-e1ff-f15f-eb5c",
         "type": "selectionEntry",
-        "entryLinks": [
-          {"name": "Hexagrammaton", "id": "e9ae-8e4a-384e-6089", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"},
-          {"name": "Enhancements", "id": "f345-1a61-7ca7-ef3b", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
-        ]
+        "entryLinks": [{"name": "Enhancements", "id": "f345-1a61-7ca7-ef3b", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
       {
         "name": "Stone Falcon Gunship [Custom Units]",
@@ -113962,8 +113489,7 @@
             "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           },
-          {"name": "Hexagrammaton", "id": "4e4c-91b3-c41f-d844", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"},
-          {"name": "Hexagrammaton", "id": "b43c-7989-bad9-b9fc", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+          {"name": "Hexagrammaton", "id": "4e4c-91b3-c41f-d844", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Combat Doctrines", "id": "8cdb-19bd-eb38-1f46", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
