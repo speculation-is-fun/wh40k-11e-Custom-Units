@@ -115619,7 +115619,7 @@
                     "repeats": 1,
                     "scope": "parent",
                     "type": "atLeast",
-                    "value": 2,
+                    "value": 1,
                     "conditions": [
                       {"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "before", "value": 1},
                       {"childId": "84bd-23df-b29a-d4aa", "childName": "Damned Legionnaries", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
@@ -115658,14 +115658,6 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
-          },
-          {
-            "name": "Damned Legionnaires points",
-            "id": "8492-ced4-cd27-0536",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "The 2nd+ unit is supposed to be 180 pts, cant figure out the point incrementing", "typeId": "9b8f-694b-e5e-b573"}]
           }
         ],
         "selectionEntryGroups": [
