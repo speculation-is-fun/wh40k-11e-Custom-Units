@@ -20371,7 +20371,7 @@
                 "field": "selections",
                 "includeChildForces": true,
                 "includeChildSelections": true,
-                "scope": "primary-catalogue",
+                "scope": "sys-352e-adc2-7639-d610",
                 "shared": true,
                 "type": "lessThan",
                 "value": 1
