@@ -20365,33 +20365,15 @@
             "field": "hidden",
             "type": "set",
             "value": true,
-            "conditionGroups": [
+            "conditions": [
               {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "9249-acae-2882-d95",
-                    "childName": "Faction: Black Templars",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "aab1-4f05-fabe-5ba5",
-                    "childName": "Faction: Dark Angels",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
+                "childId": "470a-6daa-9014-12df",
+                "childName": "Imperium - Adeptus Astartes - Dark Angels",
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
               }
             ]
           }
