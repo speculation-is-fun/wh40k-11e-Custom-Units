@@ -20360,6 +20360,42 @@
         "collapsible": true,
         "hidden": false,
         "constraints": [{"id": "58f8-91ce-1414-4f1c", "field": "selections", "scope": "unit", "shared": true, "type": "max", "value": 1}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "9249-acae-2882-d95",
+                    "childName": "Faction: Black Templars",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "aab1-4f05-fabe-5ba5",
+                    "childName": "Faction: Dark Angels",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Deathwing",
