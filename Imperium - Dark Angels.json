@@ -48,7 +48,8 @@
       {"name": "Paladin", "id": "b9e3-9954-49ba-84a7", "hidden": false},
       {"name": "Naufragia", "id": "d915-f4be-54d4-b0fd", "hidden": false},
       {"name": "Firebringer", "id": "986f-3d5e-c1e0-e2ed", "hidden": false},
-      {"name": "Squire Squad", "id": "1a55-08b0-712d-80ba", "hidden": false}
+      {"name": "Squire Squad", "id": "1a55-08b0-712d-80ba", "hidden": false},
+      {"name": "Dreadwing Interemptors", "id": "0e49-f2c8-1c81-8e06", "hidden": false}
     ],
     "entryLinks": [
       {"name": "Azrael", "id": "f6b9-ebd3-b25d-5ea8", "hidden": false, "import": true, "targetId": "81bd-ce4e-229f-a88", "type": "selectionEntry"},
@@ -9474,11 +9475,11 @@
           {"name": "Infantry", "id": "713e-e6e9-ae42-3c1e", "hidden": false, "primary": true, "targetId": "cf47-a0d7-7207-29dc"},
           {"name": "Imperium", "id": "a74f-e723-f916-180b", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
           {"name": "Tacticus", "id": "edb1-757b-aa51-d77a", "hidden": false, "primary": false, "targetId": "5179-8ede-45e3-49a2"},
-          {"name": "Sternguard Veteran Squad", "id": "1142-9afb-0a1e-87fe", "hidden": false, "primary": false, "targetId": "e05e-b4e4-6db0-5d42"},
           {"name": "Faction: Adeptus Astartes", "id": "d118-cc37-52a2-b616", "hidden": false, "primary": false, "targetId": "6e7-40c-58d9-e402"},
           {"name": "Explosives", "id": "de9f-7f68-43ab-a380", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
           {"name": "Dreadwing", "id": "0325-3718-abbd-d87f", "hidden": false, "primary": false, "targetId": "6706-3f48-8160-6a51"},
-          {"name": "Custom Units", "id": "8930-6b0e-62ee-acf2", "hidden": false, "primary": false, "targetId": "e875-4d09-70f8-e315"}
+          {"name": "Custom Units", "id": "8930-6b0e-62ee-acf2", "hidden": false, "primary": false, "targetId": "e875-4d09-70f8-e315"},
+          {"name": "Dreadwing Interemptors", "id": "8a98-c78f-df50-6ab6", "hidden": false, "primary": false, "targetId": "0e49-f2c8-1c81-8e06"}
         ],
         "constraints": [
           {"id": "dd69-4af3-66cf-e9a4", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 3},
@@ -9708,25 +9709,6 @@
             ]
           },
           {
-            "affects": "self.entries.recursive.profiles.Unit",
-            "field": "bef7-942a-1a23-59f8",
-            "type": "increment",
-            "value": 1,
-            "conditions": [
-              {
-                "childId": "7709-796b-3022-31fe",
-                "childName": "Pedro Kantor",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
             "value": 15,
@@ -9745,8 +9727,8 @@
                     "conditions": [
                       {"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "before", "value": 1},
                       {
-                        "childId": "e05e-b4e4-6db0-5d42",
-                        "childName": "Sternguard Veteran Squad",
+                        "childId": "0e49-f2c8-1c81-8e06",
+                        "childName": "Dreadwing Interemptors",
                         "field": "selections",
                         "scope": "self",
                         "shared": true,
