@@ -20359,7 +20359,7 @@
         "id": "d779-7811-3bfe-44d7",
         "collapsible": true,
         "hidden": false,
-        "constraints": [{"id": "58f8-91ce-1414-4f1c", "field": "selections", "scope": "unit", "shared": true, "type": "max", "value": 1}],
+        "constraints": [{"id": "58f8-91ce-1414-4f1c", "field": "selections", "scope": "model-or-unit", "shared": true, "type": "max", "value": 1}],
         "modifiers": [
           {
             "field": "hidden",
