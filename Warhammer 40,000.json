@@ -20372,7 +20372,7 @@
                 "field": "selections",
                 "scope": "primary-catalogue",
                 "shared": true,
-                "type": "instanceOf",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
