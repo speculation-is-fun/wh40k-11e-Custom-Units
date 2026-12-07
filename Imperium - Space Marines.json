@@ -117817,7 +117817,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "categoryLinks": [{"name": "Priority Assets", "id": "8e37-8741-20ef-3018", "hidden": false, "primary": false, "targetId": "0936-9767-1cc7-52ae"}],
+            "categoryLinks": [{"name": "Take and Hold", "id": "73a8-220b-ba69-16fc", "hidden": false, "primary": false, "targetId": "1cc1-f11a-4e8f-1bcc"}],
             "constraints": [{"id": "e3fc-147b-7802-ac8e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [
               {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
