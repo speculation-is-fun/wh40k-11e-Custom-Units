@@ -2348,7 +2348,7 @@
         ],
         "constraints": [{"id": "c975-ec44-4490-ad47", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 110},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -2356,6 +2356,7 @@
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
           {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
           {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
         ],
@@ -2414,13 +2415,7 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "- If this unit’s Chaplain Grimaldus model is destroyed, this unit’s remaining Cenobyte Servitor models are also destroyed.\n- Each Cenobyte Servitor model in this unit takes up 0 transport capacity.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
+            "characteristics": [{"name": "Description", "$text": "Each Cenobyte Servitor model in this unit takes up 0 transport capacity.", "typeId": "9b8f-694b-e5e-b573"}]
           }
         ],
         "selectionEntries": [
@@ -2735,7 +2730,7 @@
         ],
         "constraints": [{"id": "bd58-f8e3-ea61-da21", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 125},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 115},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -2743,6 +2738,7 @@
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
           {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
           {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
         ],
@@ -3848,7 +3844,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 115},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 105},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -3856,6 +3852,7 @@
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
           {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
           {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
         ],
@@ -4003,7 +4000,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 130,
             "conditions": [
               {
                 "id": "8c55-cc1f-8b59-6cc0",
@@ -4020,7 +4017,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 250,
+            "value": 235,
             "conditionGroups": [
               {
                 "type": "and",
@@ -4034,7 +4031,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 275,
+            "value": 260,
             "conditions": [
               {
                 "id": "296d-05da-c4b1-b708",
@@ -6058,7 +6055,7 @@
           {"id": "ddfe-4240-b638-eb55", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 6}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 70},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -6066,6 +6063,7 @@
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
           {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
           {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
         ],
@@ -6356,6 +6354,7 @@
                     "import": true,
                     "targetId": "85a1-c939-4855-aa58",
                     "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "b392-2b0c-5971-9652", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                     ]
@@ -6540,7 +6539,7 @@
           {"id": "0b49-a2a2-c2ab-50dd", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 190},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 200},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -6548,6 +6547,7 @@
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
           {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
           {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
         ],
@@ -6953,7 +6953,7 @@
           {"id": "a29c-5cd2-6f10-ad2d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 265},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 270},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -6961,6 +6961,7 @@
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
           {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
           {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
         ],
@@ -7349,7 +7350,7 @@
                     "import": true,
                     "type": "upgrade",
                     "costs": [
-                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
                       {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
                       {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
                       {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -7357,6 +7358,7 @@
                       {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
                       {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
                       {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                      {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
                       {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
                       {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
                     ],
@@ -7522,7 +7524,7 @@
           {"id": "e974-a726-74e6-a79b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 65},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -7530,6 +7532,7 @@
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
           {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
           {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
         ],
@@ -13023,7 +13026,7 @@
                             "typeName": "Melee Weapons",
                             "characteristics": [
                               {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                              {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
                               {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
                               {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
@@ -13052,7 +13055,7 @@
                             "typeName": "Melee Weapons",
                             "characteristics": [
                               {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                              {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "A", "$text": "7", "typeId": "2337-daa1-6682-b110"},
                               {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
                               {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                               {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
@@ -13081,7 +13084,7 @@
                             "typeName": "Melee Weapons",
                             "characteristics": [
                               {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
                               {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
                               {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
@@ -13112,7 +13115,7 @@
                               {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
                               {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
                               {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
-                              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+                              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
                               {"name": "Keywords", "$text": "Anti-Vehicle 4+", "typeId": "893f-9000-ccf7-648e"}
                             ]
                           }
@@ -14676,8 +14679,9 @@
         "infoLinks": [
           {"name": "Scouts 6\"", "id": "5681-a63d-8f26-a6ea", "hidden": false, "targetId": "08fb-4cb5-36fb-d638", "type": "rule"},
           {"name": "Templar Vows", "id": "1089-1ed4-4213-2724", "hidden": false, "targetId": "f26c-4b28-aaea-40cf", "type": "rule"},
-          {"name": "Combat Doctrines", "id": "cc4f-c619-033d-cd8c", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
-          {"name": "Stealth", "id": "82e6-75d5-afdd-7558", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"}
+          {"name": "Infiltrators", "id": "cc4f-c619-033d-cd8c", "hidden": false, "targetId": "c05d-f4c3-f091-4938", "type": "rule"},
+          {"name": "Stealth", "id": "82e6-75d5-afdd-7558", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"},
+          {"name": "Combat Doctrines", "id": "b37f-0a01-5194-c54b", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}
         ],
         "modifierGroups": [
           {

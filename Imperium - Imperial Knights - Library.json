@@ -116,6 +116,12 @@
             "conditions": [{"childId": "25dd-7aa0-6bf4-f2d5", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]
           }
         ]
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "3c03-5d0c-ed21-0a57",
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1 CP",
+        "hidden": false
       }
     ],
     "sharedProfiles": [
@@ -204,6 +210,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0}
         ],
         "entryLinks": [{"name": "Warlord", "id": "eef5-cc98-f65f-7a01", "hidden": false, "import": true, "sortIndex": 2, "targetId": "ad65-d3cb-c677-7cb3", "type": "selectionEntry"}],
+        "infoLinks": [{"name": "Strategic Commander", "id": "38da-9f69-2c00-c6a0", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -1768,7 +1775,8 @@
           {"name": "Super-Heavy Walker", "id": "34ce-be05-3767-617", "targetId": "5e13-1624-d280-418d", "type": "rule"},
           {"name": "Invulnerable Save (5+*)", "id": "8782-1a08-1fe8-acad", "targetId": "8552-862d-6a49-4879", "type": "profile"},
           {"name": "Damaged: 1-9 Wounds Remaining", "id": "7ed5-2c53-e820-c201", "targetId": "a274-b647-186a-54ee", "type": "profile"},
-          {"name": "Code Chivalric", "id": "b70d-1c34-bdd5-e690", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"}
+          {"name": "Code Chivalric", "id": "b70d-1c34-bdd5-e690", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
+          {"name": "Strategic Commander", "id": "9bc2-7123-d636-9ff7", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -2201,7 +2209,8 @@
           {"name": "Super-Heavy Walker", "id": "acc4-4cf7-e866-1890", "targetId": "5e13-1624-d280-418d", "type": "rule"},
           {"name": "Invulnerable Save (5+*)", "id": "6507-912f-8a53-24b2", "targetId": "8552-862d-6a49-4879", "type": "profile"},
           {"name": "Damaged: 1-9 Wounds Remaining", "id": "85bb-3659-6dae-2c0a", "targetId": "a274-b647-186a-54ee", "type": "profile"},
-          {"name": "Code Chivalric", "id": "8d32-74b0-afb2-2428", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"}
+          {"name": "Code Chivalric", "id": "8d32-74b0-afb2-2428", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
+          {"name": "Strategic Commander", "id": "b156-bb57-5c3e-df95", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -2551,7 +2560,8 @@
           {"name": "Super-Heavy Walker", "id": "3d70-deb4-ae27-4af0", "targetId": "5e13-1624-d280-418d", "type": "rule"},
           {"name": "Invulnerable Save (5+*)", "id": "5934-ecf2-f980-e506", "targetId": "8552-862d-6a49-4879", "type": "profile"},
           {"name": "Damaged: 1-9 Wounds Remaining", "id": "4954-cc62-a646-8f2b", "targetId": "a274-b647-186a-54ee", "type": "profile"},
-          {"name": "Code Chivalric", "id": "ac09-99c0-0e11-0c3d", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"}
+          {"name": "Code Chivalric", "id": "ac09-99c0-0e11-0c3d", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
+          {"name": "Strategic Commander", "id": "ee62-1d48-cd0e-2088", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -3020,7 +3030,8 @@
           {"name": "Invulnerable Save (5+*)", "id": "31d9-5aeb-d57d-c662", "targetId": "8552-862d-6a49-4879", "type": "profile"},
           {"name": "Damaged: 1-9 Wounds Remaining", "id": "baef-114b-1ab4-a49b", "targetId": "a274-b647-186a-54ee", "type": "profile"},
           {"name": "Code Chivalric", "id": "30f9-5696-4676-4b7e", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
-          {"name": "Devastating Wounds", "id": "fedd-26da-c24d-107d", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}
+          {"name": "Devastating Wounds", "id": "fedd-26da-c24d-107d", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+          {"name": "Strategic Commander", "id": "e093-ff87-f319-e9d6", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -3404,7 +3415,8 @@
           {"name": "Invulnerable Save (5+*)", "id": "322-42a1-6346-c907", "targetId": "8552-862d-6a49-4879", "type": "profile"},
           {"name": "Damaged: 1-9 Wounds Remaining", "id": "3cc4-331d-9703-33c0", "targetId": "a274-b647-186a-54ee", "type": "profile"},
           {"name": "Code Chivalric", "id": "2a48-ba19-0430-2732", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
-          {"name": "Sustained Hits", "id": "367b-610-daae-ceef", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}
+          {"name": "Sustained Hits", "id": "367b-610-daae-ceef", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
+          {"name": "Strategic Commander", "id": "5856-ce33-5110-c2d2", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -3939,7 +3951,8 @@
           {"name": "Super-Heavy Walker", "id": "1919-347f-33d9-bb9b", "targetId": "5e13-1624-d280-418d", "type": "rule"},
           {"name": "Invulnerable Save (5+*)", "id": "98f3-699d-3577-a805", "targetId": "8552-862d-6a49-4879", "type": "profile"},
           {"name": "Damaged: 1-9 Wounds Remaining", "id": "250f-51fe-b002-2662", "targetId": "a274-b647-186a-54ee", "type": "profile"},
-          {"name": "Code Chivalric", "id": "0311-3aba-a244-3505", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"}
+          {"name": "Code Chivalric", "id": "0311-3aba-a244-3505", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
+          {"name": "Strategic Commander", "id": "5db3-8f14-b8ac-de4f", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -4415,14 +4428,15 @@
           {"id": "b83f-e759-abd7-7b41", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 425},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 435},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
-          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0}
         ],
         "entryLinks": [
           {"name": "Warlord", "id": "a961-cf47-5abb-e0c8", "import": true, "sortIndex": 2, "targetId": "ad65-d3cb-c677-7cb3", "type": "selectionEntry"},
@@ -4449,7 +4463,8 @@
           {"name": "Invulnerable Save (5+*)", "id": "208e-37cd-517b-80e1", "targetId": "8552-862d-6a49-4879", "type": "profile"},
           {"name": "Damaged: 1-10 Wounds Remaining", "id": "3a46-4765-60ee-4a29", "targetId": "1934-9c67-78e2-4fd9", "type": "profile"},
           {"name": "Code Chivalric", "id": "31ae-dda1-0e86-6291", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
-          {"name": "Ion Aegis (Aura)", "id": "6e34-9212-5567-3842", "hidden": false, "targetId": "0cc9-e726-c0fa-c4f3", "type": "profile"}
+          {"name": "Ion Aegis (Aura)", "id": "6e34-9212-5567-3842", "hidden": false, "targetId": "0cc9-e726-c0fa-c4f3", "type": "profile"},
+          {"name": "Strategic Commander", "id": "240c-521e-1d21-b881", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -4900,14 +4915,15 @@
           {"id": "fd9a-73b5-1bba-d62f", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 390},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 400},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
-          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0}
         ],
         "entryLinks": [
           {"name": "Warlord", "id": "1e14-c6e7-a82a-aede", "import": true, "sortIndex": 2, "targetId": "ad65-d3cb-c677-7cb3", "type": "selectionEntry"},
@@ -4934,7 +4950,8 @@
           {"name": "Invulnerable Save (5+*)", "id": "efea-ee0c-d65c-b49", "targetId": "8552-862d-6a49-4879", "type": "profile"},
           {"name": "Damaged: 1-10 Wounds Remaining", "id": "a880-3073-f96d-57c0", "targetId": "1934-9c67-78e2-4fd9", "type": "profile"},
           {"name": "Code Chivalric", "id": "b337-35a2-eb0b-dce1", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
-          {"name": "Ion Aegis (Aura)", "id": "1393-12f9-2f40-1b53", "hidden": false, "targetId": "0cc9-e726-c0fa-c4f3", "type": "profile"}
+          {"name": "Ion Aegis (Aura)", "id": "1393-12f9-2f40-1b53", "hidden": false, "targetId": "0cc9-e726-c0fa-c4f3", "type": "profile"},
+          {"name": "Strategic Commander", "id": "d6c2-fcd0-df6d-151a", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -5746,7 +5763,7 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
-          {"name": "Vehicle", "id": "abbb-419c-deee-547f", "primary": true, "targetId": "dbd4-63-af05-998"},
+          {"name": "Vehicle", "id": "abbb-419c-deee-547f", "primary": false, "targetId": "dbd4-63-af05-998"},
           {"name": "Walker", "id": "4fd8-b2da-4004-63e6", "primary": false, "targetId": "6dda-e157-334d-e93a"},
           {"name": "Titanic", "id": "a946-7c9d-1744-e786", "primary": false, "targetId": "5929-ad51-d006-e008"},
           {"name": "Towering", "id": "bed3-9a32-10e4-77b3", "primary": false, "targetId": "d666-e2c9-b6cc-5716"},
@@ -5754,7 +5771,8 @@
           {"name": "Faction: Imperial Knights", "id": "6e4-8901-4104-107d", "primary": false, "targetId": "b5e4-3253-c157-54fd"},
           {"name": "Knight Asterius", "id": "5c81-83eb-40fb-8f55", "primary": false, "targetId": "5a04-db4c-d29a-7b35"},
           {"name": "Acastus", "id": "428c-4f17-6b6c-fe6e", "primary": false, "targetId": "f76f-29c1-de9-74c2"},
-          {"name": "Frame", "id": "70ff-8d4c-3be5-5d37", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
+          {"name": "Frame", "id": "70ff-8d4c-3be5-5d37", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"},
+          {"name": "Character", "id": "af0f-4af9-723a-7ddd", "hidden": false, "primary": true, "targetId": "9cfd-1c32-585f-7d5c"}
         ],
         "constraints": [
           {"id": "6c2b-ce70-048c-b961", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 3},
@@ -5795,7 +5813,8 @@
           {"name": "Super-Heavy Walker", "id": "42ee-c22b-7f4d-e823", "hidden": false, "targetId": "5e13-1624-d280-418d", "type": "rule"},
           {"name": "Damaged: 1-10 Wounds Remaining", "id": "ebec-1da3-a903-3e4f", "hidden": false, "targetId": "1934-9c67-78e2-4fd9", "type": "profile"},
           {"name": "Invulnerable Save (5+*)", "id": "b912-a48c-723f-4e96", "hidden": false, "targetId": "8552-862d-6a49-4879", "type": "profile"},
-          {"name": "Code Chivalric", "id": "6ff1-83ac-2934-cce8", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"}
+          {"name": "Code Chivalric", "id": "6ff1-83ac-2934-cce8", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
+          {"name": "Strategic Commander", "id": "1f88-2a17-69b5-9fd4", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -6016,8 +6035,16 @@
             ]
           },
           {
-            "name": "Sunderer of Fortresses",
+            "name": "A Class of Their Own",
             "id": "8107-cbfe-4bc2-99e1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This unit cannot be given an enhancement, unless otherwise stated", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Sunderer of Fortresses",
+            "id": "0143-a513-eb93-69f4",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -6181,7 +6208,7 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
-          {"name": "Vehicle", "id": "1a2b-42b8-2132-5324", "primary": true, "targetId": "dbd4-63-af05-998"},
+          {"name": "Vehicle", "id": "1a2b-42b8-2132-5324", "primary": false, "targetId": "dbd4-63-af05-998"},
           {"name": "Walker", "id": "8fc3-c151-8334-a652", "primary": false, "targetId": "6dda-e157-334d-e93a"},
           {"name": "Titanic", "id": "147-da1a-f930-21a6", "primary": false, "targetId": "5929-ad51-d006-e008"},
           {"name": "Towering", "id": "703c-739d-a84d-b14", "primary": false, "targetId": "d666-e2c9-b6cc-5716"},
@@ -6189,7 +6216,8 @@
           {"name": "Faction: Imperial Knights", "id": "e34b-93ae-6b9f-6e2", "primary": false, "targetId": "b5e4-3253-c157-54fd"},
           {"name": "Acastus", "id": "cc4e-6c00-3dbf-cedb", "primary": false, "targetId": "f76f-29c1-de9-74c2"},
           {"name": "Knight Porphyrion", "id": "2da2-bcec-ad18-d60c", "primary": false, "targetId": "9268-e2f7-7df-ab15"},
-          {"name": "Frame", "id": "470b-818a-d49d-7c4c", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
+          {"name": "Frame", "id": "470b-818a-d49d-7c4c", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"},
+          {"name": "Character", "id": "2ae3-57ee-edae-b9f4", "hidden": false, "primary": true, "targetId": "9cfd-1c32-585f-7d5c"}
         ],
         "constraints": [
           {"id": "8d60-ad13-a56d-44f9", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 3},
@@ -6254,7 +6282,8 @@
           {"name": "Super-Heavy Walker", "id": "ff8c-4d82-13b0-8dd6", "hidden": false, "targetId": "5e13-1624-d280-418d", "type": "rule"},
           {"name": "Invulnerable Save (5+*)", "id": "bc1-ed43-2aae-267d", "hidden": false, "targetId": "8552-862d-6a49-4879", "type": "profile"},
           {"name": "Damaged: 1-10 Wounds Remaining", "id": "97b6-4c2-b084-b3f5", "hidden": false, "targetId": "1934-9c67-78e2-4fd9", "type": "profile"},
-          {"name": "Code Chivalric", "id": "7788-1df9-f8fd-55e", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"}
+          {"name": "Code Chivalric", "id": "7788-1df9-f8fd-55e", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
+          {"name": "Strategic Commander", "id": "e51b-a558-eb43-7cc1", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -6473,6 +6502,14 @@
               {"name": "InSv", "$text": "5+*", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
             ]
+          },
+          {
+            "name": "A Class of Their Own",
+            "id": "c8a7-2747-0ced-765c",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This unit cannot be given an enhancement, unless otherwise stated", "typeId": "9b8f-694b-e5e-b573"}]
           }
         ],
         "selectionEntryGroups": [
@@ -6872,7 +6909,8 @@
           },
           {"name": "Code Chivalric", "id": "c772-6a42-fb06-45cb", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
           {"name": "Super-Heavy Walker", "id": "cec6-70c4-3cad-fdc2", "hidden": false, "targetId": "5e13-1624-d280-418d", "type": "rule"},
-          {"name": "Damaged: 1-10 Wounds Remaining", "id": "dbc0-df71-4c4-dd28", "hidden": false, "targetId": "1934-9c67-78e2-4fd9", "type": "profile"}
+          {"name": "Damaged: 1-10 Wounds Remaining", "id": "dbc0-df71-4c4-dd28", "hidden": false, "targetId": "1934-9c67-78e2-4fd9", "type": "profile"},
+          {"name": "Strategic Commander", "id": "9773-db30-dc70-4d11", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -7295,7 +7333,8 @@
           {"name": "Code Chivalric", "id": "ca8a-d6e5-33ae-38fc", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
           {"name": "Super-Heavy Walker", "id": "530f-3303-48ff-2837", "hidden": false, "targetId": "5e13-1624-d280-418d", "type": "rule"},
           {"name": "Damaged: 1-10 Wounds Remaining", "id": "4911-4304-3926-743b", "hidden": false, "targetId": "1934-9c67-78e2-4fd9", "type": "profile"},
-          {"name": "Invulnerable Save (5+*)", "id": "e789-67bd-40c6-6a97", "hidden": false, "targetId": "8552-862d-6a49-4879", "type": "profile"}
+          {"name": "Invulnerable Save (5+*)", "id": "e789-67bd-40c6-6a97", "hidden": false, "targetId": "8552-862d-6a49-4879", "type": "profile"},
+          {"name": "Strategic Commander", "id": "fa4e-c348-41b0-6636", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -7542,7 +7581,10 @@
                   {"id": "deba-4ebe-97fc-eb1", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "2b5a-85ef-81a5-42fd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
-                "infoLinks": [{"name": "Twin-linked", "id": "3ca3-fd3c-9a4-bf0f", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
+                "infoLinks": [
+                  {"name": "Ignores Cover", "id": "3ca3-fd3c-9a4-bf0f", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"},
+                  {"name": "Twin-linked", "id": "0fa4-0eb8-77ad-ed6b", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}
+                ],
                 "profiles": [
                   {
                     "name": "Castigator bolt cannon",
@@ -7557,7 +7599,7 @@
                       {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Ignores Cover, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   }
                 ],
@@ -7602,7 +7644,7 @@
                     "typeName": "Melee Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                      {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
                       {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
                       {"name": "S", "$text": "14", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-4", "typeId": "41a0-1301-112a-e2f2"},
@@ -7618,7 +7660,7 @@
                     "typeName": "Melee Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                      {"name": "A", "$text": "12", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "A", "$text": "15", "typeId": "2337-daa1-6682-b110"},
                       {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
                       {"name": "S", "$text": "9", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
@@ -7741,7 +7783,9 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D6+2"}]
           },
           {"name": "Super-Heavy Walker", "id": "ea1b-a2cd-cf7a-690f", "hidden": false, "targetId": "5e13-1624-d280-418d", "type": "rule"},
-          {"name": "Invulnerable Save (5+*)", "id": "1c11-91db-4b61-45b3", "hidden": false, "targetId": "8552-862d-6a49-4879", "type": "profile"}
+          {"name": "Invulnerable Save (5+*)", "id": "1c11-91db-4b61-45b3", "hidden": false, "targetId": "8552-862d-6a49-4879", "type": "profile"},
+          {"name": "Strategic Commander", "id": "1ea2-687b-9cf2-5187", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"},
+          {"name": "Strategic Commander", "id": "102e-c5d8-3668-8135", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -8059,10 +8103,10 @@
                       {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
                       {"name": "A", "$text": "D6+6", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "N/A", "typeId": "94d-8a98-cf90-183e"},
-                      {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Torrent, Ignores Cover", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   }
                 ],
@@ -8107,7 +8151,7 @@
                     "typeName": "Melee Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                      {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
                       {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
                       {"name": "S", "$text": "14", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-4", "typeId": "41a0-1301-112a-e2f2"},
@@ -8123,12 +8167,12 @@
                     "typeName": "Melee Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                      {"name": "A", "$text": "12", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "A", "$text": "15", "typeId": "2337-daa1-6682-b110"},
                       {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
                       {"name": "S", "$text": "9", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Cleave", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "\n", "typeId": "893f-9000-ccf7-648e"}
                     ]
                   }
                 ],
@@ -8329,7 +8373,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D6+2"}]
           },
           {"name": "Damaged: 1-10 Wounds Remaining", "id": "2673-2d07-c0c9-8e7c", "hidden": false, "targetId": "1934-9c67-78e2-4fd9", "type": "profile"},
-          {"name": "Super-Heavy Walker", "id": "1934-8a95-538b-41de", "hidden": false, "targetId": "5e13-1624-d280-418d", "type": "rule"}
+          {"name": "Super-Heavy Walker", "id": "1934-8a95-538b-41de", "hidden": false, "targetId": "5e13-1624-d280-418d", "type": "rule"},
+          {"name": "Strategic Commander", "id": "34ef-3c31-9b63-814b", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -8835,7 +8880,8 @@
           },
           {"name": "Super-Heavy Walker", "id": "6970-3ccd-4775-7249", "hidden": false, "targetId": "5e13-1624-d280-418d", "type": "rule"},
           {"name": "Code Chivalric", "id": "cf6a-9ee8-57e7-6a2c", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
-          {"name": "Damaged: 1-9 Wounds Remaining", "id": "9789-fe34-e915-2548", "targetId": "a274-b647-186a-54ee", "type": "profile"}
+          {"name": "Damaged: 1-9 Wounds Remaining", "id": "9789-fe34-e915-2548", "targetId": "a274-b647-186a-54ee", "type": "profile"},
+          {"name": "Strategic Commander", "id": "b07b-9a4c-9eb7-b00c", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -9366,7 +9412,8 @@
           },
           {"name": "Code Chivalric", "id": "e6a6-f6c5-d56a-a02b", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
           {"name": "Super-Heavy Walker", "id": "ffdc-a560-b3e1-cb3", "hidden": false, "targetId": "5e13-1624-d280-418d", "type": "rule"},
-          {"name": "Damaged: 1-9 Wounds Remaining", "id": "4956-c695-a318-9c82", "targetId": "a274-b647-186a-54ee", "type": "profile"}
+          {"name": "Damaged: 1-9 Wounds Remaining", "id": "4956-c695-a318-9c82", "targetId": "a274-b647-186a-54ee", "type": "profile"},
+          {"name": "Strategic Commander", "id": "fdce-7347-7f40-e120", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -10972,7 +11019,8 @@
           {"name": "Super-Heavy Walker", "id": "af7a-4850-1b72-da18", "targetId": "5e13-1624-d280-418d", "type": "rule"},
           {"name": "Invulnerable Save (4+*)", "id": "3dcd-e6ba-98b1-2213", "hidden": false, "targetId": "5a7a-57fa-9801-4e25", "type": "profile"},
           {"name": "Damaged: 1-9 Wounds Remaining", "id": "96cf-ab5c-79cb-d771", "targetId": "a274-b647-186a-54ee", "type": "profile"},
-          {"name": "Code Chivalric", "id": "21bf-1b57-e287-b231", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"}
+          {"name": "Code Chivalric", "id": "21bf-1b57-e287-b231", "hidden": false, "targetId": "cbd-943-bc7b-20ec", "type": "rule"},
+          {"name": "Strategic Commander", "id": "ff4c-da15-8730-7df0", "hidden": false, "targetId": "3c03-5d0c-ed21-0a57", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -14514,8 +14562,7 @@
             "type": "upgrade",
             "categoryLinks": [
               {"name": "Take and Hold", "id": "6221-8ed1-073d-aecd", "hidden": false, "primary": false, "targetId": "1cc1-f11a-4e8f-1bcc"},
-              {"name": "3DP Detachment", "id": "b89e-f2f8-0728-6bcd", "hidden": false, "primary": false, "targetId": "7d80-2de5-816e-9d2b"},
-              {"name": "Reconnaissance", "id": "58e0-fc1f-8b83-727d", "hidden": false, "primary": false, "targetId": "b4a7-5083-fe94-4d24"}
+              {"name": "3DP Detachment", "id": "b89e-f2f8-0728-6bcd", "hidden": false, "primary": false, "targetId": "7d80-2de5-816e-9d2b"}
             ],
             "constraints": [{"id": "60bd-ad2c-4941-430b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [
@@ -14525,8 +14572,9 @@
               {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
               {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
               {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
-              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3},
-              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0}
             ],
             "rules": [
               {
