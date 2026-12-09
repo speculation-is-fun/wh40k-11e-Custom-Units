@@ -49,7 +49,8 @@
       {"name": "Naufragia", "id": "d915-f4be-54d4-b0fd", "hidden": false},
       {"name": "Firebringer", "id": "986f-3d5e-c1e0-e2ed", "hidden": false},
       {"name": "Squire Squad", "id": "1a55-08b0-712d-80ba", "hidden": false},
-      {"name": "Dreadwing Interemptors", "id": "0e49-f2c8-1c81-8e06", "hidden": false}
+      {"name": "Dreadwing Interemptors", "id": "0e49-f2c8-1c81-8e06", "hidden": false},
+      {"name": "Stormwing", "id": "39ae-1ae7-72b3-8431", "hidden": false}
     ],
     "entryLinks": [
       {"name": "Azrael", "id": "f6b9-ebd3-b25d-5ea8", "hidden": false, "import": true, "targetId": "81bd-ce4e-229f-a88", "type": "selectionEntry"},
@@ -16983,9 +16984,26 @@
                             "name": "Melee Weapon",
                             "id": "b722-3517-b4e5-fcb8",
                             "hidden": false,
+                            "constraints": [{"id": "e03b-e2e1-9508-2ff8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                             "entryLinks": [
-                              {"name": "Power weapon", "id": "5f74-b59f-8701-5f12", "hidden": false, "import": true, "targetId": "50dd-3e76-d993-4d1a", "type": "selectionEntry"},
-                              {"name": "Astartes Chainsword", "id": "4f53-0e47-36e8-f0c1", "hidden": false, "import": true, "targetId": "36aa-c29e-8f8-c662", "type": "selectionEntry"}
+                              {
+                                "name": "Power weapon",
+                                "id": "5f74-b59f-8701-5f12",
+                                "hidden": false,
+                                "import": true,
+                                "targetId": "50dd-3e76-d993-4d1a",
+                                "type": "selectionEntry",
+                                "constraints": [{"id": "bc8e-855f-6af3-532f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                              },
+                              {
+                                "name": "Astartes Chainsword",
+                                "id": "4f53-0e47-36e8-f0c1",
+                                "hidden": false,
+                                "import": true,
+                                "targetId": "36aa-c29e-8f8-c662",
+                                "type": "selectionEntry",
+                                "constraints": [{"id": "db3e-1442-69a8-125d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                              }
                             ],
                             "selectionEntries": [
                               {
@@ -16994,6 +17012,7 @@
                                 "hidden": false,
                                 "import": true,
                                 "type": "upgrade",
+                                "constraints": [{"id": "5a9c-a6ac-e799-3389", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                                 "profiles": [
                                   {
                                     "name": "Calabanite War Axe",
@@ -17049,6 +17068,10 @@
                             "import": true,
                             "type": "upgrade",
                             "categoryLinks": [{"name": "Bolt Weapon", "id": "90f5-6e2b-cee7-4f29", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
+                            "constraints": [
+                              {"id": "1c56-c910-9f56-a193", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                              {"id": "3536-6819-ec40-229b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                            ],
                             "infoLinks": [
                               {"name": "Precision", "id": "5d3e-b3ee-9acb-b149", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
                               {"name": "Rapid Fire", "id": "655d-a4e5-aa55-3dfd", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}

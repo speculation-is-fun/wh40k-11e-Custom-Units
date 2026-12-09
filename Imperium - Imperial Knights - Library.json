@@ -6559,7 +6559,7 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "72\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "D6", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "A", "$text": "D3+3", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "18", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},

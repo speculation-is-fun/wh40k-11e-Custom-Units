@@ -88084,7 +88084,7 @@
             "typeName": "Melee Weapons",
             "characteristics": [
               {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+              {"name": "A", "$text": "7", "typeId": "2337-daa1-6682-b110"},
               {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
               {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
@@ -88102,8 +88102,9 @@
         "type": "upgrade",
         "categoryLinks": [{"name": "Power Fist Weapon", "id": "23b2-bff6-cd84-6f53", "hidden": false, "primary": false, "targetId": "0241-18a2-8ea4-2341"}],
         "infoLinks": [
-          {"name": "Devastating Wounds", "id": "41ed-d2d0-7da5-e1ef", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
-          {"name": "Torrent", "id": "4dfc-d9ba-93a9-00f0", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"}
+          {"name": "Close-quarters", "id": "41ed-d2d0-7da5-e1ef", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
+          {"name": "Torrent", "id": "4dfc-d9ba-93a9-00f0", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"},
+          {"name": "Devastating Wounds", "id": "0e3e-75ef-72a6-81ea", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}
         ],
         "profiles": [
           {
@@ -88114,7 +88115,7 @@
             "typeName": "Melee Weapons",
             "characteristics": [
               {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-              {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
+              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
               {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
               {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
@@ -88130,12 +88131,12 @@
             "typeName": "Ranged Weapons",
             "characteristics": [
               {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
-              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "-", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Devastating Wounds, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
         ]
@@ -88157,7 +88158,7 @@
             "typeName": "Melee Weapons",
             "characteristics": [
               {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-              {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
+              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
               {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
               {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
@@ -88175,8 +88176,9 @@
         "type": "upgrade",
         "categoryLinks": [{"name": "Power Fist Weapon", "id": "021b-b65a-5b88-f432", "hidden": false, "primary": false, "targetId": "0241-18a2-8ea4-2341"}],
         "infoLinks": [
-          {"name": "Devastating Wounds", "id": "9496-4380-7674-1f00", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
-          {"name": "Torrent", "id": "3118-68f9-a4d7-9996", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"}
+          {"name": "Close-quarters", "id": "9496-4380-7674-1f00", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
+          {"name": "Torrent", "id": "3118-68f9-a4d7-9996", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"},
+          {"name": "Devastating Wounds", "id": "2338-ae4c-6e5d-2dde", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}
         ],
         "profiles": [
           {
@@ -88187,12 +88189,12 @@
             "typeName": "Ranged Weapons",
             "characteristics": [
               {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
-              {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "-", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Devastating Wounds, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           },
           {
@@ -88203,7 +88205,7 @@
             "typeName": "Melee Weapons",
             "characteristics": [
               {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+              {"name": "A", "$text": "7", "typeId": "2337-daa1-6682-b110"},
               {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
               {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
@@ -88252,13 +88254,13 @@
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "characteristics": [
-              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
-              {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "Range", "$text": "30\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Blast 2, Heavy, Hazardous", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Blast, Heavy, Hazardous", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
         ]
@@ -88596,8 +88598,8 @@
                     "id": "1cea-0833-f5c0-6997",
                     "hidden": false,
                     "constraints": [
-                      {"id": "37f6-1abe-20c2-f6f9", "field": "selections", "scope": "2499-3f7f-62f6-f0be", "shared": true, "type": "min", "value": 1},
-                      {"id": "ab5b-eef6-584f-20dc", "field": "selections", "scope": "2499-3f7f-62f6-f0be", "shared": true, "type": "max", "value": 2}
+                      {"id": "37f6-1abe-20c2-f6f9", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "ab5b-eef6-584f-20dc", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
                     ],
                     "entryLinks": [
                       {
@@ -88664,6 +88666,38 @@
                         "constraints": [{"id": "b95d-7bf2-e52c-f5ff", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
                       }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "ab5b-eef6-584f-20dc",
+                        "type": "set",
+                        "value": 1,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "586a-1276-19e8-4c7f",
+                                "childName": "Twin Saturnine Disruption Fists",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "0c02-3fb2-743f-4978",
+                                "childName": "Twin Saturnine Disruption Fist with Particle Shredders",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
                     ]
                   }
                 ]
@@ -88707,8 +88741,8 @@
                     "import": true,
                     "type": "upgrade",
                     "constraints": [
-                      {"id": "7733-d93a-db11-059e-min", "field": "selections", "scope": "b4f6-01a5-0cb4-7a50", "shared": true, "type": "min", "value": 1},
-                      {"id": "7733-d93a-db11-059e-max", "field": "selections", "scope": "b4f6-01a5-0cb4-7a50", "shared": true, "type": "max", "value": 2}
+                      {"id": "7733-d93a-db11-059e-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "7733-d93a-db11-059e-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
                     ],
                     "entryLinks": [
                       {
@@ -88774,6 +88808,39 @@
                         "type": "selectionEntry",
                         "constraints": [{"id": "d8ab-57d0-6191-4047", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "7733-d93a-db11-059e-max",
+                        "type": "set",
+                        "value": 1,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "586a-1276-19e8-4c7f",
+                                "childName": "Twin Saturnine Disruption Fists",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "0c02-3fb2-743f-4978",
+                                "childName": "Twin Saturnine Disruption Fist with Particle Shredders",
+                                "field": "selections",
+                                "includeChildSelections": false,
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
                       }
                     ]
                   }
