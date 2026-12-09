@@ -445,48 +445,6 @@
       {"name": "Apothecary Biologis", "id": "63c3-df64-ac9f-cae", "hidden": false, "import": true, "targetId": "c6e9-c0c8-5f13-5771", "type": "selectionEntry"},
       {"name": "Assault Intercessor Squad", "id": "c432-5254-8a25-6c8a", "hidden": false, "import": true, "targetId": "a10b-fbfe-b1fa-6f0c", "type": "selectionEntry"},
       {
-        "name": "Assault Squad [Legends]",
-        "id": "db5-450b-5c4b-5743",
-        "hidden": false,
-        "import": true,
-        "targetId": "ca4e-47d5-a704-8e5a",
-        "type": "selectionEntry",
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [{"childId": "f89b-84e0-6e3b-f1e2", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1}]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Assault Squad with Jump Packs [Legends]",
-        "id": "4f50-ac01-7a79-3362",
-        "hidden": false,
-        "import": true,
-        "targetId": "bfe7-b726-9158-d5ad",
-        "type": "selectionEntry",
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [{"childId": "f89b-84e0-6e3b-f1e2", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1}]
-              }
-            ]
-          }
-        ]
-      },
-      {
         "name": "Astartes Servitors [Legends]",
         "id": "6cd-6624-587-13dd",
         "hidden": false,
@@ -117414,7 +117372,10 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "categoryLinks": [{"name": "Reconnaissance", "id": "71c4-fb17-d51f-4ef4", "primary": false, "targetId": "b4a7-5083-fe94-4d24"}],
+            "categoryLinks": [
+              {"name": "Reconnaissance", "id": "71c4-fb17-d51f-4ef4", "primary": false, "targetId": "b4a7-5083-fe94-4d24"},
+              {"name": "Ironstorm Detachment", "id": "ff0b-4b7a-f9e1-c0a6", "hidden": false, "primary": false, "targetId": "7705-70aa-c8af-7d21"}
+            ],
             "constraints": [{"id": "769f-1078-0b2e-db81", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [
               {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
