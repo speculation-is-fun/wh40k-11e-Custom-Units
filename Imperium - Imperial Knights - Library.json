@@ -11590,7 +11590,7 @@
               {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-              {"name": "Keywords", "$text": "Cleave 2", "typeId": "893f-9000-ccf7-648e"}
+              {"name": "Keywords", "$text": "Cleave", "typeId": "893f-9000-ccf7-648e"}
             ]
           }
         ]
@@ -12010,7 +12010,7 @@
                       {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
                       {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                      {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Assault, Rapid Fire 3", "typeId": "7f1b-8591-2fcf-d01c"}
