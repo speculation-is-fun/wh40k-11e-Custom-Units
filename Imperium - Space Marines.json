@@ -94141,7 +94141,7 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "In your Command phase, this unit heals D3+1 wounds. ", "typeId": "9b8f-694b-e5e-b573"}]
+            "characteristics": [{"name": "Description", "$text": "In your Command phase, this unit heals D3+2 wounds. ", "typeId": "9b8f-694b-e5e-b573"}]
           },
           {
             "name": "Support",
