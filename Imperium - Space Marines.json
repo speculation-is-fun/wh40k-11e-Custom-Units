@@ -127365,7 +127365,7 @@
                     "field": "hidden",
                     "type": "set",
                     "value": true,
-                    "conditions": [{"childId": "cb29-f4bb-ff15-6b11", "childName": "Plasma", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 1}]
+                    "conditions": [{"childId": "cb29-f4bb-ff15-6b11", "childName": "Plasma", "field": "selections", "scope": "parent", "shared": true, "type": "notInstanceOf", "value": 1}]
                   }
                 ],
                 "profiles": [
@@ -127453,7 +127453,7 @@
                         "childName": "Hellblaster Squad",
                         "field": "selections",
                         "includeChildSelections": false,
-                        "scope": "ancestor",
+                        "scope": "parent",
                         "shared": true,
                         "type": "notInstanceOf",
                         "value": 1

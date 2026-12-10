@@ -17525,6 +17525,10 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "constraints": [
+                      {"id": "b177-f9ca-b8e5-2126", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                      {"id": "b58d-a4e8-ca23-7bac", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                    ],
                     "profiles": [
                       {
                         "name": "Cytheron pattern aegis",
