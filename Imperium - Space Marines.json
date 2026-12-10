@@ -18194,6 +18194,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "f838-7150-1c7e-78ad", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "constraints": [
                       {"id": "788-bd84-361d-6c00", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "71c2-187d-c6b7-5efd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -47584,7 +47585,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "categoryLinks": [{"name": "Ranged Weapon", "id": "b430-95ee-d0ed-6236", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
+                "categoryLinks": [
+                  {"name": "Ranged Weapon", "id": "b430-95ee-d0ed-6236", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"},
+                  {"name": "Bolt Weapon", "id": "95b6-98c4-8846-245f", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}
+                ],
                 "constraints": [
                   {"id": "16a9-3ba1-a0bb-b2dd", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "80d3-ba05-4a78-ce9e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -47981,6 +47985,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "66a1-27b3-adc5-e93d", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "constraints": [{"id": "6d12-9b62-9048-566f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [{"name": "Weapon Upgrades", "id": "a332-1b1f-53cc-2020", "hidden": false, "import": true, "targetId": "8cf2-a48c-58d2-cb4e", "type": "selectionEntryGroup"}],
                     "infoLinks": [
@@ -82176,6 +82181,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Plasma", "id": "0ddf-0596-7f0b-6499", "hidden": false, "primary": false, "targetId": "cb29-f4bb-ff15-6b11"}],
         "infoLinks": [
           {"name": "Assault", "id": "4f29-496-d22c-baa9", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"},
           {"name": "Heavy", "id": "9a30-ae1-a95-3765", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"},

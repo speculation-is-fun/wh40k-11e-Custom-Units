@@ -211,7 +211,10 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "categoryLinks": [{"name": "Torrent Weapon", "id": "40cb-00e8-4050-b79b", "hidden": false, "primary": false, "targetId": "064a-0470-60eb-e3ef"}],
+            "categoryLinks": [
+              {"name": "Torrent Weapon", "id": "40cb-00e8-4050-b79b", "hidden": false, "primary": false, "targetId": "064a-0470-60eb-e3ef"},
+              {"name": "Flame Weapon", "id": "1bea-1558-5b06-772e", "hidden": false, "primary": false, "targetId": "d218-baab-30ac-67f9"}
+            ],
             "constraints": [
               {"id": "b450-fdc-b293-1dc3", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "25c9-9a6b-bb5c-7c65", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -492,7 +495,10 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "categoryLinks": [{"name": "Gauntlet of the Forge", "id": "72fd-c394-f25a-6ee7", "hidden": false, "primary": false, "targetId": "283b-b6a4-9cae-6609"}],
+            "categoryLinks": [
+              {"name": "Gauntlet of the Forge", "id": "72fd-c394-f25a-6ee7", "hidden": false, "primary": false, "targetId": "283b-b6a4-9cae-6609"},
+              {"name": "Flame Weapon", "id": "0040-16ba-b3f5-26fe", "hidden": false, "primary": false, "targetId": "d218-baab-30ac-67f9"}
+            ],
             "constraints": [
               {"id": "4f8a-9686-99fb-d433", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "d049-8744-7444-6312", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -526,6 +532,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Power Weapon", "id": "5a11-1b26-db1d-3ee8", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
             "constraints": [
               {"id": "e985-e962-8c99-3b5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "c151-e24d-f8be-af5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}

@@ -868,6 +868,7 @@
                     "import": true,
                     "sortIndex": 2,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Flame Weapon", "id": "32b9-0ab3-56f8-1716", "hidden": false, "primary": false, "targetId": "d218-baab-30ac-67f9"}],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "3cf6-4f7e-cd81-1860", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                     ],
@@ -902,6 +903,7 @@
                     "import": true,
                     "sortIndex": 1,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "4cbc-fbdf-b422-fce9", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "1434-951d-a4c5-d022", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                     ],
@@ -1117,7 +1119,7 @@
             "typeName": "Unit",
             "characteristics": [
               {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
               {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
               {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -1170,6 +1172,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Chain Weapon", "id": "8352-df50-f220-2067", "hidden": false, "primary": false, "targetId": "2e73-b4c9-6069-ad09"}],
             "constraints": [
               {"id": "d46a-572a-aeac-2447", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "f67e-e411-ca4f-b735", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -1200,6 +1203,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Bolt Weapon", "id": "6c3c-498c-5380-ecdb", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
             "constraints": [
               {"id": "0adf-c607-cc97-931b-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "0adf-c607-cc97-931b-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -1466,7 +1470,7 @@
             "typeName": "Unit",
             "characteristics": [
               {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
               {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
               {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -1553,7 +1557,7 @@
                   {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
                   {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
                   {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
-                  {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
+                  {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                   {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                   {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
                   {"name": "Keywords", "$text": "Anti-Infantry 4+, Devastating Wounds, Melta 2", "typeId": "7f1b-8591-2fcf-d01c"}
@@ -1582,10 +1586,10 @@
                   {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
                   {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
                   {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
-                  {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
+                  {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                   {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                   {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                  {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                  {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
                 ]
               }
             ]
@@ -1737,7 +1741,7 @@
             "typeName": "Unit",
             "characteristics": [
               {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
               {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
               {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -2256,6 +2260,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Melta Weapon", "id": "56b2-7d07-b7f6-f18b", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}],
             "constraints": [
               {"id": "72a7-eeb5-8dd7-9a77", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "cd2-dec5-5937-dfdc", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -2639,6 +2644,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "c329-df28-d4ff-49d3", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "infoLinks": [{"name": "Rapid Fire", "id": "5cde-1867-1e9c-be72", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}],
                     "profiles": [
                       {
@@ -4661,12 +4667,12 @@
                             "typeName": "Ranged Weapons",
                             "characteristics": [
                               {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "D6", "typeId": "3bb-c35f-f54-fb08"},
+                              {"name": "A", "$text": "D3+2", "typeId": "3bb-c35f-f54-fb08"},
                               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                               {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Blast, Rapid Fire D6", "typeId": "7f1b-8591-2fcf-d01c"}
+                              {"name": "Keywords", "$text": "Blast 2, Rapid Fire D3+2", "typeId": "7f1b-8591-2fcf-d01c"}
                             ]
                           }
                         ]
@@ -4941,6 +4947,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Power Weapon", "id": "3495-9b97-70b7-98c0", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
         "entryLinks": [
           {"name": "Weapon Modifications", "id": "011b-f597-8cc1-cede", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
         ],
@@ -5180,7 +5187,7 @@
             "typeName": "Unit",
             "characteristics": [
               {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
               {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
               {"name": "W", "$text": "6", "typeId": "750a-a2ec-90d3-21fe"},
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -5239,6 +5246,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Chain Weapon", "id": "589e-38f7-ab7a-cdd7", "hidden": false, "primary": false, "targetId": "2e73-b4c9-6069-ad09"}],
             "constraints": [
               {"id": "7d29-b238-293-af", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "94f0-28ee-8a5e-4906", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -5480,6 +5488,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Bolt Weapon", "id": "eede-ff03-c357-b08b", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
             "constraints": [
               {"id": "133e-d5ce-1b2a-d5dc", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "8cca-413e-f88b-302c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -6347,6 +6356,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "6307-0084-7d3c-68d3", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "constraints": [
                       {"id": "0191-6685-36d8-83cd-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "0191-6685-36d8-83cd-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -7001,6 +7011,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Power Weapon", "id": "2990-1950-acf6-e041", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
             "constraints": [
               {"id": "a0b7-f87a-2eb6-8b2b", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "4c00-b6dd-ea07-8c02", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -7298,7 +7309,7 @@
             "typeName": "Unit",
             "characteristics": [
               {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
               {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
               {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -7390,7 +7401,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "categoryLinks": [{"name": "Melee Weapon", "id": "9281-00e4-135f-bc45", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+                "categoryLinks": [
+                  {"name": "Melee Weapon", "id": "9281-00e4-135f-bc45", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"},
+                  {"name": "Chain Weapon", "id": "67b3-0b94-c355-6dd3", "hidden": false, "primary": false, "targetId": "2e73-b4c9-6069-ad09"}
+                ],
                 "constraints": [
                   {"id": "4340-102b-bb2c-23b6", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "9685-da70-995a-1f4b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -7406,10 +7420,10 @@
                       {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
                       {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
                       {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
-                      {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
                     ]
                   }
                 ],
@@ -7679,7 +7693,7 @@
             "typeName": "Unit",
             "characteristics": [
               {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
               {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
               {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -8056,7 +8070,10 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "categoryLinks": [{"name": "Melee Weapon", "id": "91cf-7133-cb0d-4499", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+                    "categoryLinks": [
+                      {"name": "Melee Weapon", "id": "91cf-7133-cb0d-4499", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"},
+                      {"name": "Power Fist Weapon", "id": "7777-7c7c-a744-044b", "hidden": false, "primary": false, "targetId": "0241-18a2-8ea4-2341"}
+                    ],
                     "profiles": [
                       {
                         "name": "Power Fist",
@@ -8483,7 +8500,10 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "categoryLinks": [{"name": "Melee Weapon", "id": "fed0-f39b-4196-1d03", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+                    "categoryLinks": [
+                      {"name": "Melee Weapon", "id": "fed0-f39b-4196-1d03", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"},
+                      {"name": "Chain Weapon", "id": "5f5e-afd2-4601-b85c", "hidden": false, "primary": false, "targetId": "2e73-b4c9-6069-ad09"}
+                    ],
                     "profiles": [
                       {
                         "name": "Master-crafted Chainsword",
@@ -8569,7 +8589,10 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "categoryLinks": [{"name": "Ranged Weapon", "id": "92ca-f473-cc9c-ce11", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
+                    "categoryLinks": [
+                      {"name": "Ranged Weapon", "id": "92ca-f473-cc9c-ce11", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"},
+                      {"name": "Bolt Weapon", "id": "6848-88df-3f15-0b98", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}
+                    ],
                     "infoLinks": [{"name": "Pistol", "id": "6067-d788-2b38-d165", "hidden": false, "targetId": "8bf7-8812-923d-29e4", "type": "rule"}],
                     "profiles": [
                       {
@@ -8906,6 +8929,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Chain Weapon", "id": "5c6d-4cb3-a117-3a6f", "hidden": false, "primary": false, "targetId": "2e73-b4c9-6069-ad09"}],
                     "infoLinks": [{"name": "Sustained Hits", "id": "9329-6d5a-d11d-977c", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
                     "profiles": [
                       {
@@ -8995,6 +9019,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "967b-4961-74a0-7116", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "infoLinks": [{"name": "Close-quarters", "id": "88f2-a936-8fa4-5608", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"}],
                     "profiles": [
                       {
@@ -9442,6 +9467,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Chain Weapon", "id": "37e1-d6bc-f9ec-080d", "hidden": false, "primary": false, "targetId": "2e73-b4c9-6069-ad09"}],
                     "infoLinks": [{"name": "Sustained Hits", "id": "6396-a14d-57c1-4674", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
                     "profiles": [
                       {
@@ -9484,6 +9510,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "7fc3-69d3-d9c6-dce4", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "profiles": [
                       {
                         "name": "Heavy Bolt Pistol",
@@ -11357,6 +11384,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Bolt Weapon", "id": "d132-ba82-f26f-f6ec", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                         "constraints": [
                           {"id": "efae-fb44-2d1e-fd7f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                           {"id": "4b66-d245-b69e-0179", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -11389,6 +11417,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Power Weapon", "id": "425d-6468-1aa5-858c", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                     "infoLinks": [
                       {"name": "Sustained Hits", "id": "c4e5-48b0-e27e-7179", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
                       {"name": "Cleave", "id": "a379-5462-f4cd-8e81", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"},
@@ -11432,6 +11461,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "0ec6-c284-e0fd-b8f9", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "infoLinks": [
                       {"name": "Sustained Hits", "id": "5dad-f9f5-4f80-be70", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
                       {"name": "Twin-linked", "id": "43f4-7014-9cce-24ef", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}
@@ -11461,6 +11491,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Melta Weapon", "id": "f97a-68df-8b75-8857", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}],
                     "infoLinks": [
                       {"name": "Melta", "id": "5a98-ba27-41de-3fcc", "hidden": false, "targetId": "7cdb-fb99-44a9-8849", "type": "rule"},
                       {"name": "Twin-linked", "id": "89c0-a7d5-010a-6869", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}
@@ -11906,6 +11937,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Power Weapon", "id": "14a8-5544-6387-061d", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
         "constraints": [
           {"id": "c505-183c-bd92-afb2-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
           {"id": "c505-183c-bd92-afb2-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -12272,6 +12304,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Flame Weapon", "id": "5596-4ebb-5642-be46", "hidden": false, "primary": false, "targetId": "d218-baab-30ac-67f9"}],
                         "constraints": [
                           {"id": "4407-1fd3-074c-d7c8", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                           {"id": "d9ab-9621-40f6-d8b4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -12306,6 +12339,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Power Weapon", "id": "a946-96e1-cdc2-e336", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                         "infoLinks": [
                           {"name": "Sustained Hits", "id": "bb2a-64df-8152-221a", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
                           {"name": "Cleave", "id": "da9e-13f1-1b06-de23", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"},
@@ -12742,6 +12776,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Power Weapon", "id": "0c35-0358-a852-9d8c", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                     "constraints": [
                       {"id": "cffb-91e4-5720-21cf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "f515-42b6-747e-8464", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -12871,6 +12906,7 @@
                             "hidden": false,
                             "import": true,
                             "type": "upgrade",
+                            "categoryLinks": [{"name": "Power Weapon", "id": "8961-ad0e-8fe1-3169", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                             "constraints": [
                               {"id": "fbf3-16a2-acc2-1bac", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                               {"id": "0d6c-72e2-0355-03b7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -12921,6 +12957,7 @@
                             "hidden": false,
                             "import": true,
                             "type": "upgrade",
+                            "categoryLinks": [{"name": "Flame Weapon", "id": "dad4-6bb6-6106-a344", "hidden": false, "primary": false, "targetId": "d218-baab-30ac-67f9"}],
                             "constraints": [
                               {"id": "8d03-6ae8-57c4-7574", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                               {"id": "1393-e0df-c96f-5f2b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -12966,6 +13003,7 @@
                             "hidden": false,
                             "import": true,
                             "type": "upgrade",
+                            "categoryLinks": [{"name": "Power Weapon", "id": "9817-82a1-52cb-e990", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                             "constraints": [
                               {"id": "fda3-33b1-8d7c-07c1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                               {"id": "e09a-f940-b2a6-bb5d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -13078,6 +13116,7 @@
                             "hidden": false,
                             "import": true,
                             "type": "upgrade",
+                            "categoryLinks": [{"name": "Power Weapon", "id": "bd70-8e5e-8097-9127", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                             "constraints": [
                               {"id": "a5f3-3bf8-5e6d-bcdb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                               {"id": "afcf-cc52-6bed-488c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -13250,6 +13289,7 @@
                             "hidden": false,
                             "import": true,
                             "type": "upgrade",
+                            "categoryLinks": [{"name": "Power Weapon", "id": "23b7-7f2a-3de0-f226", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                             "constraints": [
                               {"id": "5426-8812-9578-d39a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                               {"id": "0cee-1ad9-88eb-dccd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -13293,6 +13333,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Power Weapon", "id": "efac-92f8-a0a6-509a", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                         "infoLinks": [{"name": "Lance", "id": "8666-12cb-ee08-64c8", "hidden": false, "targetId": "2ebc-abdf-8129-6c57", "type": "rule"}],
                         "profiles": [
                           {
@@ -13756,6 +13797,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Power Weapon", "id": "0815-6406-3a61-1d4f", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                     "constraints": [
                       {"id": "10df-52b5-19c3-e453", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "7ef2-ed25-6f45-5972", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -13831,6 +13873,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Power Weapon", "id": "ebd6-5d25-01a0-0278", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                     "constraints": [
                       {"id": "7b4f-6b8f-47cc-7fdf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "96c8-51fa-04d8-1cfd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -14389,6 +14432,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Volkite Weapon", "id": "5761-d9cf-e751-a63c", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
                     "constraints": [
                       {"id": "834b-e9ff-d1d4-996d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
                       {"id": "3711-7294-6949-1418", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
@@ -14895,6 +14939,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Power Weapon", "id": "8500-35e3-9d36-685f", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                     "constraints": [
                       {"id": "e4e2-51ba-d016-21df", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "1d90-6bcf-d8f6-16f7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}

@@ -19704,6 +19704,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Plasma", "id": "8122-563c-effb-36de", "hidden": false, "primary": false, "targetId": "cb29-f4bb-ff15-6b11"}],
         "profiles": [
           {
             "name": "Plasma Flux Cannon - Standard",
@@ -21460,6 +21461,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Plasma", "id": "6361-d3c6-bb67-9260", "hidden": false, "primary": false, "targetId": "cb29-f4bb-ff15-6b11"}],
         "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
         "infoLinks": [
           {"name": "Hazardous", "id": "890c-8328-f322-7104", "hidden": false, "targetId": "8367-374c-f87-c627", "type": "rule"},

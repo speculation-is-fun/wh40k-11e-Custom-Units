@@ -697,6 +697,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Bolt Weapon", "id": "b25b-fc85-657e-5747", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
             "constraints": [
               {"id": "45bb-cc8f-b03e-bba7", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "9385-306d-100f-9b69", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}

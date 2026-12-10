@@ -149,6 +149,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Chain Weapon", "id": "1cc0-fa3c-5e17-f003", "hidden": false, "primary": false, "targetId": "2e73-b4c9-6069-ad09"}],
             "constraints": [
               {"id": "067d-3427-f2d6-058e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "3d93-23e5-ccbe-45d2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}

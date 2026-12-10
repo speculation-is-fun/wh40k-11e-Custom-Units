@@ -5591,6 +5591,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Bolt Weapon", "id": "1c92-545a-26d8-4499", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                 "constraints": [
                   {"id": "f4f7-1494-c048-8fce", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "3f0e-45a8-5d25-c061", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -5628,6 +5629,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Bolt Weapon", "id": "437b-47d4-017e-0892", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                 "constraints": [
                   {"id": "a4e1-0507-490c-f125-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "a4e1-0507-490c-f125-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -6001,6 +6003,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Bolt Weapon", "id": "d371-b962-51ea-f6ae", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                 "constraints": [
                   {"id": "7b40-2e33-cd8a-b149-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "7b40-2e33-cd8a-b149-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -6487,6 +6490,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "ba46-c9c9-d413-fc80", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "c428-dd69-8707-1c24", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                     ],
@@ -7292,6 +7296,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Bolt Weapon", "id": "2280-3051-0e7e-ddfa", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                 "constraints": [
                   {"id": "d390-e1bb-dd53-78d2", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "1d60-9035-8776-e92b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -7785,7 +7790,10 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "categoryLinks": [{"name": "Melee Weapon", "id": "4575-7f07-30f1-95bf", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+                    "categoryLinks": [
+                      {"name": "Melee Weapon", "id": "4575-7f07-30f1-95bf", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"},
+                      {"name": "Chain Weapon", "id": "8d97-a47e-281d-487a", "hidden": false, "primary": false, "targetId": "2e73-b4c9-6069-ad09"}
+                    ],
                     "entryLinks": [{"name": "Weapon Upgrades", "id": "1009-dbfd-bd80-a566", "hidden": false, "import": true, "targetId": "8cf2-a48c-58d2-cb4e", "type": "selectionEntryGroup"}],
                     "infoLinks": [{"name": "Sustained Hits", "id": "3758-d26d-589a-396a", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
                     "profiles": [
@@ -7813,7 +7821,10 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "categoryLinks": [{"name": "Melee Weapon", "id": "4147-743e-b985-fdc3", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+                    "categoryLinks": [
+                      {"name": "Melee Weapon", "id": "4147-743e-b985-fdc3", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"},
+                      {"name": "Power Weapon", "id": "d9c7-6e19-5f05-98a5", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}
+                    ],
                     "entryLinks": [{"name": "Weapon Upgrades", "id": "45b9-ac27-321e-ee50", "hidden": false, "import": true, "targetId": "8cf2-a48c-58d2-cb4e", "type": "selectionEntryGroup"}],
                     "infoLinks": [{"name": "Lethal Hits", "id": "8459-8324-28d3-1638", "hidden": false, "targetId": "d1d1-611e-5191-1095", "type": "rule"}],
                     "profiles": [
@@ -8243,7 +8254,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "categoryLinks": [{"name": "Melee Weapon", "id": "8df6-3158-72a5-809e", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+                "categoryLinks": [
+                  {"name": "Melee Weapon", "id": "8df6-3158-72a5-809e", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"},
+                  {"name": "Power Weapon", "id": "573e-ea02-0280-e450", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}
+                ],
                 "constraints": [
                   {"id": "ee70-1d75-9624-1c0f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "93fc-2dc9-b935-1fb2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -8413,7 +8427,10 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "categoryLinks": [{"name": "Ranged Weapon", "id": "0b8d-90fc-7770-4b9a", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
+        "categoryLinks": [
+          {"name": "Ranged Weapon", "id": "0b8d-90fc-7770-4b9a", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"},
+          {"name": "Bolt Weapon", "id": "96b4-ef04-8068-6f1d", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}
+        ],
         "infoLinks": [{"name": "Pistol", "id": "5dfd-9fda-a3ab-04e8", "hidden": false, "targetId": "8bf7-8812-923d-29e4", "type": "rule"}],
         "profiles": [
           {
@@ -8763,7 +8780,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "categoryLinks": [{"name": "Melee Weapon", "id": "3588-57e7-5773-4eaa", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+                "categoryLinks": [
+                  {"name": "Melee Weapon", "id": "3588-57e7-5773-4eaa", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"},
+                  {"name": "Power Weapon", "id": "f5b2-2b67-866c-bd56", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}
+                ],
                 "constraints": [{"id": "ee9b-2502-96c2-1089", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "entryLinks": [{"name": "Weapon Upgrades", "id": "7744-8955-8654-46f0", "hidden": false, "import": true, "targetId": "8cf2-a48c-58d2-cb4e", "type": "selectionEntryGroup"}],
                 "infoLinks": [
@@ -9165,7 +9185,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "categoryLinks": [{"name": "Melee Weapon", "id": "8eef-dbf4-c297-497c", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+                "categoryLinks": [
+                  {"name": "Melee Weapon", "id": "8eef-dbf4-c297-497c", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"},
+                  {"name": "Power Weapon", "id": "d561-2b39-1d9d-5e36", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}
+                ],
                 "constraints": [
                   {"id": "209c-52f6-84c5-32ce-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "209c-52f6-84c5-32ce-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -13962,6 +13985,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Volkite Weapon", "id": "f652-ed58-3af6-1305", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
                         "constraints": [
                           {
                             "id": "df81-ca7d-4b93-7c63",

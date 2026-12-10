@@ -115,7 +115,7 @@
         "name": "Captain Sicarius",
         "id": "2ae8-40ec-ba34-dfe5",
         "comment": "HIDDEN UNTIL LEGENDS",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "model",
         "categoryLinks": [
@@ -234,6 +234,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Power Weapon", "id": "b837-1cb9-5592-c807", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
             "constraints": [
               {"id": "8cfb-97e4-4e66-ed39", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "5f5-7363-158d-6387", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -431,6 +432,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Flame Weapon", "id": "16d5-5ecf-9d04-f191", "hidden": false, "primary": false, "targetId": "d218-baab-30ac-67f9"}],
             "constraints": [
               {"id": "53bb-6e2e-558f-7bee", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "e473-df53-1fa-21cf", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -452,7 +454,7 @@
                   {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
                   {"name": "A", "$text": "D6", "typeId": "3bb-c35f-f54-fb08"},
                   {"name": "BS", "$text": "N/A", "typeId": "94d-8a98-cf90-183e"},
-                  {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
+                  {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                   {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                   {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
                   {"name": "Keywords", "$text": "Anti-Infantry 4+, Devastating Wounds, Ignores Cover, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
@@ -1008,6 +1010,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Power Weapon", "id": "a016-8a20-8525-522f", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                 "constraints": [
                   {"id": "1a5d-5408-3a9f-1760", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "1075-7f1f-ab46-8b4d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -1038,6 +1041,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Bolt Weapon", "id": "21f2-8833-9542-8105", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                 "constraints": [
                   {"id": "0303-b6c4-854a-a637", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "61ee-1af1-087c-eec6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -1253,6 +1257,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Power Weapon", "id": "c402-28b8-634e-97b8", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
             "constraints": [
               {"id": "e40a-a785-634a-6d0a", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "89c0-b175-b338-7733", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -1294,7 +1299,7 @@
       {
         "name": "Sergeant Chronus [Legends]",
         "id": "2263-82ee-3db6-8be9",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "model",
         "categoryLinks": [
@@ -1353,7 +1358,7 @@
             "typeName": "Unit",
             "characteristics": [
               {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
               {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
               {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -1435,7 +1440,7 @@
       {
         "name": "Sergeant Telion [Legends]",
         "id": "696a-899e-514b-4a04",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "model",
         "associations": [
@@ -1613,6 +1618,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Bolt Weapon", "id": "b38c-d977-c14c-2efa", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
             "constraints": [
               {"id": "3b54-2999-3dc0-7b84", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "ff0a-4c5e-a6b3-81af", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -1629,7 +1635,7 @@
                   {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
                   {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
                   {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
-                  {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
+                  {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                   {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                   {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
                   {"name": "Keywords", "$text": "Precision", "typeId": "7f1b-8591-2fcf-d01c"}
@@ -1651,7 +1657,7 @@
       {
         "name": "Tyrannic War Veterans [Legends]",
         "id": "8770-b0eb-f430-1dda",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "unit",
         "categoryLinks": [
@@ -1881,7 +1887,7 @@
                     "typeName": "Unit",
                     "characteristics": [
                       {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
-                      {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
+                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
                       {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
                       {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -1899,6 +1905,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "f296-1afd-8034-13b9", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "constraints": [
                       {"id": "f789-8840-c1a9-779c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "3500-ba4a-d378-c397", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -1933,6 +1940,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "a2c7-281b-2e66-d2e9", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "constraints": [
                       {"id": "2844-51b5-d5c8-1666", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "5520-adc2-ab5b-17e5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -2019,7 +2027,7 @@
                     "typeName": "Unit",
                     "characteristics": [
                       {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
-                      {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
+                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
                       {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
                       {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -2071,6 +2079,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "bc3e-889f-6f76-4894", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "constraints": [
                       {"id": "2844-51b5-d5c8-1666", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "5520-adc2-ab5b-17e5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -2105,6 +2114,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "a89f-8b60-9e3c-83a8", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "constraints": [
                       {"id": "f789-8840-c1a9-779c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "3500-ba4a-d378-c397", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -2144,7 +2154,7 @@
       {
         "name": "Uriel Ventris",
         "id": "169a-7229-ea50-1c4f",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "model",
         "associations": [
@@ -2274,7 +2284,7 @@
             "typeName": "Unit",
             "characteristics": [
               {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
               {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
               {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -2333,6 +2343,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Bolt Weapon", "id": "420e-6c1b-2f7f-60ba", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
             "constraints": [
               {"id": "2674-8ea-2526-dbe3", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "506f-4781-d1cf-d8f7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -2362,6 +2373,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Power Weapon", "id": "18d7-d902-4efe-ea9c", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
             "constraints": [
               {"id": "411c-99d1-611d-899a", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "3d39-b082-a3be-a5b0", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -2400,7 +2412,7 @@
       {
         "name": "Ultramarines Honour Guard [Legends]",
         "id": "f4a3-1616-2f8e-59a3",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "unit",
         "categoryLinks": [
@@ -2706,7 +2718,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
-                  {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
                   {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                   {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
                   {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -2806,7 +2818,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
-                  {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
                   {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                   {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
                   {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -2892,7 +2904,7 @@
                 "typeName": "Unit",
                 "characteristics": [
                   {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
-                  {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
                   {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                   {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
                   {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
@@ -2908,7 +2920,7 @@
       {
         "name": "Lieutenant Titus",
         "id": "b07a-c1e9-24e5-09ee",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "model",
         "categoryLinks": [
@@ -3031,6 +3043,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Chain Weapon", "id": "7fbc-bf1b-018b-e81c", "hidden": false, "primary": false, "targetId": "2e73-b4c9-6069-ad09"}],
             "constraints": [
               {"id": "b7c5-2adf-8e1c-80e7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
               {"id": "7927-b44e-c1be-afe6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
@@ -3696,6 +3709,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Power Weapon", "id": "932c-c61e-b930-2013", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
             "constraints": [
               {"id": "4d88-69ef-1bbd-0b5e-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "4d88-69ef-1bbd-0b5e-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -4172,6 +4186,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "6f4b-e0cb-0fe3-700f", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "constraints": [
                       {"id": "3f27-f946-34f8-22d9-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "3f27-f946-34f8-22d9-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -4253,6 +4268,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Power Weapon", "id": "c180-bbef-94d8-70e8", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                     "constraints": [
                       {"id": "3ac4-08e3-1e1c-b748-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "3ac4-08e3-1e1c-b748-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -4399,6 +4415,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "e1c0-e78d-5cf5-4b8b", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                     "constraints": [
                       {"id": "3709-1b05-d87d-e7aa", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "308e-b74f-4f1c-b15e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -4700,6 +4717,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Chain Weapon", "id": "e6e4-778e-cd5f-d3aa", "hidden": false, "primary": false, "targetId": "2e73-b4c9-6069-ad09"}],
             "constraints": [
               {"id": "0adf-ef49-4a54-8820-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "0adf-ef49-4a54-8820-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -4730,6 +4748,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Bolt Weapon", "id": "7f6a-3d90-b399-c7ec", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
             "constraints": [
               {"id": "37f0-ccf7-f3c9-33bd-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "37f0-ccf7-f3c9-33bd-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -5356,6 +5375,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Power Weapon", "id": "0f0c-7275-4ed3-ed62", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
         "profiles": [
           {
             "name": "Power Weapon",
@@ -5566,6 +5586,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Power Weapon", "id": "0123-a707-e98d-5319", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
             "constraints": [
               {"id": "b8ae-bb65-b1e3-adfe-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "b8ae-bb65-b1e3-adfe-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}

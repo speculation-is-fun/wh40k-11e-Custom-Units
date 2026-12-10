@@ -258,7 +258,7 @@
                       {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Blast ", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Blast 1", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   },
                   {
@@ -518,6 +518,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Power Weapon", "id": "1598-f670-e9ea-3006", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
             "constraints": [
               {"id": "b861-a35f-23a7-a259", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "a509-fb38-f548-4b4e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
