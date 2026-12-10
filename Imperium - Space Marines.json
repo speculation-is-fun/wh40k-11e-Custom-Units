@@ -87993,7 +87993,25 @@
                         "import": true,
                         "targetId": "0618-8c27-1859-6da5",
                         "type": "selectionEntry",
-                        "constraints": [{"id": "0724-b4b0-1bd8-de9c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                        "constraints": [{"id": "0724-b4b0-1bd8-de9c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "modifiers": [
+                          {
+                            "field": "0724-b4b0-1bd8-de9c",
+                            "type": "set",
+                            "value": 0,
+                            "conditions": [
+                              {
+                                "childId": "8f3f-723c-e98f-6c16",
+                                "childName": "Saturnine Disruption Fist with Particle Shredder",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
                       },
                       {
                         "name": "Saturnine Disruption Fist with Particle Shredder",
@@ -88004,7 +88022,25 @@
                         "targetId": "8f3f-723c-e98f-6c16",
                         "type": "selectionEntry",
                         "constraints": [{"id": "b95d-7bf2-e52c-f5ff", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}],
+                        "modifiers": [
+                          {
+                            "field": "b95d-7bf2-e52c-f5ff",
+                            "type": "set",
+                            "value": 0,
+                            "conditions": [
+                              {
+                                "childId": "0618-8c27-1859-6da5",
+                                "childName": "Saturnine Disruption Fist",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
                       }
                     ],
                     "modifiers": [
@@ -88081,8 +88117,8 @@
                     "import": true,
                     "type": "upgrade",
                     "constraints": [
-                      {"id": "7733-d93a-db11-059e-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "7733-d93a-db11-059e-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                      {"id": "7733-d93a-db11-059e-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2},
+                      {"id": "30a5-b9da-c751-e4c9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
                     ],
                     "entryLinks": [
                       {
@@ -88103,7 +88139,25 @@
                         "import": true,
                         "targetId": "0618-8c27-1859-6da5",
                         "type": "selectionEntry",
-                        "constraints": [{"id": "159a-1cc7-7401-5e21", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                        "constraints": [{"id": "159a-1cc7-7401-5e21", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "modifiers": [
+                          {
+                            "field": "159a-1cc7-7401-5e21",
+                            "type": "set",
+                            "value": 0,
+                            "conditions": [
+                              {
+                                "childId": "8f3f-723c-e98f-6c16",
+                                "childName": "Saturnine Disruption Fist with Particle Shredder",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
                       },
                       {
                         "name": "Saturnine Disruption Fist with Particle Shredder",
@@ -88114,7 +88168,25 @@
                         "targetId": "8f3f-723c-e98f-6c16",
                         "type": "selectionEntry",
                         "constraints": [{"id": "c19e-5a23-9403-1f24", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}],
+                        "modifiers": [
+                          {
+                            "field": "c19e-5a23-9403-1f24",
+                            "type": "set",
+                            "value": 0,
+                            "conditions": [
+                              {
+                                "childId": "0618-8c27-1859-6da5",
+                                "childName": "Saturnine Disruption Fist",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
                       },
                       {
                         "name": "Twin Saturnine Disruption Fists",
