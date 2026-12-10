@@ -117584,7 +117584,7 @@
           {
             "name": "Dark Age Arsenal [Custom Units]",
             "id": "4073-b26c-c783-e8dc",
-            "hidden": true,
+            "hidden": false,
             "import": true,
             "type": "upgrade",
             "categoryLinks": [{"name": "Priority Assets", "id": "3425-54e4-c2d8-ae08", "hidden": false, "primary": false, "targetId": "0936-9767-1cc7-52ae"}],
@@ -117625,13 +117625,20 @@
                     "value": 1
                   }
                 ]
+              },
+              {
+                "affects": "self.entries.group.recursive.cb29-f4bb-ff15-6b11.profiles.Ranged Weapons",
+                "field": "2229-f494-25db-c5d3",
+                "scope": "force",
+                "type": "increment",
+                "value": 1
               }
             ],
             "rules": [
               {
                 "name": "Invocations of Ancient Fury",
                 "id": "93b5-e663-6716-d250",
-                "description": "Friendly ADEPTUS ASTARTES unit's weapon profiles with 'Plasma' in their names are [Plasma] weapon profiles\n\n\n[Plasma] weapons have +1 S\n\nRestrictions: Your army can include Dark Angels units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.\n",
+                "description": "Friendly ADEPTUS ASTARTES unit's weapon profiles with 'Plasma' in their names are [Plasma] weapon profiles\n\n[Plasma] weapons have +1 S\n\nRestrictions: Your army can include Dark Angels units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.\n",
                 "hidden": false
               }
             ]
@@ -126684,7 +126691,11 @@
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities",
                     "characteristics": [
-                      {"name": "Description", "$text": "Hellblaster Squad only. This unit’s snap shooting attacks hit on unmodified hit rolls of 5+.", "typeId": "9b8f-694b-e5e-b573"}
+                      {
+                        "name": "Description",
+                        "$text": "Hellblaster Squad only. This unit’s snap shooting attacks hit on unmodified hit rolls of 5+, and can crit.",
+                        "typeId": "9b8f-694b-e5e-b573"
+                      }
                     ]
                   }
                 ]
@@ -154372,7 +154383,7 @@
             ],
             "selectionEntries": [
               {
-                "name": "Command Re-Roll",
+                "name": "Searing Bursts",
                 "id": "09ae-4fff-57b1-9d3c",
                 "hidden": false,
                 "import": true,
@@ -154392,7 +154403,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Command Re-Roll",
+                    "name": "Searing Bursts",
                     "id": "e1d5-b9b9-df81-48dd",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
@@ -154400,7 +154411,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Any Phase\n\nWhen\nAny phase, just after you make one of the following rolls for a friendly unit or model:\n\nAdvance roll\nCharge roll\nDamage roll\nHazard roll\nHit roll\nSave roll\nWound roll\nA roll to determine the number of attacks generated with a weapon.\n\nTarget\nThat unit or model.\n\nEffect\nYou re-roll that roll. If you are rolling more than one dice together, select one of those dice to re-roll (excluding charge rolls, which you must re-roll in full).",
+                        "$text": "Shooting Phase\n\nWhen\nYour Shooting phase, when a friendly HELLBLASTER SQUAD unit has shot.\n\nTarget\nThat HELLBLASTER SQUAD.\n\nEffect\nSelect one enemy unit hit by your unit's plasma ranged attacks. That enemy unit is seared until the start of your next turn:\nWhile a unit is seared, that unit has -2\" M.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -154408,7 +154419,7 @@
                 ]
               },
               {
-                "name": "Command Re-Roll",
+                "name": "Revelation of Guilt",
                 "id": "33d7-df5f-0398-5b67",
                 "hidden": false,
                 "import": true,
@@ -154428,7 +154439,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Command Re-Roll",
+                    "name": "Revelation of Guilt",
                     "id": "dab3-6065-df75-94b4",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
@@ -154436,7 +154447,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Any Phase\n\nWhen\nAny phase, just after you make one of the following rolls for a friendly unit or model:\n\nAdvance roll\nCharge roll\nDamage roll\nHazard roll\nHit roll\nSave roll\nWound roll\nA roll to determine the number of attacks generated with a weapon.\n\nTarget\nThat unit or model.\n\nEffect\nYou re-roll that roll. If you are rolling more than one dice together, select one of those dice to re-roll (excluding charge rolls, which you must re-roll in full).",
+                        "$text": "When\nYour Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot.\n\nTarget\nThat ADEPTUS ASTARTES unit.\n\nEffect\nYour unit's plasma ranged attacks have +1 to hit rolls.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -154444,7 +154455,7 @@
                 ]
               },
               {
-                "name": "Command Re-Roll",
+                "name": "No Sacrifice Too Great",
                 "id": "96be-7add-91ad-3d86",
                 "hidden": false,
                 "import": true,
@@ -154464,7 +154475,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Command Re-Roll",
+                    "name": "No Sacrifice Too Great",
                     "id": "4a0e-8503-da49-b5e4",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
@@ -154472,7 +154483,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Any Phase\n\nWhen\nAny phase, just after you make one of the following rolls for a friendly unit or model:\n\nAdvance roll\nCharge roll\nDamage roll\nHazard roll\nHit roll\nSave roll\nWound roll\nA roll to determine the number of attacks generated with a weapon.\n\nTarget\nThat unit or model.\n\nEffect\nYou re-roll that roll. If you are rolling more than one dice together, select one of those dice to re-roll (excluding charge rolls, which you must re-roll in full).",
+                        "$text": "When\nYour Shooting Phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot.\n\nTarget\nThat ADEPTUS ASTARTES unit.\n\nEffect\nYour unit's [HAZARDOUS] plasma ranged attacks have +1 S.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -155427,7 +155438,7 @@
                   {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
                   {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
                   {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
-                  {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 1},
+                  {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 2},
                   {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
                   {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
                 ],
@@ -155441,7 +155452,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase when a ADEPTUS ASTARTES unit is selected to shoot.\n\n\nTarget\nThat ADEPTUS ASTARTES unit.\n\n\nEffect\nYour unit’s Bolt Weapons attacks have [ANTI-non-VEHICLE 4+].",
+                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase when a ADEPTUS ASTARTES unit is selected to shoot.\n\n\nTarget\nThat ADEPTUS ASTARTES unit.\n\n\nEffect\nYour unit’s Bolt Weapons attacks have [ANTI-INFANTRY 4+] or [ANTI-MOUNTED 4+].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]

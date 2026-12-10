@@ -9117,7 +9117,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "categoryLinks": [{"name": "Ranged Weapon", "id": "5810-03b4-4db5-fd39", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
+                "categoryLinks": [
+                  {"name": "Ranged Weapon", "id": "5810-03b4-4db5-fd39", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"},
+                  {"name": "Plasma", "id": "e000-0337-2c93-41ed", "hidden": false, "primary": false, "targetId": "cb29-f4bb-ff15-6b11"}
+                ],
                 "constraints": [
                   {"id": "82e-7210-43a8-9eb9", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "329b-f99b-25ef-df37", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -11399,6 +11402,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Plasma", "id": "2cbe-e109-66f7-a4f7", "hidden": false, "primary": false, "targetId": "cb29-f4bb-ff15-6b11"}],
                 "constraints": [
                   {"id": "72ec-90c2-986c-f6f5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "b431-820e-f357-8301", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}

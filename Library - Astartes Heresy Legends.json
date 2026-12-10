@@ -23585,7 +23585,7 @@
                       }
                     ],
                     "infoLinks": [{"name": "Devastating Wounds", "id": "d8e5-1527-4ffa-4019", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
-                    "modifiers": [{"field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
+                    "modifiers": [{"field": "category", "scope": "parent", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
                     "profiles": [
                       {
                         "name": "Punisher rotary cannon",
