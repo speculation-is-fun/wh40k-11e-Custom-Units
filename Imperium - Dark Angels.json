@@ -387,7 +387,7 @@
                     "value": 1
                   },
                   {
-                    "childId": "a091-77d0-815f-e329",
+                    "childId": "8ec8-289f-5268-535a",
                     "childName": "Deathwing Companions",
                     "field": "selections",
                     "scope": "self",
@@ -1307,7 +1307,7 @@
                     "value": 1
                   },
                   {
-                    "childId": "a091-77d0-815f-e329",
+                    "childId": "8ec8-289f-5268-535a",
                     "childName": "Deathwing Companions",
                     "field": "selections",
                     "scope": "self",
@@ -1675,7 +1675,7 @@
                     "value": 1
                   },
                   {
-                    "childId": "a091-77d0-815f-e329",
+                    "childId": "8ec8-289f-5268-535a",
                     "childName": "Deathwing Companions",
                     "field": "selections",
                     "scope": "self",
@@ -2277,7 +2277,7 @@
                   },
                   {"childId": "5956-471c-16ba-af95", "childName": "Company Heroes", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
                   {
-                    "childId": "a091-77d0-815f-e329",
+                    "childId": "8ec8-289f-5268-535a",
                     "childName": "Deathwing Companions",
                     "field": "selections",
                     "scope": "self",
@@ -11521,7 +11521,7 @@
                     "value": 1
                   },
                   {
-                    "childId": "a091-77d0-815f-e329",
+                    "childId": "8ec8-289f-5268-535a",
                     "childName": "Deathwing Companions",
                     "field": "selections",
                     "scope": "self",
@@ -13485,7 +13485,7 @@
                     "value": 1
                   },
                   {
-                    "childId": "a091-77d0-815f-e329",
+                    "childId": "8ec8-289f-5268-535a",
                     "childName": "Deathwing Companions",
                     "field": "selections",
                     "scope": "self",
@@ -15664,6 +15664,16 @@
                     "scope": "self",
                     "shared": true,
                     "sortIndex": 2,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8ec8-289f-5268-535a",
+                    "childName": "Deathwing Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "sortIndex": 7,
                     "type": "instanceOf",
                     "value": 1
                   }
