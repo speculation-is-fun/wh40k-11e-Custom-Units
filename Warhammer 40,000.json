@@ -20399,8 +20399,8 @@
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
             ],
             "modifiers": [
-              {"field": "category", "scope": "unit", "type": "add", "value": "e21f-8e64-c5d-7df0"},
-              {"field": "category", "scope": "model", "type": "add", "value": "e21f-8e64-c5d-7df0"}
+              {"field": "category", "scope": "model-or-unit", "type": "add", "value": "e21f-8e64-c5d-7df0"},
+              {"field": "category", "scope": "parent", "type": "add", "value": "e21f-8e64-c5d-7df0"}
             ],
             "profiles": [
               {
@@ -20439,8 +20439,8 @@
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
             ],
             "modifiers": [
-              {"field": "category", "scope": "model", "type": "add", "value": "6706-3f48-8160-6a51"},
-              {"field": "category", "scope": "unit", "type": "add", "value": "6706-3f48-8160-6a51"}
+              {"field": "category", "scope": "model-or-unit", "type": "add", "value": "6706-3f48-8160-6a51"},
+              {"field": "category", "scope": "parent", "type": "add", "value": "6706-3f48-8160-6a51"}
             ],
             "profiles": [
               {
@@ -20479,8 +20479,8 @@
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
             ],
             "modifiers": [
-              {"field": "category", "scope": "model", "type": "add", "value": "3d58-7b7a-58e0-ded6"},
-              {"field": "category", "scope": "unit", "type": "add", "value": "3d58-7b7a-58e0-ded6"}
+              {"field": "category", "scope": "model-or-unit", "type": "add", "value": "3d58-7b7a-58e0-ded6"},
+              {"field": "category", "scope": "parent", "type": "add", "value": "3d58-7b7a-58e0-ded6"}
             ],
             "profiles": [
               {
@@ -20513,8 +20513,8 @@
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
             ],
             "modifiers": [
-              {"field": "category", "scope": "model", "type": "add", "value": "0a82-2ca2-6290-7d07"},
-              {"field": "category", "scope": "unit", "type": "add", "value": "0a82-2ca2-6290-7d07"}
+              {"field": "category", "scope": "model-or-unit", "type": "add", "value": "0a82-2ca2-6290-7d07"},
+              {"field": "category", "scope": "parent", "type": "add", "value": "0a82-2ca2-6290-7d07"}
             ],
             "profiles": [
               {
@@ -20553,8 +20553,8 @@
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
             ],
             "modifiers": [
-              {"field": "category", "scope": "model", "type": "add", "value": "39ae-1ae7-72b3-8431"},
-              {"field": "category", "scope": "unit", "type": "add", "value": "39ae-1ae7-72b3-8431"}
+              {"field": "category", "scope": "model-or-unit", "type": "add", "value": "39ae-1ae7-72b3-8431"},
+              {"field": "category", "scope": "parent", "type": "add", "value": "39ae-1ae7-72b3-8431"}
             ],
             "profiles": [
               {
@@ -20593,8 +20593,8 @@
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
             ],
             "modifiers": [
-              {"field": "category", "scope": "model", "type": "add", "value": "e9c7-1590-1bda-bf7f"},
-              {"field": "category", "scope": "unit", "type": "add", "value": "e9c7-1590-1bda-bf7f"}
+              {"field": "category", "scope": "model-or-unit", "type": "add", "value": "e9c7-1590-1bda-bf7f"},
+              {"field": "category", "scope": "parent", "type": "add", "value": "e9c7-1590-1bda-bf7f"}
             ],
             "profiles": [
               {
