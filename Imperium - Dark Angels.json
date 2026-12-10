@@ -385,6 +385,16 @@
                     "sortIndex": 3,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "sortIndex": 8,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -1295,6 +1305,16 @@
                     "sortIndex": 7,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "sortIndex": 7,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -1647,6 +1667,16 @@
                   {
                     "childId": "e05e-b4e4-6db0-5d42",
                     "childName": "Sternguard Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "sortIndex": 7,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -2245,7 +2275,16 @@
                     "type": "instanceOf",
                     "value": 1
                   },
-                  {"childId": "5956-471c-16ba-af95", "childName": "Company Heroes", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                  {"childId": "5956-471c-16ba-af95", "childName": "Company Heroes", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
                 ]
               }
             ]
@@ -11480,6 +11519,16 @@
                     "sortIndex": 10,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "sortIndex": 11,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -13428,6 +13477,16 @@
                   {
                     "childId": "01ec-25ac-7d1a-1d51",
                     "childName": "Seeker Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "sortIndex": 18,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -17250,7 +17309,7 @@
           {"id": "45ee-e6e3-59f0-60ab", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 145},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 135},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},

@@ -46653,7 +46653,16 @@
                   {"childId": "f014-c078-e513-cc1b", "childName": "Desolation Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
                   {"childId": "01ec-25ac-7d1a-1d51", "childName": "Seeker Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
                   {"childId": "799c-9dd8-858d-4dd3", "childName": "Tactical Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
-                  {"childId": "8e00-8bb0-f163-8aa3", "childName": "Veteran Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                  {"childId": "8e00-8bb0-f163-8aa3", "childName": "Veteran Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
                 ]
               }
             ]
@@ -48251,7 +48260,15 @@
                   {"childId": "8e00-8bb0-f163-8aa3", "childName": "Veteran Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
                   {"childId": "799c-9dd8-858d-4dd3", "childName": "Tactical Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
                   {"childId": "01ec-25ac-7d1a-1d51", "childName": "Seeker Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
-                  {"childId": "8e00-8bb0-f163-8aa3", "childName": "Veteran Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
                 ]
               }
             ]
@@ -50409,7 +50426,16 @@
                   },
                   {"childId": "799c-9dd8-858d-4dd3", "childName": "Tactical Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
                   {"childId": "01ec-25ac-7d1a-1d51", "childName": "Seeker Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
-                  {"childId": "8e00-8bb0-f163-8aa3", "childName": "Veteran Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                  {"childId": "8e00-8bb0-f163-8aa3", "childName": "Veteran Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
                 ]
               }
             ]
@@ -54170,6 +54196,15 @@
                     "sortIndex": 15,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -55013,7 +55048,16 @@
                   },
                   {"childId": "799c-9dd8-858d-4dd3", "childName": "Tactical Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
                   {"childId": "01ec-25ac-7d1a-1d51", "childName": "Seeker Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
-                  {"childId": "8e00-8bb0-f163-8aa3", "childName": "Veteran Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                  {"childId": "8e00-8bb0-f163-8aa3", "childName": "Veteran Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
                 ]
               }
             ]
@@ -55372,6 +55416,33 @@
                   {
                     "childId": "930d-2875-125b-a65e",
                     "childName": "Bladeguard Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "e1e2-0be9-8f9f-1e32",
+                    "childName": "Inner Circle Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f790-2929-6951-c241",
+                    "childName": "Sword Brethren Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -57281,6 +57352,15 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -57931,6 +58011,16 @@
                   {
                     "childId": "8e00-8bb0-f163-8aa3",
                     "childName": "Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "sortIndex": 19,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -114647,11 +114737,11 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
-          {"name": "Fortification", "id": "2af-2f4e-f879-7505", "hidden": false, "primary": false, "targetId": "19d7-9c74-2140-5851"},
+          {"name": "Fortification", "id": "2af-2f4e-f879-7505", "hidden": false, "primary": true, "targetId": "19d7-9c74-2140-5851"},
           {"name": "Vehicle", "id": "51d0-8bd-212f-431e", "hidden": false, "primary": false, "targetId": "dbd4-63-af05-998"},
           {"name": "Primaris Redoubt", "id": "a298-e947-63ac-432d", "hidden": false, "primary": false, "targetId": "62e0-9a0b-b965-9df1"},
           {"name": "Faction: Adeptus Astartes", "id": "27f3-87b8-325f-fd4d", "hidden": false, "primary": false, "targetId": "6e7-40c-58d9-e402"},
-          {"name": "Reference", "id": "1d70-0754-6a11-5ac4", "hidden": false, "primary": true, "targetId": "eef1-be80-500a-edfc"}
+          {"name": "Reference", "id": "1d70-0754-6a11-5ac4", "hidden": false, "primary": false, "targetId": "eef1-be80-500a-edfc"}
         ],
         "constraints": [{"id": "e212-4085-42eb-0efa", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 3}],
         "costs": [
@@ -116299,6 +116389,15 @@
                     "scope": "self",
                     "shared": true,
                     "sortIndex": 15,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a091-77d0-815f-e329",
+                    "childName": "Deathwing Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
                     "type": "instanceOf",
                     "value": 1
                   }
