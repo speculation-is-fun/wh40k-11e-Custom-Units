@@ -289,7 +289,7 @@
           {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
           {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
           {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
-          {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+          {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
           {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
           {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
           {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
@@ -1927,7 +1927,13 @@
           {"name": "Faction: Adeptus Astartes", "id": "c911-6d9-56ad-18d2", "primary": false, "targetId": "6e7-40c-58d9-e402"},
           {"name": "Primarch", "id": "dc1b-1d3e-6b2a-436a", "primary": false, "targetId": "6474-0ce3-6b5a-120c"},
           {"name": "Lion El'Jonson", "id": "d249-a5a-dcf0-6cdf", "primary": false, "targetId": "42a0-db93-ff81-d939"},
-          {"name": "Mobile", "id": "b1a6-a3f8-5fb5-5790", "primary": false, "targetId": "355c-0ee6-3cde-6c71"}
+          {"name": "Mobile", "id": "b1a6-a3f8-5fb5-5790", "primary": false, "targetId": "355c-0ee6-3cde-6c71"},
+          {"name": "Deathwing", "id": "03c5-3bc6-478a-519e", "hidden": false, "primary": false, "targetId": "e21f-8e64-c5d-7df0"},
+          {"name": "Ravenwing", "id": "bcf6-bef8-9c71-4c31", "hidden": false, "primary": false, "targetId": "e9c7-1590-1bda-bf7f"},
+          {"name": "Firewing", "id": "31cc-12bb-de6b-6f01", "hidden": false, "primary": false, "targetId": "3d58-7b7a-58e0-ded6"},
+          {"name": "Dreadwing", "id": "776d-ce9d-5a00-2d44", "hidden": false, "primary": false, "targetId": "6706-3f48-8160-6a51"},
+          {"name": "Stormwing", "id": "cb33-f8fe-f64c-f79d", "hidden": false, "primary": false, "targetId": "39ae-1ae7-72b3-8431"},
+          {"name": "Ironwing", "id": "e211-aa84-ce70-e437", "hidden": false, "primary": false, "targetId": "0a82-2ca2-6290-7d07"}
         ],
         "constraints": [{"id": "a38-8830-2c5f-3c8f", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
         "costs": [
@@ -2085,6 +2091,14 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Master of the Hekatonystika",
+            "id": "e84c-4d2b-b343-f4ab",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This model is part of every -wing formation", "typeId": "9b8f-694b-e5e-b573"}]
           }
         ],
         "selectionEntries": [
@@ -3968,7 +3982,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -3976,6 +3990,7 @@
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
           {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
           {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
         ],
@@ -4123,7 +4138,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 170,
+            "value": 190,
             "conditions": [{"childId": "model", "field": "selections", "includeChildSelections": true, "scope": "212d-f302-aaaf-5c12", "shared": true, "type": "greaterThan", "value": 3}]
           },
           {
@@ -9213,7 +9228,7 @@
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
-              {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           },
@@ -17805,7 +17820,6 @@
                       {"id": "4def-2921-dfd7-ebbb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
                     ],
                     "infoLinks": [
-                      {"name": "Precision", "id": "8e3e-9d51-7630-5b29", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
                       {"name": "Close-quarters", "id": "caee-d620-1194-dcae", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
                       {"name": "Devastating Wounds", "id": "8dcb-340a-43f0-fe0d", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
                       {"name": "Rapid Fire", "id": "97c9-231e-7d1d-3d9d", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}
@@ -17818,13 +17832,13 @@
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "characteristics": [
-                          {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
                           {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Precision, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -19001,7 +19015,6 @@
                         "categoryLinks": [{"name": "Bolt Weapon", "id": "dcc6-e4a8-8af4-ed38", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                         "constraints": [{"id": "f319-2d5c-d684-d4d6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "infoLinks": [
-                          {"name": "Precision", "id": "cfc8-efc0-819d-0130", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
                           {"name": "Close-quarters", "id": "24c7-d316-329e-06e9", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
                           {"name": "Devastating Wounds", "id": "61e0-edc3-14de-ace7", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
                           {"name": "Rapid Fire", "id": "a09e-87e4-15d3-79bf", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}
@@ -19014,13 +19027,13 @@
                             "typeId": "f77d-b953-8fa4-b762",
                             "typeName": "Ranged Weapons",
                             "characteristics": [
-                              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+                              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
                               {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
                               {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
                               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Precision, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                              {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
                             ]
                           }
                         ]
