@@ -17840,7 +17840,7 @@
         "id": "5a41-db63-808c-1450",
         "hidden": false,
         "import": true,
-        "type": "model",
+        "type": "unit",
         "associations": [
           {
             "name": "Supporting",
