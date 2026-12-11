@@ -17384,7 +17384,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 290,
+            "value": 320,
             "conditions": [
               {
                 "childId": "d971-fbd6-7414-0bba",
@@ -17397,7 +17397,7 @@
               }
             ]
           },
-          {"affects": "associations.rules", "field": "add-info", "type": "add", "value": "699c-55ed-7fee-65ab"},
+          {"affects": "associations.entries", "field": "add-info", "type": "add", "value": "699c-55ed-7fee-65ab"},
           {
             "field": "hidden",
             "type": "set",
