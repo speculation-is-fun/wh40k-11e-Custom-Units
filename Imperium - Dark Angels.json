@@ -17357,12 +17357,6 @@
         "infoLinks": [{"name": "Combat Doctrines", "id": "ab72-1131-3715-48c9", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [{"childId": "9d3b-38d9-2d95-fac7", "childName": "Show Custom Units", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 1}]
-          },
-          {
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 280,
@@ -17378,7 +17372,25 @@
               }
             ]
           },
-          {"affects": "associations.rules", "field": "add-info", "type": "add", "value": "699c-55ed-7fee-65ab"}
+          {"affects": "associations.rules", "field": "add-info", "type": "add", "value": "699c-55ed-7fee-65ab"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9d3b-38d9-2d95-fac7",
+                "childName": "Show Custom Units",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
         ],
         "profiles": [
           {
@@ -17913,7 +17925,27 @@
         ],
         "entryLinks": [{"name": "Crusade", "id": "6983-4c3e-3988-bbb0", "hidden": false, "import": true, "targetId": "9a99-f13c-a667-e698", "type": "selectionEntryGroup"}],
         "infoLinks": [{"name": "Combat Doctrines", "id": "8179-45c6-98cf-1975", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}],
-        "modifiers": [{"affects": "self.entries.group.recursive.profiles.Unit", "field": "bef7-942a-1a23-59f8", "type": "increment", "value": 1}],
+        "modifiers": [
+          {"affects": "self.entries.group.recursive.profiles.Unit", "field": "bef7-942a-1a23-59f8", "type": "increment", "value": 1},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9d3b-38d9-2d95-fac7",
+                "childName": "Show Custom Units",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntryGroups": [
           {
             "name": "Deathwing Command Squad",
