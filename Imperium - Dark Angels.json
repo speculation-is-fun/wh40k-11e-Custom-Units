@@ -466,7 +466,25 @@
             "type": "append",
             "value": "Sustained Hits 1"
           },
-          {"affects": "self.entries.group.recursive.profiles.Unit", "field": "55a7-5b54-c60d-11dc", "join": ", ", "skipIfPresent": "4+", "type": "append", "value": "4+"}
+          {"affects": "self.entries.group.recursive.profiles.Unit", "field": "55a7-5b54-c60d-11dc", "join": ", ", "skipIfPresent": "4+", "type": "append", "value": "4+"},
+          {
+            "affects": "self.entries.group.recursive.profiles.Unit",
+            "arg": "5+",
+            "field": "55a7-5b54-c60d-11dc",
+            "join": ", ",
+            "skipIfPresent": "4+",
+            "type": "replace",
+            "value": "4+"
+          },
+          {
+            "affects": "self.entries.group.recursive.profiles.Unit",
+            "arg": "6+",
+            "field": "55a7-5b54-c60d-11dc",
+            "join": ", ",
+            "skipIfPresent": "4+",
+            "type": "replace",
+            "value": "4+"
+          }
         ],
         "profiles": [
           {
@@ -17456,7 +17474,7 @@
                       {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                       {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
                       {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                     ]
@@ -17557,7 +17575,7 @@
                       {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                       {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
                       {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                     ]
@@ -17641,7 +17659,7 @@
                       {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                       {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
                       {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                     ]
@@ -17737,7 +17755,7 @@
                       {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                       {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
                       {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                     ]
@@ -17964,7 +17982,7 @@
                 "id": "8954-b9cc-654a-a4d6",
                 "hidden": false,
                 "import": true,
-                "type": "unit",
+                "type": "model",
                 "categoryLinks": [{"name": "Character", "id": "4412-4ddb-105f-eabe", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"}],
                 "constraints": [
                   {"id": "eb8c-80f1-557f-f941", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
@@ -17984,7 +18002,7 @@
                       {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                       {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
                       {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                     ]
@@ -18083,7 +18101,7 @@
                 "id": "ec0f-44d0-332e-17f5",
                 "hidden": false,
                 "import": true,
-                "type": "unit",
+                "type": "model",
                 "constraints": [
                   {"id": "8b26-e1ad-199e-3a10", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
                   {"id": "cf1c-bb6b-12d1-a721", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
@@ -18101,7 +18119,7 @@
                       {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                       {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
                       {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                     ]
@@ -18225,7 +18243,7 @@
                 "id": "c05f-e3e4-de3e-aa61",
                 "hidden": false,
                 "import": true,
-                "type": "unit",
+                "type": "model",
                 "constraints": [
                   {"id": "e039-304d-fc32-fed5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
                   {"id": "5961-3dbf-2503-fee0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
@@ -18243,7 +18261,7 @@
                       {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                       {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
                       {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                     ]
@@ -18420,7 +18438,7 @@
                           {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                           {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
                           {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                          {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                          {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                           {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
                           {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                         ]
@@ -18700,7 +18718,7 @@
                           {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                           {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
                           {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                          {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                          {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                           {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
                           {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                         ]
@@ -18806,7 +18824,7 @@
                           {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                           {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
                           {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                          {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                          {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                           {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
                           {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                         ]
@@ -18936,7 +18954,7 @@
                           {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                           {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
                           {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                          {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                          {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
                           {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
                           {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                         ]
