@@ -223,7 +223,14 @@
         "targetId": "b696-debe-808f-3a16",
         "type": "selectionEntry"
       },
-      {"name": "Deathwing Companions", "id": "5812-2124-08cf-7f95", "hidden": false, "import": true, "targetId": "8ec8-289f-5268-535a", "type": "selectionEntry"},
+      {
+        "name": "Deathwing Companions [Custom Units]",
+        "id": "5812-2124-08cf-7f95",
+        "hidden": false,
+        "import": true,
+        "targetId": "8ec8-289f-5268-535a",
+        "type": "selectionEntry"
+      },
       {
         "name": "Deathwing Command Squad [Custom Units]",
         "id": "c432-6165-a64d-f21a",
@@ -17338,7 +17345,7 @@
           {"id": "45ee-e6e3-59f0-60ab", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 145},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 165},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -17359,7 +17366,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 280,
+            "value": 290,
             "conditions": [
               {
                 "childId": "d971-fbd6-7414-0bba",
