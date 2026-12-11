@@ -18410,7 +18410,7 @@
                     "id": "d660-2945-b5c1-47da",
                     "hidden": false,
                     "import": true,
-                    "type": "unit",
+                    "type": "model",
                     "constraints": [{"id": "4d06-461c-70f8-1bc0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "costs": [
                       {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
@@ -18703,7 +18703,7 @@
                     "id": "bfee-3184-f66c-ef71",
                     "hidden": false,
                     "import": true,
-                    "type": "unit",
+                    "type": "model",
                     "constraints": [{"id": "5660-7cc7-fa6d-ae30", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "profiles": [
                       {
@@ -18809,7 +18809,7 @@
                     "id": "0fd2-462b-e5dd-b083",
                     "hidden": false,
                     "import": true,
-                    "type": "unit",
+                    "type": "model",
                     "constraints": [{"id": "f37f-add1-88c7-0396", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "profiles": [
                       {
@@ -18939,7 +18939,7 @@
                     "id": "fcae-33d4-fb60-39f4",
                     "hidden": false,
                     "import": true,
-                    "type": "unit",
+                    "type": "model",
                     "constraints": [{"id": "fb8e-b079-39b3-e786", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "profiles": [
                       {

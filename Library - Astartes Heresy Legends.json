@@ -23040,7 +23040,7 @@
         "id": "459c-4b21-6000-2b33",
         "hidden": false,
         "import": true,
-        "type": "upgrade",
+        "type": "model",
         "categoryLinks": [
           {"name": "Sicaran", "id": "fcee-5b44-a8dc-8be3", "hidden": false, "primary": false, "targetId": "a1ba-b104-3a84-94cc"},
           {"name": "Vehicle", "id": "5344-5775-2ce5-8c2f", "hidden": false, "primary": true, "targetId": "dbd4-63-af05-998"},
