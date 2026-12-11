@@ -223,7 +223,15 @@
         "targetId": "b696-debe-808f-3a16",
         "type": "selectionEntry"
       },
-      {"name": "Deathwing Companions", "id": "5812-2124-08cf-7f95", "hidden": false, "import": true, "targetId": "8ec8-289f-5268-535a", "type": "selectionEntry"}
+      {"name": "Deathwing Companions", "id": "5812-2124-08cf-7f95", "hidden": false, "import": true, "targetId": "8ec8-289f-5268-535a", "type": "selectionEntry"},
+      {
+        "name": "Deathwing Command Squad [Custom Units]",
+        "id": "c432-6165-a64d-f21a",
+        "hidden": false,
+        "import": true,
+        "targetId": "5a41-db63-808c-1450",
+        "type": "selectionEntry"
+      }
     ],
     "profileTypes": [
       {
@@ -395,7 +403,8 @@
                     "sortIndex": 8,
                     "type": "instanceOf",
                     "value": 1
-                  }
+                  },
+                  {"childId": "5179-8ede-45e3-49a2", "childName": "Tacticus", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
                 ]
               }
             ]
@@ -4503,18 +4512,10 @@
             "sortIndex": 6,
             "conditionGroups": [
               {
-                "type": "or",
+                "type": "and",
                 "conditions": [
-                  {"childId": "1402-5be-5df3-cd51", "childName": "Outrider Squad", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
-                  {
-                    "childId": "1d42-6a24-1842-b424",
-                    "childName": "Ravenwing Black Knights",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  }
+                  {"childId": "14a0-40c9-2748-ae6e", "childName": "Mounted", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
+                  {"childId": "e9c7-1590-1bda-bf7f", "childName": "Ravenwing", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
                 ]
               }
             ]
@@ -4890,7 +4891,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While this unit contains a ^^**Ravenwing Apothecary**^^, in your Command phase, this unit heals D3+1 wounds.",
+                    "$text": "While this unit contains a ^^**Ravenwing Apothecary**^^, in your Command phase, this unit heals D3+2 wounds.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -7211,7 +7212,7 @@
       {
         "name": "Deathwing Strikemaster [Legends]",
         "id": "ebd0-6939-6305-6d16",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "model",
         "associations": [
@@ -7466,6 +7467,24 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "affects": "self.entries.group.recursive.profiles.Melee Weapons",
+            "field": "893f-9000-ccf7-648e",
+            "join": ", ",
+            "scope": "parent",
+            "skipIfPresent": "Lethal Hits",
+            "type": "append",
+            "value": "Lethal Hits"
+          },
+          {
+            "affects": "self.entries.group.recursive.profiles.Ranged Weapons",
+            "field": "7f1b-8591-2fcf-d01c",
+            "join": ", ",
+            "scope": "parent",
+            "skipIfPresent": "Lethal Hits",
+            "type": "append",
+            "value": "Lethal Hits"
           }
         ],
         "profiles": [
@@ -7482,7 +7501,7 @@
               {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
               {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
-              {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
             ],
             "modifiers": [
@@ -7504,14 +7523,6 @@
                 ]
               }
             ]
-          },
-          {
-            "name": "Invulnerable Save",
-            "id": "5590-9cab-7109-3da",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "id": "5bcd-c154-a9b3-71aa", "$text": "4+", "hidden": false, "typeId": "9b8f-694b-e5e-b573"}]
           },
           {
             "name": "Leader",
@@ -7949,7 +7960,7 @@
       {
         "name": "Deathwing Command Squad [Legends]",
         "id": "48fb-ebd6-dd17-729b",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "unit",
         "categoryLinks": [
@@ -9663,7 +9674,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 125},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 135},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -11195,6 +11206,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Power Weapon", "id": "8a48-ac5f-bc3b-2a09", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                         "constraints": [
                           {"id": "24d8-68d0-7351-e0b6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
                           {"id": "b6c3-e1e4-06c2-ed48", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
@@ -11294,6 +11306,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Power Weapon", "id": "1c60-7576-eabf-79b7", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                         "constraints": [
                           {"id": "dad1-c11f-8de0-2127", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
                           {"id": "8e28-566f-fe5b-4a6c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
@@ -17143,7 +17156,10 @@
                             "name": "Melee Weapon",
                             "id": "b722-3517-b4e5-fcb8",
                             "hidden": false,
-                            "constraints": [{"id": "e03b-e2e1-9508-2ff8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "constraints": [
+                              {"id": "e03b-e2e1-9508-2ff8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                              {"id": "b972-8237-5f49-7c3c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                            ],
                             "entryLinks": [
                               {
                                 "name": "Power weapon",
@@ -17166,12 +17182,14 @@
                             ],
                             "selectionEntries": [
                               {
-                                "name": "Calabanite War Axe",
+                                "name": "Calibanite War Axe",
                                 "id": "65f9-609a-aa71-45a5",
                                 "hidden": false,
                                 "import": true,
                                 "type": "upgrade",
+                                "categoryLinks": [{"name": "Power Weapon", "id": "8b4b-f2e5-4316-27f5", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                                 "constraints": [{"id": "5a9c-a6ac-e799-3389", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                                "infoLinks": [{"name": "Devastating Wounds", "id": "4cc3-f52a-d96a-f943", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
                                 "profiles": [
                                   {
                                     "name": "Calabanite War Axe",
@@ -17186,7 +17204,7 @@
                                       {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                                       {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
                                       {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+                                      {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
                                     ]
                                   }
                                 ]
@@ -17269,7 +17287,7 @@
         "id": "8ec8-289f-5268-535a",
         "hidden": false,
         "import": true,
-        "type": "upgrade",
+        "type": "unit",
         "categoryLinks": [
           {"name": "Infantry", "id": "9619-c76f-c2d2-63f1", "hidden": false, "primary": true, "targetId": "cf47-a0d7-7207-29dc"},
           {"name": "Deathwing", "id": "be36-0ad7-6609-2601", "hidden": false, "primary": false, "targetId": "e21f-8e64-c5d-7df0"},
@@ -17319,7 +17337,7 @@
           {"id": "45ee-e6e3-59f0-60ab", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 135},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 145},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -17336,7 +17354,6 @@
           {"name": "Enhancements", "id": "95f1-cb14-b3ae-3593", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [{"name": "Combat Doctrines", "id": "ab72-1131-3715-48c9", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}],
-        "modifiers": [{"affects": "1556-9b56-fba6-4370.associations.entries", "field": "add-info", "type": "add", "value": "699c-55ed-7fee-65ab"}],
         "profiles": [
           {
             "name": "Artificer Armor",
@@ -17390,7 +17407,7 @@
                       {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                       {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
                       {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                     ]
@@ -17422,7 +17439,7 @@
                         "typeName": "Melee Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                          {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                          {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
                           {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
                           {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
                           {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
@@ -17491,7 +17508,7 @@
                       {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                       {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
                       {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                     ]
@@ -17575,7 +17592,7 @@
                       {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                       {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
                       {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                     ]
@@ -17671,7 +17688,7 @@
                       {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
                       {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
-                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
                       {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                     ]
@@ -17741,6 +17758,1242 @@
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
                           {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Precision, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Deathwing Command Squad [Custom Units]",
+        "id": "5a41-db63-808c-1450",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "9965-81e3-eeb5-ff0a",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "defaultSelectionEntryId": "none",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 1,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {"childId": "e21f-8e64-c5d-7df0", "childName": "Deathwing", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
+                  {"childId": "5179-8ede-45e3-49a2", "childName": "Tacticus", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                ]
+              }
+            ]
+          }
+        ],
+        "categoryLinks": [
+          {"name": "Infantry", "id": "93f4-289f-14fa-7084", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Deathwing", "id": "fd9a-8b28-88ae-8e02", "hidden": false, "primary": false, "targetId": "e21f-8e64-c5d-7df0"},
+          {"name": "Imperium", "id": "c063-d65d-b080-03e5", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
+          {"name": "Faction: Adeptus Astartes", "id": "0983-a6b2-37e2-9db7", "hidden": false, "primary": false, "targetId": "6e7-40c-58d9-e402"},
+          {"name": "Tacticus", "id": "ac4a-e6c8-fd6f-b3b5", "hidden": false, "primary": false, "targetId": "5179-8ede-45e3-49a2"},
+          {"name": "Faction: Dark Angels", "id": "9d78-405b-444e-a008", "hidden": false, "primary": false, "targetId": "aab1-4f05-fabe-5ba5"},
+          {"name": "Deathwing Command Squad", "id": "0609-eb01-3d43-dd58", "hidden": false, "primary": false, "targetId": "c45c-a930-eb7c-f67f"},
+          {"name": "Character", "id": "6166-58ea-5bc0-7b56", "hidden": false, "primary": true, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Support", "id": "c468-b5e4-345b-1704", "hidden": false, "primary": false, "targetId": "7dcd-7f61-69a7-0294"}
+        ],
+        "constraints": [
+          {"id": "cb57-c96c-1df5-c642", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 3},
+          {"id": "a30c-2dcd-9dad-9821", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 0},
+          {
+            "id": "3e7b-8383-d459-839b",
+            "childId": "7dcd-7f61-69a7-0294",
+            "childName": "Support",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "7a02-a8bd-efde-0ee2",
+            "childId": "1556-9b56-fba6-4370",
+            "childName": "Leader",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "0120-0b8e-d2f0-38fd",
+            "childId": "any",
+            "field": "f759-1bc4-cb3a-f0d2",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "An Attached Unit can only take 1 Enhancement.",
+            "scope": "root-entry",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          },
+          {"id": "7b50-765e-0349-f79c", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0},
+          {"id": "e8da-3685-5a5b-b140", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
+          {
+            "id": "3367-d4db-d875-4d0f",
+            "childId": "1556-9b56-fba6-4370",
+            "childName": "Leader",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "3f33-6474-838f-75b6",
+            "childId": "7dcd-7f61-69a7-0294",
+            "childName": "Support",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 165},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "entryLinks": [
+          {"name": "Crusade", "id": "6983-4c3e-3988-bbb0", "hidden": false, "import": true, "targetId": "9a99-f13c-a667-e698", "type": "selectionEntryGroup"},
+          {"name": "Enhancements", "id": "1e49-6cd2-7ccb-6926", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
+        ],
+        "infoLinks": [{"name": "Combat Doctrines", "id": "8179-45c6-98cf-1975", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}],
+        "modifiers": [{"affects": "self.entries.group.recursive.profiles.Unit", "field": "bef7-942a-1a23-59f8", "type": "increment", "value": 1}],
+        "selectionEntryGroups": [
+          {
+            "name": "Deathwing Command Squad",
+            "id": "10e0-f1ac-2255-8864",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Deathwing Champion",
+                "id": "8954-b9cc-654a-a4d6",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "categoryLinks": [{"name": "Character", "id": "4412-4ddb-105f-eabe", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"}],
+                "constraints": [
+                  {"id": "eb8c-80f1-557f-f941", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "72b3-d3fa-a72a-3c8d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "entryLinks": [{"name": "Enhancements", "id": "cfc5-1022-a93c-8c8d", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}],
+                "profiles": [
+                  {
+                    "name": "Deathwing Champion",
+                    "id": "1bc8-3488-f849-0e55",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                      {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                      {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
+                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+                      {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+                    ]
+                  },
+                  {
+                    "name": "Honour or Death",
+                    "id": "6de0-0d44-64f8-4d27",
+                    "hidden": false,
+                    "page": 29,
+                    "publicationId": "3931-1b04-c00e-afad",
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "While this unit contains a Deathwing Champion:\n\n- This unit has +1 to advance rolls and charge rolls.\n- When you target this unit with the Heroic Intervention stratagem, that use is -1CP.",
+                        "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Terranic greatsword",
+                    "id": "4cf9-8a0e-f82d-e637",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "categoryLinks": [{"name": "Power Weapon", "id": "9479-d3b4-ff97-052c", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
+                    "constraints": [
+                      {"id": "6b12-5101-628a-2e8b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                      {"id": "0c57-bbe7-fb81-e23e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                    ],
+                    "infoLinks": [
+                      {"name": "Precision", "id": "1911-bcbe-abf6-96c7", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
+                      {"name": "Cleave", "id": "4d67-e886-2f51-142d", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"},
+                      {"name": "Devastating Wounds", "id": "5f28-ee6f-a9a1-1ff1", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Terranic greatsword",
+                        "id": "ebe7-b50b-e2c3-6b1d",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                          {"name": "A", "$text": "7", "typeId": "2337-daa1-6682-b110"},
+                          {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                          {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
+                          {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+                          {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+                          {"name": "Keywords", "$text": "Cleave, Devastating Wounds, Precision", "typeId": "893f-9000-ccf7-648e"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Deathwing bolt pistol",
+                    "id": "d30b-b058-34b1-fac4",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "0a5f-5129-e5ac-df59", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
+                    "constraints": [
+                      {"id": "07f8-1cfd-6a63-2714", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                      {"id": "3a19-012f-0569-2982", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                    ],
+                    "infoLinks": [
+                      {"name": "Devastating Wounds", "id": "9612-713e-444e-83e6", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+                      {"name": "Close-quarters", "id": "e833-6754-19ab-7635", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Deathwing bolt pistol",
+                        "id": "be61-2cd5-c0f5-327e",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds", "typeId": "7f1b-8591-2fcf-d01c"}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Deathwing Apothecary",
+                "id": "ec0f-44d0-332e-17f5",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "8b26-e1ad-199e-3a10", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "cf1c-bb6b-12d1-a721", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Deathwing Apothecary",
+                    "id": "2b92-223f-6581-a251",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                      {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                      {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
+                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                      {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+                    ]
+                  },
+                  {
+                    "name": "Artificer Narthecium",
+                    "id": "92b8-aff8-f89f-270c",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "While this unit contains a Deathwing Apothecary, this unit has the [Feel No Pain 6+] ability and can regenerate up to D3+2 wounds in your command phase.",
+                        "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Deathwing Plasma Pistol",
+                    "id": "886e-4d3e-ba7c-c86a",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "categoryLinks": [{"name": "Plasma", "id": "4f0d-5a83-4e0f-3660", "hidden": false, "primary": false, "targetId": "cb29-f4bb-ff15-6b11"}],
+                    "constraints": [
+                      {"id": "111b-7237-7819-8373", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                      {"id": "993e-801d-be23-1052", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                    ],
+                    "infoLinks": [
+                      {"name": "Devastating Wounds", "id": "e771-e841-5832-0763", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+                      {"name": "Close-quarters", "id": "d6eb-f14d-7e5d-d917", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Deathwing Plasma Pistol",
+                        "id": "4264-4dc2-28e4-cf9e",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds", "typeId": "7f1b-8591-2fcf-d01c"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Reductor Pistol",
+                    "id": "5e6e-3ced-a51d-b77d",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "categoryLinks": [{"name": "Ranged Weapon", "id": "26d2-5021-b665-f46a", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
+                    "constraints": [
+                      {"id": "3caa-31e5-89ca-c3dc", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "511b-9198-97df-635b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [{"name": "Weapon Upgrades", "id": "d612-c9ca-87b4-cfe5", "hidden": false, "import": true, "targetId": "8cf2-a48c-58d2-cb4e", "type": "selectionEntryGroup"}],
+                    "infoLinks": [{"name": "Extra Attacks", "id": "9cce-3ecd-6702-3ee4", "hidden": false, "targetId": "115b-79dc-f723-d761", "type": "rule"}],
+                    "profiles": [
+                      {
+                        "name": "Reductor Pistol",
+                        "id": "64a4-ef5e-9f67-0525",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                          {"name": "A", "$text": "1", "typeId": "2337-daa1-6682-b110"},
+                          {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                          {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+                          {"name": "AP", "$text": "-4", "typeId": "41a0-1301-112a-e2f2"},
+                          {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+                          {"name": "Keywords", "$text": "Extra Attacks", "typeId": "893f-9000-ccf7-648e"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Artificer Servo-armature",
+                    "id": "c6ce-bd62-6090-0e03",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [
+                      {"id": "fe2f-1b96-8e39-62ad", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                      {"id": "e9b9-7e43-3303-a294", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                    ],
+                    "infoLinks": [{"name": "Lethal Hits", "id": "c8fd-2e03-ee3f-5384", "hidden": false, "targetId": "d1d1-611e-5191-1095", "type": "rule"}],
+                    "profiles": [
+                      {
+                        "name": "Artificer Servo-armature",
+                        "id": "bfd5-b66f-2e36-6766",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                          {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                          {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                          {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+                          {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+                          {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+                          {"name": "Keywords", "$text": "Lethal Hits", "typeId": "893f-9000-ccf7-648e"}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Deathwing Ancient",
+                "id": "c05f-e3e4-de3e-aa61",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "e039-304d-fc32-fed5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "5961-3dbf-2503-fee0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Deathwing Ancient",
+                    "id": "5176-f751-93ae-b0c7",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                      {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                      {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
+                      {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                      {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+                    ]
+                  },
+                  {
+                    "name": "Astartes Banner",
+                    "id": "facb-dd3a-3191-6e0f",
+                    "hidden": false,
+                    "page": 29,
+                    "publicationId": "3931-1b04-c00e-afad",
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [{"name": "Description", "$text": "While this unit contains a Deathwing Ancient, this unit has +1 OC.", "typeId": "9b8f-694b-e5e-b573"}]
+                  },
+                  {
+                    "name": "Deathwing Ancient",
+                    "id": "9286-7b2b-281c-eb9d",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "While this unit contains a Deathwing Ancient, at the end of your Movement phase, if this unit is controlling an objective, that objective is secured.",
+                        "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Wargear",
+                    "id": "48c8-0118-59f5-cec5",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "a3ab-3065-2426-1e2f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "f584-dba4-94fb-1f80", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Calibanite warblade",
+                        "id": "b9bd-7c04-f822-0b0b",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "categoryLinks": [{"name": "Power Weapon", "id": "98ee-5ff9-2731-7c1c", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
+                        "constraints": [{"id": "0db1-4af9-7310-201e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "infoLinks": [{"name": "Devastating Wounds", "id": "958b-0c74-9448-43be", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
+                        "profiles": [
+                          {
+                            "name": "Calibanite warblade",
+                            "id": "40a9-aa2b-0d9f-fc5a",
+                            "hidden": false,
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+                              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+                              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+                              {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Deathwing Bolter",
+                        "id": "51da-bda6-1bf2-3388",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "categoryLinks": [{"name": "Bolt Weapon", "id": "5bff-defc-b397-a9fe", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
+                        "constraints": [{"id": "16a3-d6a2-ea89-579a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "infoLinks": [
+                          {"name": "Precision", "id": "bd5c-2356-972b-29a9", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
+                          {"name": "Close-quarters", "id": "87f7-5f97-45ad-eee9", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
+                          {"name": "Devastating Wounds", "id": "02c5-7cbc-d5ec-c022", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+                          {"name": "Rapid Fire", "id": "becb-cc83-e14e-e61f", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Deathwing Bolter",
+                            "id": "2076-5644-fa6c-2c0a",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+                              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Precision, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Calibanite war axe",
+                        "id": "723e-301a-7b86-41d6",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "categoryLinks": [{"name": "Power Weapon", "id": "a562-d4b9-5e04-0249", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
+                        "constraints": [{"id": "e8bc-897b-c6d6-60c0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "infoLinks": [{"name": "Devastating Wounds", "id": "8388-e98a-a4bd-3fa8", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
+                        "profiles": [
+                          {
+                            "name": "Calabanite War Axe",
+                            "id": "bd53-4156-992e-0dfb",
+                            "hidden": false,
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+                              {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+                              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+                              {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Deathwing Companions",
+                "id": "805a-aa82-e131-dc81",
+                "hidden": false,
+                "constraints": [
+                  {"id": "c3ac-62e8-d431-264b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                  {"id": "3284-e30b-d98c-27ed", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Deathwing Gunner",
+                    "id": "d660-2945-b5c1-47da",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "4d06-461c-70f8-1bc0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                      {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                      {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                      {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Deathwing Gunner",
+                        "id": "505a-46f8-77e6-92c3",
+                        "hidden": false,
+                        "typeId": "c547-1836-d8a-ff4f",
+                        "typeName": "Unit",
+                        "characteristics": [
+                          {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                          {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                          {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                          {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                          {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
+                          {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                          {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                          {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+                        ]
+                      }
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Deathwing Combat Weapon",
+                        "id": "56b5-3a7d-1753-29f5",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "categoryLinks": [{"name": "Power Weapon", "id": "03ad-0798-839e-e826", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
+                        "constraints": [
+                          {"id": "d6df-85b5-70b4-9925", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "7b89-48f2-d1fe-807c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Deathwing combat weapon",
+                            "id": "7d98-1dc5-8fd7-f4e1",
+                            "hidden": false,
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                              {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                              {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+                              {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+                              {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+                              {"name": "Keywords", "$text": "\n", "typeId": "893f-9000-ccf7-648e"}
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "Heavy Weapon",
+                        "id": "e627-b889-c9ae-5af1",
+                        "hidden": false,
+                        "selectionEntries": [
+                          {
+                            "name": "Plasma Shredder",
+                            "id": "2e51-81c8-9203-1806",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "categoryLinks": [{"name": "Plasma", "id": "b2c4-02c8-6bd4-348d", "hidden": false, "primary": false, "targetId": "cb29-f4bb-ff15-6b11"}],
+                            "constraints": [
+                              {"id": "3954-b44d-fbab-4831", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                              {"id": "6bb1-92b9-9c47-0cfe", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                            ],
+                            "costs": [
+                              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Plasma Shredder",
+                                "id": "2668-d4bf-acfa-75c4",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Devastating Wounds, Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Relic Heavy Bolter",
+                            "id": "fa5e-c88a-35ec-c90a",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "categoryLinks": [{"name": "Bolt Weapon", "id": "fecb-b7ab-4cc7-3d7d", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
+                            "constraints": [
+                              {"id": "8723-8670-4634-69a9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                              {"id": "c3a8-15fe-d544-5b2e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                            ],
+                            "infoLinks": [
+                              {"name": "Heavy", "id": "491f-e16b-b783-a16e", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"},
+                              {"name": "Sustained Hits", "id": "abf9-af56-1df1-3a3d", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
+                              {"name": "Rapid Fire", "id": "f82f-09e5-96ea-f485", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Relic Heavy Bolter",
+                                "id": "223d-d52d-f978-7a4b",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Heavy, Rapid Fire 2, Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Volkite Disintegrator",
+                            "id": "66a8-9e87-5ce7-3626",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "categoryLinks": [{"name": "Volkite Weapon", "id": "97ad-24e2-a839-c74c", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
+                            "constraints": [
+                              {"id": "d0c2-78a8-56a2-4c04", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                              {"id": "a15f-c1eb-e00c-4f3c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                            ],
+                            "costs": [
+                              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+                              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                            ],
+                            "infoLinks": [
+                              {"name": "Heavy", "id": "7081-11b5-7c09-e406", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"},
+                              {"name": "Devastating Wounds", "id": "c415-e72b-b803-81d4", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Volkite Disintegrator",
+                                "id": "1a7a-58c9-0fe0-a446",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "30\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Devastating Wounds, Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Conversion Beam Eradicator",
+                            "id": "cf20-b4bc-2679-94f9",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "constraints": [
+                              {"id": "f999-260c-5e37-45f2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                              {"id": "7ff5-0618-31d0-9143", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                            ],
+                            "costs": [
+                              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                            ],
+                            "infoLinks": [
+                              {"name": "Sustained Hits", "id": "21f6-fcc9-db5e-8dbe", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
+                              {"name": "Heavy", "id": "5a52-f8ef-5751-9e5c", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Conversion Beam Eradicator",
+                                "id": "fc10-a9a1-d728-5720",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Conversion, Heavy, Sustained Hits 2", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ],
+                            "rules": [
+                              {
+                                "name": "Conversion",
+                                "id": "8720-9022-0dc8-6fc9",
+                                "description": "Each time an attack made with this weapon targets a unit more than 12\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit.",
+                                "hidden": false
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Melta lancer",
+                            "id": "6696-2f2d-d8a9-f542",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "categoryLinks": [{"name": "Melta Weapon", "id": "2c79-bc70-2c8a-6764", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}],
+                            "constraints": [
+                              {"id": "b310-eb37-bd38-fbd7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                              {"id": "2b09-bd68-556c-e0ca", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                            ],
+                            "costs": [
+                              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15},
+                              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                            ],
+                            "infoLinks": [{"name": "Melta", "id": "ebda-b1f9-a44d-d4b8", "hidden": false, "targetId": "7cdb-fb99-44a9-8849", "type": "rule"}],
+                            "profiles": [
+                              {
+                                "name": "Melta cannon",
+                                "id": "8654-e414-6cce-512d",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Melta 3", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Deathwing Bulwark",
+                    "id": "bfee-3184-f66c-ef71",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "5660-7cc7-fa6d-ae30", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "profiles": [
+                      {
+                        "name": "Deathwing Bulwark",
+                        "id": "4382-6275-0ad6-feb0",
+                        "hidden": false,
+                        "typeId": "c547-1836-d8a-ff4f",
+                        "typeName": "Unit",
+                        "characteristics": [
+                          {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                          {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                          {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                          {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
+                          {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
+                          {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                          {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
+                          {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+                        ]
+                      }
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Calibanite warblade",
+                        "id": "89da-c468-67b3-3ef4",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "categoryLinks": [{"name": "Power Weapon", "id": "5822-2a69-3157-2d11", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
+                        "constraints": [{"id": "f43c-775c-fc45-aa34", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "infoLinks": [{"name": "Devastating Wounds", "id": "cc20-a7c1-36aa-6353", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
+                        "profiles": [
+                          {
+                            "name": "Calibanite warblade",
+                            "id": "5f64-6107-38fa-0a04",
+                            "hidden": false,
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+                              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+                              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+                              {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Cytheron pattern aegis",
+                        "id": "7354-42b1-6b61-b473",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [
+                          {"id": "fe44-b5a1-6adb-e243", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "904a-9a1c-5ef0-38c1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Cytheron pattern aegis",
+                            "id": "9472-9185-57ad-09b2",
+                            "hidden": false,
+                            "typeId": "9cc3-6d83-4dd3-9b64",
+                            "typeName": "Abilities",
+                            "characteristics": [{"name": "Description", "$text": "This model has 4 wounds and a 5+ InSv.", "typeId": "9b8f-694b-e5e-b573"}]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Calibanite war axe",
+                        "id": "ba28-c559-797f-0fe4",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "categoryLinks": [{"name": "Power Weapon", "id": "50ab-b7a0-9c0b-91b2", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
+                        "constraints": [{"id": "a49b-2915-a314-fd75", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "infoLinks": [{"name": "Devastating Wounds", "id": "9618-3432-9f47-f4c0", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
+                        "profiles": [
+                          {
+                            "name": "Calabanite War Axe",
+                            "id": "a083-371f-ee84-df5e",
+                            "hidden": false,
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+                              {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+                              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+                              {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Deathwing Brawler",
+                    "id": "0fd2-462b-e5dd-b083",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "f37f-add1-88c7-0396", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "profiles": [
+                      {
+                        "name": "Deathwing Brawler",
+                        "id": "d7e5-86a8-d85c-2e3e",
+                        "hidden": false,
+                        "typeId": "c547-1836-d8a-ff4f",
+                        "typeName": "Unit",
+                        "characteristics": [
+                          {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                          {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                          {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                          {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                          {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
+                          {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                          {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                          {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+                        ]
+                      }
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Deathwing Power Fist",
+                        "id": "ba8c-58d4-d5a7-44f0",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [
+                          {"id": "8719-7516-7568-f6d7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "ffb3-c747-2553-bc6e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ],
+                        "infoLinks": [{"name": "Devastating Wounds", "id": "5bee-56fe-500c-c699", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
+                        "profiles": [
+                          {
+                            "name": "Deathwing Power Fist",
+                            "id": "a632-b151-c9bd-7ece",
+                            "hidden": false,
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                              {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
+                              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+                              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+                              {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Deathwing Plasma Pistol",
+                        "id": "53c4-0f35-6981-879b",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "categoryLinks": [{"name": "Plasma", "id": "504d-e133-8d88-c6ba", "hidden": false, "primary": false, "targetId": "cb29-f4bb-ff15-6b11"}],
+                        "constraints": [{"id": "fe97-688f-8862-a62f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "infoLinks": [
+                          {"name": "Devastating Wounds", "id": "e1a4-adec-cd8a-1fbc", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+                          {"name": "Close-quarters", "id": "d52c-f407-2c99-eba8", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"}
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Deathwing Plasma Pistol",
+                            "id": "b0d4-a88e-071d-886f",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+                              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                              {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds", "typeId": "7f1b-8591-2fcf-d01c"}
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Deathwing Thunderhammer",
+                        "id": "acbb-a906-0d3e-797f",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "8b9f-8587-ca10-728b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [
+                          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                        ],
+                        "infoLinks": [{"name": "Devastating Wounds", "id": "6a5d-50e8-b4e5-036b", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
+                        "profiles": [
+                          {
+                            "name": "Deathwing Thunderhammer",
+                            "id": "fd8e-52ef-d4ef-a8a5",
+                            "hidden": false,
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                              {"name": "S", "$text": "10", "typeId": "ab33-d393-96ce-ccba"},
+                              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+                              {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+                              {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Deathwing Marksman",
+                    "id": "fcae-33d4-fb60-39f4",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "fb8e-b079-39b3-e786", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "profiles": [
+                      {
+                        "name": "Deathwing Marksman",
+                        "id": "a30c-ab1a-40e8-9599",
+                        "hidden": false,
+                        "typeId": "c547-1836-d8a-ff4f",
+                        "typeName": "Unit",
+                        "characteristics": [
+                          {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                          {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                          {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                          {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                          {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
+                          {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                          {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                          {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+                        ]
+                      }
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Calibanite warblade",
+                        "id": "f997-48a9-3cf2-e6be",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "categoryLinks": [{"name": "Power Weapon", "id": "7a7e-9515-a50f-6828", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
+                        "constraints": [
+                          {"id": "d8a5-a7e3-0567-c7bf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "5052-2f56-5361-d48d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ],
+                        "infoLinks": [{"name": "Devastating Wounds", "id": "1080-3dca-6b66-9db7", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
+                        "profiles": [
+                          {
+                            "name": "Calibanite warblade",
+                            "id": "96d7-5479-2f74-7a39",
+                            "hidden": false,
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+                              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+                              {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+                              {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Deathwing Bolter",
+                        "id": "0e9b-1bd6-4f24-3631",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "categoryLinks": [{"name": "Bolt Weapon", "id": "dcc6-e4a8-8af4-ed38", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
+                        "constraints": [{"id": "f319-2d5c-d684-d4d6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "infoLinks": [
+                          {"name": "Precision", "id": "cfc8-efc0-819d-0130", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
+                          {"name": "Close-quarters", "id": "24c7-d316-329e-06e9", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
+                          {"name": "Devastating Wounds", "id": "61e0-edc3-14de-ace7", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+                          {"name": "Rapid Fire", "id": "a09e-87e4-15d3-79bf", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Deathwing Bolter",
+                            "id": "a7f8-5e54-e1bb-2e71",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+                              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Precision, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Deathwing Marksman rifle",
+                        "id": "e856-8fae-2590-3b16",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "c7bb-38c7-2cf0-ea4d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [
+                          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                        ],
+                        "infoLinks": [
+                          {"name": "Precision", "id": "24a8-6991-d32a-7982", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
+                          {"name": "Devastating Wounds", "id": "2486-47e2-6106-cfc6", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+                          {"name": "Ignores Cover", "id": "1597-a460-5600-6d0d", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"}
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Deathwing Marksman rifle",
+                            "id": "674b-1f8d-4fe5-c988",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "30\"", "typeId": "9896-9419-16a1-92fc"},
+                              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                              {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                              {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                              {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "Keywords", "$text": "Devastating Wounds, Ignores Cover, Precision", "typeId": "7f1b-8591-2fcf-d01c"}
+                            ]
+                          }
                         ]
                       }
                     ]

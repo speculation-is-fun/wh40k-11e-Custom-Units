@@ -6059,7 +6059,8 @@
         "targetId": "fe84-1c89-8ff4-f59d",
         "type": "selectionEntry"
       },
-      {"name": "Damned Legionnaires", "id": "68de-5cda-69c2-8bc3", "hidden": false, "import": true, "targetId": "0c05-b64f-496a-a426", "type": "selectionEntry"}
+      {"name": "Damned Legionnaires", "id": "68de-5cda-69c2-8bc3", "hidden": false, "import": true, "targetId": "0c05-b64f-496a-a426", "type": "selectionEntry"},
+      {"name": "Codicier", "id": "56a0-9cdf-c728-5444", "hidden": false, "import": true, "targetId": "f6db-7b50-93f5-c9eb", "type": "selectionEntry"}
     ],
     "infoLinks": [
       {"name": "Combat Doctrines", "id": "001d-723a-56e2-f202", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
