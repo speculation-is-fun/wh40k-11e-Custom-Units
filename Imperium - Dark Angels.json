@@ -17911,7 +17911,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 165},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 175},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -18456,6 +18456,10 @@
                         "name": "Heavy Weapon",
                         "id": "e627-b889-c9ae-5af1",
                         "hidden": false,
+                        "constraints": [
+                          {"id": "0e23-2404-4bd9-af0f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "828b-d1f5-91d9-ad89", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ],
                         "selectionEntries": [
                           {
                             "name": "Plasma Shredder",
@@ -18464,10 +18468,7 @@
                             "import": true,
                             "type": "upgrade",
                             "categoryLinks": [{"name": "Plasma", "id": "b2c4-02c8-6bd4-348d", "hidden": false, "primary": false, "targetId": "cb29-f4bb-ff15-6b11"}],
-                            "constraints": [
-                              {"id": "3954-b44d-fbab-4831", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
-                              {"id": "6bb1-92b9-9c47-0cfe", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
-                            ],
+                            "constraints": [{"id": "3954-b44d-fbab-4831", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                             "costs": [
                               {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
                               {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -18507,10 +18508,7 @@
                             "import": true,
                             "type": "upgrade",
                             "categoryLinks": [{"name": "Bolt Weapon", "id": "fecb-b7ab-4cc7-3d7d", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
-                            "constraints": [
-                              {"id": "8723-8670-4634-69a9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
-                              {"id": "c3a8-15fe-d544-5b2e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
-                            ],
+                            "constraints": [{"id": "8723-8670-4634-69a9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                             "infoLinks": [
                               {"name": "Heavy", "id": "491f-e16b-b783-a16e", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"},
                               {"name": "Sustained Hits", "id": "abf9-af56-1df1-3a3d", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
@@ -18542,10 +18540,7 @@
                             "import": true,
                             "type": "upgrade",
                             "categoryLinks": [{"name": "Volkite Weapon", "id": "97ad-24e2-a839-c74c", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
-                            "constraints": [
-                              {"id": "d0c2-78a8-56a2-4c04", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
-                              {"id": "a15f-c1eb-e00c-4f3c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
-                            ],
+                            "constraints": [{"id": "d0c2-78a8-56a2-4c04", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                             "costs": [
                               {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
                               {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -18588,10 +18583,7 @@
                             "hidden": false,
                             "import": true,
                             "type": "upgrade",
-                            "constraints": [
-                              {"id": "f999-260c-5e37-45f2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
-                              {"id": "7ff5-0618-31d0-9143", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
-                            ],
+                            "constraints": [{"id": "f999-260c-5e37-45f2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                             "costs": [
                               {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
                               {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -18643,10 +18635,7 @@
                             "import": true,
                             "type": "upgrade",
                             "categoryLinks": [{"name": "Melta Weapon", "id": "2c79-bc70-2c8a-6764", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}],
-                            "constraints": [
-                              {"id": "b310-eb37-bd38-fbd7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
-                              {"id": "2b09-bd68-556c-e0ca", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
-                            ],
+                            "constraints": [{"id": "b310-eb37-bd38-fbd7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                             "costs": [
                               {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15},
                               {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
