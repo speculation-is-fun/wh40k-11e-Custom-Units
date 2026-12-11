@@ -458,7 +458,8 @@
             "skipIfPresent": "Sustained Hits",
             "type": "append",
             "value": "Sustained Hits 1"
-          }
+          },
+          {"affects": "self.entries.group.recursive.profiles.Unit", "field": "55a7-5b54-c60d-11dc", "join": ", ", "skipIfPresent": "4+", "type": "append", "value": "4+"}
         ],
         "profiles": [
           {
@@ -17283,7 +17284,7 @@
         ]
       },
       {
-        "name": "Deathwing Companions",
+        "name": "Deathwing Companions [Custom Units]",
         "id": "8ec8-289f-5268-535a",
         "hidden": false,
         "import": true,
@@ -17354,6 +17355,31 @@
           {"name": "Enhancements", "id": "95f1-cb14-b3ae-3593", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [{"name": "Combat Doctrines", "id": "ab72-1131-3715-48c9", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [{"childId": "9d3b-38d9-2d95-fac7", "childName": "Show Custom Units", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 1}]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 280,
+            "conditions": [
+              {
+                "childId": "d971-fbd6-7414-0bba",
+                "childName": "Deathwing Companions",
+                "field": "selections",
+                "scope": "8ec8-289f-5268-535a",
+                "shared": true,
+                "type": "atLeast",
+                "value": 6
+              }
+            ]
+          },
+          {"affects": "associations.rules", "field": "add-info", "type": "add", "value": "699c-55ed-7fee-65ab"}
+        ],
         "profiles": [
           {
             "name": "Artificer Armor",
@@ -17372,7 +17398,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When lead this unit has +1 to Sv rolls and characters in this unit have a 4+ FNP against mortal wounds.",
+                "$text": "When led this unit can re-roll advance rolls of 1 and characters in this unit have a 4+ FNP against mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17383,13 +17409,17 @@
             "name": "Deathwing Companions",
             "id": "d971-fbd6-7414-0bba",
             "hidden": false,
+            "constraints": [
+              {"id": "fccf-083c-0bea-e428", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 5},
+              {"id": "417f-f625-c75e-180f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 10}
+            ],
             "selectionEntries": [
               {
                 "name": "Deathwing Duelist",
                 "id": "6873-1326-8f99-cdae",
                 "hidden": false,
                 "import": true,
-                "type": "upgrade",
+                "type": "model",
                 "constraints": [
                   {"id": "5377-7cca-503c-2923", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
                   {"id": "ee97-9011-cae9-c2eb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
@@ -17490,9 +17520,9 @@
                 "id": "b30b-2c28-4f4b-d1a7",
                 "hidden": false,
                 "import": true,
-                "type": "upgrade",
+                "type": "model",
                 "constraints": [
-                  {"id": "a909-00c3-06cf-43aa", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                  {"id": "a909-00c3-06cf-43aa", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 4},
                   {"id": "2515-a5a9-ad44-a072", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                 ],
                 "profiles": [
@@ -17574,9 +17604,9 @@
                 "id": "f566-892e-9873-4e96",
                 "hidden": false,
                 "import": true,
-                "type": "upgrade",
+                "type": "model",
                 "constraints": [
-                  {"id": "ddf9-2bf6-0bb9-60f2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "ddf9-2bf6-0bb9-60f2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 6},
                   {"id": "ab3e-ebca-866e-56a3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
                 ],
                 "profiles": [
@@ -17670,9 +17700,9 @@
                 "id": "b15a-3e1c-0a85-a737",
                 "hidden": false,
                 "import": true,
-                "type": "upgrade",
+                "type": "model",
                 "constraints": [
-                  {"id": "3c7c-7353-b2ce-f65f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "3c7c-7353-b2ce-f65f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 6},
                   {"id": "a7bc-6678-f7fd-163f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
                 ],
                 "profiles": [
@@ -17881,10 +17911,7 @@
           {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
           {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
         ],
-        "entryLinks": [
-          {"name": "Crusade", "id": "6983-4c3e-3988-bbb0", "hidden": false, "import": true, "targetId": "9a99-f13c-a667-e698", "type": "selectionEntryGroup"},
-          {"name": "Enhancements", "id": "1e49-6cd2-7ccb-6926", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}
-        ],
+        "entryLinks": [{"name": "Crusade", "id": "6983-4c3e-3988-bbb0", "hidden": false, "import": true, "targetId": "9a99-f13c-a667-e698", "type": "selectionEntryGroup"}],
         "infoLinks": [{"name": "Combat Doctrines", "id": "8179-45c6-98cf-1975", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}],
         "modifiers": [{"affects": "self.entries.group.recursive.profiles.Unit", "field": "bef7-942a-1a23-59f8", "type": "increment", "value": 1}],
         "selectionEntryGroups": [
