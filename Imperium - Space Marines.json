@@ -387,7 +387,8 @@
       {"name": "Ivanus Enkomi", "id": "1832-99f5-041b-0258", "hidden": false},
       {"name": "Asterion Moloc", "id": "2d80-c068-b258-d9ef", "hidden": false},
       {"name": "Hecaton Aiakos", "id": "e829-02e4-7780-a9dc", "hidden": false},
-      {"name": "Damned Legionnaries", "id": "84bd-23df-b29a-d4aa", "hidden": false}
+      {"name": "Damned Legionnaries", "id": "84bd-23df-b29a-d4aa", "hidden": false},
+      {"name": "shoot\\", "id": "b8a4-cd84-f152-3497", "hidden": false}
     ],
     "costTypes": [
       {
@@ -116425,7 +116426,7 @@
           {"id": "01cb-2170-b04f-ea51", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 65},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -116433,6 +116434,7 @@
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
           {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
           {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
         ],
@@ -118228,7 +118230,10 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "categoryLinks": [{"name": "Priority Assets", "id": "3425-54e4-c2d8-ae08", "hidden": false, "primary": false, "targetId": "0936-9767-1cc7-52ae"}],
+            "categoryLinks": [
+              {"name": "Priority Assets", "id": "3425-54e4-c2d8-ae08", "hidden": false, "primary": false, "targetId": "0936-9767-1cc7-52ae"},
+              {"name": "Weapon Upgrade", "id": "9495-2a34-9432-cfa3", "hidden": false, "primary": false, "targetId": "1374-d5e8-6917-dac5"}
+            ],
             "constraints": [{"id": "ad55-dc38-7c69-9afd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [
               {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
@@ -118457,7 +118462,7 @@
             "categoryLinks": [
               {"name": "Weapon Upgrade", "id": "b2fc-53b5-0499-8b88", "hidden": false, "primary": false, "targetId": "1374-d5e8-6917-dac5"},
               {"name": "Custom Units", "id": "7018-3b80-8d93-1b7c", "hidden": false, "primary": false, "targetId": "e875-4d09-70f8-e315"},
-              {"name": "Priority Assets", "id": "db4a-7f71-9f40-43d8", "hidden": false, "primary": false, "targetId": "0936-9767-1cc7-52ae"}
+              {"name": "Purge the Foe", "id": "ad75-01d5-7d1b-9546", "hidden": false, "primary": false, "targetId": "6fe0-3dbe-f7e0-10bb"}
             ],
             "constraints": [{"id": "d2b7-2fdb-9950-4007", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [
@@ -127366,7 +127371,7 @@
                     "field": "hidden",
                     "type": "set",
                     "value": true,
-                    "conditions": [{"childId": "cb29-f4bb-ff15-6b11", "childName": "Plasma", "field": "selections", "scope": "parent", "shared": true, "type": "notInstanceOf", "value": 1}]
+                    "conditions": [{"childId": "cb29-f4bb-ff15-6b11", "childName": "Plasma", "field": "selections", "scope": "self", "shared": true, "type": "notInstanceOf", "value": 1}]
                   }
                 ],
                 "profiles": [
@@ -127454,7 +127459,7 @@
                         "childName": "Hellblaster Squad",
                         "field": "selections",
                         "includeChildSelections": false,
-                        "scope": "parent",
+                        "scope": "self",
                         "shared": true,
                         "type": "notInstanceOf",
                         "value": 1
@@ -128330,7 +128335,7 @@
                   {"id": "b052-a935-98dc-a5fc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "costs": [
-                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15},
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 20},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
                   {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
                   {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -128338,6 +128343,7 @@
                   {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
                   {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
                   {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 1},
+                  {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
                   {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
                   {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
                 ],
@@ -128391,7 +128397,7 @@
                 "type": "upgrade",
                 "constraints": [{"id": "cd17-5d49-1492-fc41", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
                 "costs": [
-                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 30},
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 20},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
                   {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
                   {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -128399,10 +128405,19 @@
                   {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
                   {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
                   {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 1},
+                  {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
                   {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
                   {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
                 ],
-                "modifiers": [{"affects": "self.entries.group.recursive.profiles.Unit", "field": "55a7-5b54-c60d-11dc", "skipIfPresent": "4+", "type": "append", "value": "5+"}],
+                "modifiers": [
+                  {"affects": "self.entries.group.recursive.profiles.Unit", "field": "55a7-5b54-c60d-11dc", "skipIfPresent": "4+", "type": "append", "value": "5+"},
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [{"childId": "9cfd-1c32-585f-7d5c", "childName": "Character", "field": "selections", "scope": "parent", "shared": true, "type": "notInstanceOf", "value": 1}]
+                  }
+                ],
                 "profiles": [
                   {
                     "name": "Equites Templarii",
@@ -128496,7 +128511,7 @@
                 "type": "upgrade",
                 "constraints": [{"id": "9991-a3e2-7469-88e6", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
                 "costs": [
-                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 20},
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
                   {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
                   {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -128504,8 +128519,17 @@
                   {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
                   {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
                   {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 1},
+                  {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
                   {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
                   {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [{"childId": "9cfd-1c32-585f-7d5c", "childName": "Character", "field": "selections", "scope": "parent", "shared": true, "type": "notInstanceOf", "value": 1}]
+                  }
                 ],
                 "profiles": [
                   {
@@ -128517,7 +128541,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "(Once per battle) In the fight phase, this model can use this ability. If it does, this unit's attacks have [ANTI-NON MONSTER/VEHICLE 5+], [DEVASTATING WOUNDS], [HAZARDOUS], and [SUSTAINED HITS 1] for the rest of the phase.",
+                        "$text": "This unit has a 4+ FNP against Mortal Wounds, and when the Tactical doctrine is active for this unit it has a 5+ FNP.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -148888,6 +148912,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "ef81-f114-de12-c2fc", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -148911,7 +148936,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour opponent’s Shooting phase, when an enemy unit targets a friendly Adeptus Astartes Mounted/Speeder unit.\n\n\nTarget\nThat Adeptus Astartes Mounted/Speeder unit.\n\n\nEffect\nRanged attacks that target your unit have -1 to hit rolls.",
+                        "$text": "When\nYour opponent’s Shooting phase, when an enemy unit targets a friendly Adeptus Astartes Mounted/Speeder unit.\n\nTarget\nThat Adeptus Astartes Mounted/Speeder unit.\n\nEffect\nRanged attacks that target your unit have -1 to hit rolls.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -148924,6 +148949,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "ae21-5028-10a9-541e", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -148947,7 +148973,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nEnd of the Fight phase.\n\n\nTarget\nOne friendly Adeptus Astartes Mounted unit that was eligible to fight this phase.\n\n\nEffect\nIf your unit is unengaged, your unit can make a normal move.\nOr: If your unit is engaged, your unit can make a fall-back move.",
+                        "$text": "When\nEnd of the Fight phase.\n\nTarget\nOne friendly Adeptus Astartes Mounted unit that was eligible to fight this phase.\n\nEffect\nIf your unit is unengaged, your unit can make a normal move.\nOr: If your unit is engaged, your unit can make a fall-back move.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -148960,6 +148986,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Movement Phase", "id": "b988-44b0-f4ab-8fb3", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -148983,7 +149010,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Movement Phase\n\n\nWhen\nYour Movement phase, when a friendly Adeptus Astartes Mounted/Speeder unit is selected to make an advance move.\n\n\nTarget\nThat Adeptus Astartes Mounted/Speeder unit.\n\n\nEffect\nYour unit can change its advance rolls to a 6.",
+                        "$text": "When\nYour Movement phase, when a friendly Adeptus Astartes Mounted/Speeder unit is selected to make an advance move.\n\nTarget\nThat Adeptus Astartes Mounted/Speeder unit.\n\nEffect\nYour unit can change its advance rolls to a 6.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -149058,11 +149085,12 @@
             ],
             "selectionEntries": [
               {
-                "name": "Might of the machine Spirit",
+                "name": "Might of the Machine Spirit",
                 "id": "1202-8912-361e-18b5",
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Command Phase", "id": "4644-db7e-10f0-eadb", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -149078,7 +149106,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Might of the machine Spirit",
+                    "name": "Might of the Machine Spirit",
                     "id": "005b-23ad-e9f2-31cc",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
@@ -149086,7 +149114,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Command Phase\n\n\nWhen\nYour Command phase.\n\n\nTarget\nOne friendly Adeptus Astartes Vehicle unit (excluding Dedicated Transport/Fly/Walker units).\n\n\nEffect\nUntil the start of your next Command phase, your unit can ignore modifiers to your unit’s:\n\n\nM.\nBS.\nHit rolls and wound rolls.",
+                        "$text": "When\nYour Command phase.\n\nTarget\nOne friendly Adeptus Astartes Vehicle unit (excluding Dedicated Transport/Fly/Walker units).\n\nEffect\nUntil the start of your next Command phase, your unit can ignore modifiers to your unit’s:\n\nM.\nBS.\nHit rolls and wound rolls.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -149099,6 +149127,13 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "b4eb-724d-d641-fb65", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "f303-e019-d22c-2af2", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"},
+                  {"name": "Command Phase", "id": "43c1-2103-e2b4-93d8", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"},
+                  {"name": "Charge Phase", "id": "187a-bfb2-f24d-9a22", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"},
+                  {"name": "Movement Phase", "id": "109a-1e5e-5688-b1ad", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -149122,7 +149157,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Any Phase\n\n\nWhen\nAny phase, when a friendly Adeptus Astartes Vehicle unit suffers a mortal wound.\n\n\nTarget\nThat Adeptus Astartes Vehicle unit.\n\n\nEffect\nYour unit has Feel No Pain 5+ against mortal wounds.",
+                        "$text": "When\nAny phase, when a friendly Adeptus Astartes Vehicle unit suffers a mortal wound.\n\nTarget\nThat Adeptus Astartes Vehicle unit.\n\nEffect\nYour unit has Feel No Pain 5+ against mortal wounds.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -149135,6 +149170,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "6971-4033-9e5b-025a", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -149158,7 +149194,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase, when a friendly Adeptus Astartes Vehicle unit (excluding Dedicated Transport/Fly/Walker units) is selected to shoot.\n\n\nTarget\nThat Adeptus Astartes Vehicle unit.\n\n\nEffect\nYour unit’s ranged attacks have [Lethal Hits: Monster/Vehicle].",
+                        "$text": "When\nYour Shooting phase, when a friendly Adeptus Astartes Vehicle unit (excluding Dedicated Transport/Fly/Walker units) is selected to shoot.\n\nTarget\nThat Adeptus Astartes Vehicle unit.\n\nEffect\nYour unit’s ranged attacks have [Lethal Hits: Monster/Vehicle].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -149269,6 +149305,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "183c-3c1c-a20e-313b", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -149292,7 +149329,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, when an enemy unit targets a friendly Deathwing unit.\n\n\nTarget\nThat Deathwing unit.\n\n\nEffect\nWhen a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is engaged with an enemy unit within range of your vowed objective:\n\n\nOn a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+                        "$text": "When\nFight phase, when an enemy unit targets a friendly Deathwing unit.\n\nTarget\nThat Deathwing unit.\n\nEffect\nWhen a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is engaged with an enemy unit within range of your vowed objective:\n\nOn a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -149305,6 +149342,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Movement Phase", "id": "d15d-c5c7-734f-4037", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -149328,7 +149366,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Movement Phase\n\n\nWhen\nYour Movement phase, when a friendly Deathwing unit with the Deep Strike ability is selected to make an ingress move.\n\n\nTarget\nThat Deathwing unit.\n\n\nEffect\nYour unit can be set up more than 6” horizontally from all enemy units (instead of more than 8”).\nYour unit is not eligible to declare a charge until the end of this turn.",
+                        "$text": "When\nYour Movement phase, when a friendly Deathwing unit with the Deep Strike ability is selected to make an ingress move.\n\nTarget\nThat Deathwing unit.\n\nEffect\nYour unit can be set up more than 6” horizontally from all enemy units (instead of more than 8”).\nYour unit is not eligible to declare a charge until the end of this turn.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -149341,6 +149379,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Charge Phase", "id": "706a-74cd-5785-ff01", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -149364,7 +149403,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Charge Phase\n\n\nWhen\nYour Charge phase, when a friendly Deathwing unit ends a charge move.\n\n\nTarget\nThat Deathwing unit.\n\n\nEffect\nSelect one enemy unit engaged with your unit. If you do, roll one D6 for each model in your unit engaged with that enemy unit:\n\n\nFor each 3+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
+                        "$text": "When\nYour Charge phase, when a friendly Deathwing unit ends a charge move.\n\nTarget\nThat Deathwing unit.\n\nEffect\nSelect one enemy unit engaged with your unit. If you do, roll one D6 for each model in your unit engaged with that enemy unit:\n\nFor each 3+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -149673,6 +149712,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Command Phase", "id": "a377-30f8-a6c9-c4f0", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -149696,7 +149736,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Command Phase\n\nWhen\nYour Command phase.\n\nTarget\nOne friendly Adeptus Astartes Infantry unit.\n\nEffect\nYour unit has Character until the start of your next Command phase.",
+                        "$text": "When\nYour Command phase.\n\nTarget\nOne friendly Adeptus Astartes Infantry unit.\n\nEffect\nYour unit has Character until the start of your next Command phase.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -149709,6 +149749,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "4ef0-af9e-c9a5-824a", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -149732,7 +149773,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\nWhen\nFight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.\n\nTarget\nThat ADEPTUS ASTARTES unit.\n\nEffect\nYour unit’s melee attacks:\n\nHave [LETHAL HITS].\nOr: If your unit is a Character unit, have [LETHAL HITS], [LANCE].",
+                        "$text": "When\nFight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.\n\nTarget\nThat ADEPTUS ASTARTES unit.\n\nEffect\nYour unit’s melee attacks:\n\nHave [LETHAL HITS].\nOr: If your unit is a Character unit, have [LETHAL HITS], [LANCE].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -149745,6 +149786,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "068b-7fa3-3546-e930", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -149768,7 +149810,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\nWhen\nEnd of your opponent’s Fight phase.\n\nTarget\nOne friendly The Sanguinor/unengaged Adeptus Astartes Jump Pack unit.\n\nEffect\nPlace your unit in strategic reserves.",
+                        "$text": "When\nEnd of your opponent’s Fight phase.\n\nTarget\nOne friendly The Sanguinor/unengaged Adeptus Astartes Jump Pack unit.\n\nEffect\nPlace your unit in strategic reserves.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -149781,6 +149823,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "d70a-3d88-9cd4-7ebb", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -149804,7 +149847,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\nWhen\nYour opponent's Shooting phase, when an enemy unit targets a friendly Adeptus Astartes Character unit.\n\nTarget\nThat Adeptus Astartes Character unit.\n\nEffect\nYour unit has:\n\nStealth.\n-3\" detection range.\n.",
+                        "$text": "When\nYour opponent's Shooting phase, when an enemy unit targets a friendly Adeptus Astartes Character unit.\n\nTarget\nThat Adeptus Astartes Character unit.\n\nEffect\nYour unit has:\n\nStealth.\n-3\" detection range.\n.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -149817,6 +149860,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "3d37-81f4-5d98-e59b", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -149840,7 +149884,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\nWhen\nYour Shooting phase when a friendly Adeptus Astartes unit is selected to attack.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nYour unit’s ranged attacks have [SUSTAINED HITS 1].",
+                        "$text": "When\nYour Shooting phase when a friendly Adeptus Astartes unit is selected to attack.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nYour unit’s ranged attacks have [SUSTAINED HITS 1].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -149853,6 +149897,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Command Phase", "id": "5aab-b5c8-eda8-4528", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -149876,7 +149921,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Command Phase\n\n\nWhen\nYour Command phase.\n\n\nTarget\nOne friendly Adeptus Astartes Character unit.\n\n\nEffect\nSelect one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase.",
+                        "$text": "When\nYour Command phase.\n\n\nTarget\nOne friendly Adeptus Astartes Character unit.\n\n\nEffect\nSelect one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -149987,6 +150032,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Movement Phase", "id": "51f5-fa76-fc02-0130", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"},
+                  {"name": "Charge Phase", "id": "5056-0ad2-074c-7069", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -150010,7 +150059,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Movement & Charge Phase\n\n\nWhen\nYour Movement/Charge phase, when a friendly Ravenwing unit is selected to move or declares a charge.\n\n\nTarget\nThat Ravenwing unit.\n\n\nEffect\nYour unit has Mobile.",
+                        "$text": "When\nYour Movement/Charge phase, when a friendly Ravenwing unit is selected to move or declares a charge.\n\nTarget\nThat Ravenwing unit.\n\nEffect\nYour unit has Mobile.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -150023,6 +150072,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "17f4-69a1-4ddb-33ef", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -150046,7 +150096,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase, when a friendly Adeptus Astartes Infantry/Mounted unit is selected to shoot.\n\n\nTarget\nThat Adeptus Astartes Infantry/Mounted unit.\n\n\nEffect\nYour unit’s ranged attacks have +2 S.",
+                        "$text": "When\nYour Shooting phase, when a friendly Adeptus Astartes Infantry/Mounted unit is selected to shoot.\n\nTarget\nThat Adeptus Astartes Infantry/Mounted unit.\n\nEffect\nYour unit’s ranged attacks have +2 S.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -150059,6 +150109,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "b516-0d02-4abe-b103", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -150082,7 +150133,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nThe Fight phase, when a friendly Adeptus Astartes unit is selected to fight.\n\n\nTarget\nThat Adeptus Astartes unit.\n\n\nEffect\nYour unit's melee attacks have [Precision].",
+                        "$text": "When\nThe Fight phase, when a friendly Adeptus Astartes unit is selected to fight.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nYour unit's melee attacks have [Precision].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -150095,6 +150146,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Command Phase", "id": "71d6-f846-4b88-cd22", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -150118,7 +150170,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Command Phase\n\n\nWhen\nCommand phase.\n\n\nTarget\nOne friendly Adeptus Astartes unit that is within range of an objective.\n\n\nEffect\nYour unit has +1 OC until the end of the turn.",
+                        "$text": "When\nCommand phase.\n\nTarget\nOne friendly Adeptus Astartes unit that is within range of an objective.\n\nEffect\nYour unit has +1 OC until the end of the turn.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -150131,6 +150183,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Command Phase", "id": "3a26-6e46-b65b-765e", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -150154,7 +150207,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Command Phase\n\n\nWhen\nYour Command phase.\n\n\nTarget\nOne friendly Deathwing/Ravenwing unit.\n\n\nEffect\nSelect one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase.",
+                        "$text": "When\nYour Command phase.\n\nTarget\nOne friendly Deathwing/Ravenwing unit.\n\nEffect\nSelect one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -150167,6 +150220,13 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Fight Phase", "id": "432d-c266-902d-cb3e", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"},
+                  {"name": "Command Phase", "id": "92cc-45a1-4038-07dc", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"},
+                  {"name": "Shooting Phase", "id": "38b7-abea-058a-f8b5", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Movement Phase", "id": "059d-e4cd-2c3e-2a0f", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"},
+                  {"name": "Charge Phase", "id": "258c-e85a-5889-d0cb", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -150190,7 +150250,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Any Phase\n\n\nWhen\nAny phase, when a friendly Deathwing/Ravenwing unit within range of an objective is destroyed.\n\n\nTarget\nThat Deathwing/Ravenwing unit. You can target that unit with this stratagem even though it is destroyed.\n\n\nEffect\nSelect one objective:\n\n\nThat no enemy units (excluding AIRCRAFT units) are within range of.\nThat your unit was controlling at the end of the previous phase.\nThat objective is secured.",
+                        "$text": "When\nAny phase, when a friendly Deathwing/Ravenwing unit within range of an objective is destroyed.\n\nTarget\nThat Deathwing/Ravenwing unit. You can target that unit with this stratagem even though it is destroyed.\n\nEffect\nSelect one objective:\n\nThat no enemy units (excluding AIRCRAFT units) are within range of.\nThat your unit was controlling at the end of the previous phase.\nThat objective is secured.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -152321,6 +152381,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Charge Phase", "id": "2855-d88f-ad8e-a34b", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -152344,7 +152405,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Charge Phase\n\n\nWhen\nYour Charge phase, when a friendly Sanguinary Guard unit form your army ends a charge move.\n\n\nTarget\nThat Sanguinary Guard unit.\n\n\nEffect\nSelect one enemy unit engaged with your unit. Roll one D6 for each model in your unit engaged with that enemy unit:\n\n\nFor each 3+, that enemy unit suffers 1 mortal wound.",
+                        "$text": "When\nYour Charge phase, when a friendly Sanguinary Guard unit form your army ends a charge move.\n\nTarget\nThat Sanguinary Guard unit.\n\nEffect\nSelect one enemy unit engaged with your unit. Roll one D6 for each model in your unit engaged with that enemy unit:\n\nFor each 3+, that enemy unit suffers 1 mortal wound.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -152357,6 +152418,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "3ea5-d21e-361f-8d63", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -152380,7 +152442,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour opponent's Shooting phase, when an enemy unit targets a friendly Sanguinary Guard unit.\n\n\nTarget\nThat Sanguinary Guard unit.\n\n\nEffect\nYour unit has:\n\n\nStealth.\n-3\" detection range.",
+                        "$text": "When\nYour opponent's Shooting phase, when an enemy unit targets a friendly Sanguinary Guard unit.\n\nTarget\nThat Sanguinary Guard unit.\n\nEffect\nYour unit has:\n\nStealth.\n-3\" detection range.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -152393,6 +152455,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Movement Phase", "id": "1fb0-2c87-6654-346b", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -152416,7 +152479,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Movement Phase\n\n\nWhen\nYour opponent's Movement phase, when an enemy unit that was engaged with a friendly Sanguinary Guard unit ends a fall-back move, if that Sanguinary Guard unit is unengaged.\n\n\nTarget\nThat Sanguinary Guard unit.\n\n\nEffect\nYour unit can make a normal move of up to D3+3\".",
+                        "$text": "When\nYour opponent's Movement phase, when an enemy unit that was engaged with a friendly Sanguinary Guard unit ends a fall-back move, if that Sanguinary Guard unit is unengaged.\n\nTarget\nThat Sanguinary Guard unit.\n\nEffect\nYour unit can make a normal move of up to D3+3\".",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -152529,6 +152592,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Movement Phase", "id": "2fae-aa8e-efc1-dbfc", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"},
+                  {"name": "Charge Phase", "id": "677b-2946-e73a-a177", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -152552,7 +152619,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Movement & Charge Phase\n\n\nWhen\nYour Movement or your Charge phase, when a friendly Death Company Dreadnought unit is selected to make a normal/advance/charge move.\n\n\nTarget\nThat Death Company Dreadnought unit.\n\n\nEffect\nYour unit has Mobile.",
+                        "$text": "When\nYour Movement or your Charge phase, when a friendly Death Company Dreadnought unit is selected to make a normal/advance/charge move.\n\nTarget\nThat Death Company Dreadnought unit.\n\nEffect\nYour unit has Mobile.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -152565,6 +152632,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "67d8-3564-909c-4c54", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -152588,7 +152656,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour opponent's Shooting phase, when an enemy unit that targeted a friendly unengaged Death Company unit has shot.\n\n\nTarget\nThat Death Company unit.\n\n\nEffect\nYour unit can make a surge move of up to D6\".",
+                        "$text": "When\nYour opponent's Shooting phase, when an enemy unit that targeted a friendly unengaged Death Company unit has shot.\n\nTarget\nThat Death Company unit.\n\nEffect\nYour unit can make a surge move of up to D6\".",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -152601,6 +152669,13 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Command Phase", "id": "1402-a3e7-8440-4df6", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"},
+                  {"name": "Fight Phase", "id": "628c-3546-98b2-b297", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"},
+                  {"name": "Shooting Phase", "id": "5cf3-4b62-eb3b-981f", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Movement Phase", "id": "19d1-7c81-ccff-006b", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"},
+                  {"name": "Charge Phase", "id": "cad6-af9f-f59b-c6bc", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -152624,7 +152699,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Any Phase\n\n\nWhen\nAny phase, when a friendly Death Company unit is destroyed by an enemy unit.\n\n\nTarget\nThat enemy unit.\n\n\nEffect\nThat enemy unit is hated until the end of the battle:\n\n\nWhile a unit is hated, friendly Death Company units' attacks that target that unit have +1 to wound rolls.",
+                        "$text": "When\nAny phase, when a friendly Death Company unit is destroyed by an enemy unit.\n\nTarget\nThat enemy unit.\n\nEffect\nThat enemy unit is hated until the end of the battle:\n\nWhile a unit is hated, friendly Death Company units' attacks that target that unit have +1 to wound rolls.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -152704,6 +152779,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "e708-eaa1-4032-b875", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -152727,7 +152803,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\nWhen\nFight phase, when a friendly Adeptus Astartes unit is selected to fight.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nYour unit’s melee attacks have:\n\n[Lance].\nOr: If the assault doctrine is active for your unit, [Lance] and +1 AP.",
+                        "$text": "When\nFight phase, when a friendly Adeptus Astartes unit is selected to fight.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nYour unit’s melee attacks have:\n\n[Lance].\nOr: If the assault doctrine is active for your unit, [Lance] and +1 AP.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -152740,6 +152816,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "d830-c978-d791-c968", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -152763,7 +152840,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, when an enemy unit targets a friendly Adeptus Astartes unit.\n\n\nTarget\nThat Adeptus Astartes unit.\n\n\nEffect\nWhen a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if the assault doctrine is active for your unit:\n\n\nOn a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+                        "$text": "When\nFight phase, when an enemy unit targets a friendly Adeptus Astartes unit.\n\n\nTarget\nThat Adeptus Astartes unit.\n\n\nEffect\nWhen a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if the assault doctrine is active for your unit:\n\n\nOn a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -152776,6 +152853,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "eaa4-81db-aea2-5301", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "80eb-eb08-5599-43a1", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -152799,7 +152880,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting & Fight Phase\n\nWhen\nYour opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Astartes unit.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nAttacks that target your unit have -1 AP until that enemy unit has attacked.",
+                        "$text": "When\nYour opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Astartes unit.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nAttacks that target your unit have -1 AP until that enemy unit has attacked.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -152879,6 +152960,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Movement Phase", "id": "f240-e069-d1a8-ba76", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -152902,7 +152984,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Movement Phase\n\n\nWhen\nYour opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry/Mounted unit.\n\n\nTarget\nThat Adeptus Astartes Infantry/Mounted unit.\n\n\nEffect\nYour unit can make a normal move of:\n\n\nUp to D6\".\nOr: If the tactical doctrine is active for your unit, up to 6\".",
+                        "$text": "When\nYour opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry/Mounted unit.\n\nTarget\nThat Adeptus Astartes Infantry/Mounted unit.\n\nEffect\nYour unit can make a normal move of:\n\nUp to D6\".\nOr: If the tactical doctrine is active for your unit, up to 6\".",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -152915,6 +152997,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "57f1-ecd3-5f49-1a8b", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "ec10-1416-4bb5-c3c4", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -152938,7 +153024,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting & Fight Phase\n\n\nWhen\nYour opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Astartes unit.\n\n\nTarget\nThat Adeptus Astartes unit.\n\n\nEffect\nAttacks that target your unit have -1 AP until that enemy unit has attacked.",
+                        "$text": "When\nYour opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Astartes unit.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nAttacks that target your unit have -1 AP until that enemy unit has attacked.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -152951,6 +153037,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "8dd5-7280-7d48-2013", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -152974,7 +153061,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase, when a friendly Adeptus Astartes unit has shot.\n\n\nTarget\nThat Adeptus Astartes unit.\n\n\nEffect\nSelect one enemy unit hit by those attacks. That enemy unit is suppressed until the start of your next turn:\n\n\nWhile a unit is suppressed, that unit’s attacks have -1 to hit rolls.",
+                        "$text": "When\nYour Shooting phase, when a friendly Adeptus Astartes unit has shot.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nSelect one enemy unit hit by those attacks. That enemy unit is suppressed until the start of your next turn:\n\nWhile a unit is suppressed, that unit’s attacks have -1 to hit rolls.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -153054,6 +153141,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "bebd-054d-df80-834c", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "2f14-ebe0-dc99-fd99", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -153077,7 +153168,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting & Fight Phase\n\n\nWhen\nYour opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Astartes unit.\n\n\nTarget\nThat Adeptus Astartes unit.\n\n\nEffect\nAttacks that target your unit have -1 AP until that enemy unit has attacked.",
+                        "$text": "When\nYour opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Astartes unit.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nAttacks that target your unit have -1 AP until that enemy unit has attacked.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -153090,6 +153181,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "bfa9-00c2-e17a-f57c", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -153113,7 +153205,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase, when a friendly Adeptus Astartes unit is selected to shoot.\n\n\nTarget\nThat Adeptus Astartes unit.\n\n\nEffect\nYour unit’s ranged attacks have:\n\n\n[Ignores Cover].\nOr: If the devastator doctrine is active for your unit, [Ignores Cover] and +1 AP.",
+                        "$text": "When\nYour Shooting phase, when a friendly Adeptus Astartes unit is selected to shoot.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nYour unit’s ranged attacks have:\n\n[Ignores Cover].\nOr: If the devastator doctrine is active for your unit, [Ignores Cover] and +1 AP.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -153126,6 +153218,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "70b9-b2f5-bf54-15ac", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -153149,7 +153242,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour opponent’s Shooting phase, when an enemy unit has shot, if those attacks destroyed a model in a friendly Adeptus Astartes unit.\n\n\nTarget\nThat Adeptus Astartes unit.\n\n\nEffect\nYour unit shoots using normal shooting, but while doing so your unit can only target that enemy unit.",
+                        "$text": "When\nYour opponent’s Shooting phase, when an enemy unit has shot, if those attacks destroyed a model in a friendly Adeptus Astartes unit.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nYour unit shoots using normal shooting, but while doing so your unit can only target that enemy unit.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -153229,6 +153322,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "bc65-a6c4-2775-c0bd", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "b74a-d889-a75e-9cf0", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -153252,7 +153349,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting & Fight Phase\n\n\nWhen\nYour opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Astartes Terminator unit.\n\n\nTarget\nThat Adeptus Astartes Terminator unit.\n\n\nEffect\nAttacks that target your unit have -1 D until that enemy unit has attacked.",
+                        "$text": "When\nYour opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Astartes Terminator unit.\n\nTarget\nThat Adeptus Astartes Terminator unit.\n\nEffect\nAttacks that target your unit have -1 D until that enemy unit has attacked.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -153265,6 +153362,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "4d79-59ae-e2ce-2d87", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -153288,7 +153386,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase, when a friendly Adeptus Astartes Terminator unit is selected to shoot.\n\n\nTarget\nThat Adeptus Astartes Terminator unit.\n\n\nEffect\nYour unit’s ranged attacks have:\n\n\n[Lethal Hits].\n[Sustained Hits 1].",
+                        "$text": "When\nYour Shooting phase, when a friendly Adeptus Astartes Terminator unit is selected to shoot.\n\nTarget\nThat Adeptus Astartes Terminator unit.\n\nEffect\nYour unit’s ranged attacks have:\n\n[Lethal Hits].\n[Sustained Hits 1].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -153301,6 +153399,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "64fd-43fd-73ea-4209", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -153324,7 +153423,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nEnd of your opponent’s Fight phase.\n\n\nTarget\nOne friendly unengaged Adeptus Astartes Terminator unit.\n\n\nEffect\nPlace your unit in strategic reserves.",
+                        "$text": "When\nEnd of your opponent’s Fight phase.\n\nTarget\nOne friendly unengaged Adeptus Astartes Terminator unit.\n\nEffect\nPlace your unit in strategic reserves.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -153404,6 +153503,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "c476-9e09-9831-427e", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -153427,7 +153527,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, when an enemy unit has fought.\n\n\nTarget\nOne friendly Tacticus unit that is within range of an objective and is eligible to fight.\n\n\nEffect\nYour unit has Fights First and must be the next unit you select to fight.",
+                        "$text": "When\nFight phase, when an enemy unit has fought.\n\nTarget\nOne friendly Tacticus unit that is within range of an objective and is eligible to fight.\n\nEffect\nYour unit has Fights First and must be the next unit you select to fight.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -153440,6 +153540,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "3f3b-ff50-038a-35f4", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "8524-e900-33de-0f9a", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -153463,7 +153567,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting & Fight Phase\n\n\nWhen\nYour Shooting phase or the Fight phase, when a friendly Tacticus unit is selected to attack.\n\n\nTarget\nThat Tacticus unit.\n\n\nEffect\nYour unit’s attacks have:\n\n\n[Sustained Hits 1: non-Monster/Vehicle].\nOr: [Lethal Hits: Monster/Vehicle].",
+                        "$text": "When\nYour Shooting phase or the Fight phase, when a friendly Tacticus unit is selected to attack.\n\nTarget\nThat Tacticus unit.\n\nEffect\nYour unit’s attacks have:\n\n[Sustained Hits 1: non-Monster/Vehicle].\nOr: [Lethal Hits: Monster/Vehicle].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -153476,6 +153580,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "acc8-d268-d890-b1a2", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -153499,7 +153604,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, when a friendly Tacticus unit is selected to make a consolidation move.\n\n\nTarget\nThat Tacticus unit.\n\n\nEffect\nWhen making that consolidation move, your unit can move up to D3+3\".",
+                        "$text": "When\nFight phase, when a friendly Tacticus unit is selected to make a consolidation move.\n\nTarget\nThat Tacticus unit.\n\nEffect\nWhen making that consolidation move, your unit can move up to D3+3\".",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -153579,6 +153684,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "60ba-9277-8a87-e2c4", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -153602,7 +153708,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase, when a friendly engaged Tacticus unit is selected to shoot.\n\n\nTarget\nThat Tacticus unit.\n\n\nEffect\nYour unit’s ranged attacks (excluding [Blast] attacks) have:\n\n\n[Close-Quarters].\n[Ignores Cover].",
+                        "$text": "When\nYour Shooting phase, when a friendly engaged Tacticus unit is selected to shoot.\n\nTarget\nThat Tacticus unit.\n\nEffect\nYour unit’s ranged attacks (excluding [Blast] attacks) have:\n\n[Close-Quarters].\n[Ignores Cover].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -153615,6 +153721,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Command Phase", "id": "a714-feb8-c6d0-0605", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -153638,7 +153745,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Command Phase\n\n\nWhen\nCommand phase.\n\n\nTarget\nOne friendly Tacticus unit that is within range of an objective.\n\n\nEffect\nYour unit has +1 OC until the end of the turn.",
+                        "$text": "When\nCommand phase.\n\nTarget\nOne friendly Tacticus unit that is within range of an objective.\n\nEffect\nYour unit has +1 OC until the end of the turn.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -153651,6 +153758,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "d2ba-0371-173b-d361", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "5cf0-dced-50e7-de37", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -153674,7 +153785,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting & Fight Phase\n\n\nWhen\nYour Shooting phase or the Fight phase, when a friendly Tacticus unit is selected to attack.\n\n\nTarget\nThat Tacticus unit.\n\n\nEffect\nYour unit’s attacks have:\n\n\n[Sustained Hits 1: non-Monster/Vehicle].\nOr: [Lethal Hits: Monster/Vehicle].",
+                        "$text": "When\nYour Shooting phase or the Fight phase, when a friendly Tacticus unit is selected to attack.\n\nTarget\nThat Tacticus unit.\n\nEffect\nYour unit’s attacks have:\n\n[Sustained Hits 1: non-Monster/Vehicle].\nOr: [Lethal Hits: Monster/Vehicle].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -154454,6 +154565,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "f52c-3e85-9614-5b95", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "de0f-a93e-a92e-e8ae", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -154477,7 +154592,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting & Fight Phase\n\n\nWhen\nYour Shooting phase or the Fight phase, when a friendly Dreadnought unit is selected to attack.\n\n\nTarget\nThat Dreadnought unit.\n\n\nEffect\nYour unit’s attacks have:\n\n\n[Lethal Hits].\nOr: [Sustained Hits 1].",
+                        "$text": "When\nYour Shooting phase or the Fight phase, when a friendly Dreadnought unit is selected to attack.\n\nTarget\nThat Dreadnought unit.\n\nEffect\nYour unit’s attacks have:\n\n[Lethal Hits].\nOr: [Sustained Hits 1].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -154490,6 +154605,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "e04a-e07b-36d7-53ea", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -154513,7 +154629,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nStart of the Fight phase.\n\n\nTarget\nOne friendly Dreadnought unit.\n\n\nEffect\nEach enemy unit engaged with your unit makes a battle-shock roll, with -1 to that battle-shock roll.",
+                        "$text": "When\nStart of the Fight phase.\n\nTarget\nOne friendly Dreadnought unit.\n\nEffect\nEach enemy unit engaged with your unit makes a battle-shock roll, with -1 to that battle-shock roll.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -154526,6 +154642,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Movement Phase", "id": "583d-c5eb-e18c-14ef", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"},
+                  {"name": "Charge Phase", "id": "2048-dfef-4dfc-0bd9", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -154549,7 +154669,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Movement & Charge Phase\n\n\nWhen\nYour Movement/Charge phase, when a friendly Dreadnought unit is \nselected to move or declares a charge.\n\n\nTarget\nThat Dreadnought unit.\n\n\nEffect\nYour unit has Mobile.",
+                        "$text": "When\nYour Movement/Charge phase, when a friendly Dreadnought unit is \nselected to move or declares a charge.\n\nTarget\nThat Dreadnought unit.\n\nEffect\nYour unit has Mobile.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -154629,6 +154749,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Movement Phase", "id": "a3c2-3fbc-b210-71ab", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -154652,7 +154773,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Movement Phase\n\n\nWhen\nEnd of your Movement phase.\n\n\nTarget\nOne friendly Adeptus Astartes Transport unit that has an Adeptus Astartes Battleline unit embarked within it.\n\n\nEffect\nSelect one objective your unit is controlling. That objective is secured.",
+                        "$text": "When\nEnd of your Movement phase.\n\nTarget\nOne friendly Adeptus Astartes Transport unit that has an Adeptus Astartes Battleline unit embarked within it.\n\nEffect\nSelect one objective your unit is controlling. That objective is secured.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -154665,6 +154786,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "f1ac-57ef-3f9a-b8fd", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -154688,7 +154810,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nEnd of the Fight phase.\n\n\nTarget\nOne friendly unengaged Adeptus Astartes Infantry unit that was eligible to fight this phase, is wholly within 6\" of a friendly Transport unit, and is eligible to embark within that Transport unit.\n\n\nEffect\nYour unit embarks within that Transport unit.",
+                        "$text": "When\nEnd of the Fight phase.\n\nTarget\nOne friendly unengaged Adeptus Astartes Infantry unit that was eligible to fight this phase, is wholly within 6\" of a friendly Transport unit, and is eligible to embark within that Transport unit.\n\nEffect\nYour unit embarks within that Transport unit.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -154701,6 +154823,13 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "f172-8230-de22-57e3", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Command Phase", "id": "f2b6-b322-8cde-7911", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"},
+                  {"name": "Charge Phase", "id": "175e-44b6-ec75-3f55", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"},
+                  {"name": "Fight Phase", "id": "ec41-37e2-2763-e54b", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"},
+                  {"name": "Movement Phase", "id": "aaa9-aabd-8697-860f", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -154724,7 +154853,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Any Phase\n\nWhen\nAny phase, when a friendly Adeptus Astartes unit embarked within a Transport is selected to move.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nWhile making that move, each model in your unit can be set up within the set-up distance of that Transport. This allows you to set up your unit within the set-up distance of your Transport, instead of wholly within that distance.",
+                        "$text": "When\nAny phase, when a friendly Adeptus Astartes unit embarked within a Transport is selected to move.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nWhile making that move, each model in your unit can be set up within the set-up distance of that Transport. This allows you to set up your unit within the set-up distance of your Transport, instead of wholly within that distance.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -154804,6 +154933,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "139d-917e-75b8-4189", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "4018-0bd9-5875-1004", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -154827,7 +154960,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting & Fight Phase\n\n\nWhen\nYour opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly CRUSADER SQUAD unit.\n\n\nTarget\nThat CRUSADER SQUAD unit.\n\n\nEffect\nAttacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.",
+                        "$text": "When\nYour opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly CRUSADER SQUAD unit.\n\nTarget\nThat CRUSADER SQUAD unit.\n\nEffect\nAttacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -154840,6 +154973,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "f06e-f33d-1947-474e", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "0997-189b-7ac9-7725", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -154863,7 +155000,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nThe Fight phase, when a friendly CRUSADER SQUAD unit is selected to fight.\n\n\nTarget\nThat CRUSADER SQUAD unit.\n\n\nEffect\nYour unit’s melee attacks:\n\n\nHave [LETHAL HITS].\nOr: Have [SUSTAINED HITS 1].",
+                        "$text": "When\nThe Fight phase, when a friendly CRUSADER SQUAD unit is selected to fight.\n\nTarget\nThat CRUSADER SQUAD unit.\n\nEffect\nYour unit’s melee attacks:\n\nHave [LETHAL HITS].\nOr: Have [SUSTAINED HITS 1].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -154876,6 +155013,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Command Phase", "id": "788f-f670-9ea3-182c", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -154899,7 +155037,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Command Phase\n\n\nWhen\nYour Command phase.\n\n\nTarget\nOne friendly Crusader Squad unit.\n\n\nEffect\nSelect one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase.",
+                        "$text": "When\nYour Command phase.\n\nTarget\nOne friendly Crusader Squad unit.\n\nEffect\nSelect one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -154995,6 +155133,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Charge Phase", "id": "88b1-7c97-b3a7-bb09", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -155018,7 +155157,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Charge Phase\n\n\nWhen\nYour Charge phase, when a friendly Sword Brethren Squad unit ends a charge move.\n\n\nTarget\nThat Sword Brethren Squad.\n\n\nEffect\nSelect one enemy unit engaged with your unit. Roll one D6 for each model in your unit engaged with that enemy unit:\n\n\nFor each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
+                        "$text": "When\nYour Charge phase, when a friendly Sword Brethren Squad unit ends a charge move.\n\nTarget\nThat Sword Brethren Squad.\n\nEffect\nSelect one enemy unit engaged with your unit. Roll one D6 for each model in your unit engaged with that enemy unit:\n\nFor each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -155031,6 +155170,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "2c9b-6707-a5ab-a561", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -155054,7 +155194,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, when a friendly Sword Brethren Squad unit is selected to fight.\n\n\nTarget\nThat Sword Brethren Squad unit.\n\n\nEffect\nYour unit's melee attacks that target a Monster/Vehicle unit have +2 S.",
+                        "$text": "When\nFight phase, when a friendly Sword Brethren Squad unit is selected to fight.\n\nTarget\nThat Sword Brethren Squad unit.\n\nEffect\nYour unit's melee attacks that target a Monster/Vehicle unit have +2 S.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -155067,6 +155207,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Movement Phase", "id": "1d3c-d6f5-f871-4d8a", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -155090,7 +155231,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Movement Phase\n\n\nWhen\nYour opponent's Movement phase, when a unit is selected to make a fall-back move, if that unit is engaged with a friendly Sword Brethren Squad unit.\n\n\nTarget\nThat Sword Brethren Squad unit.\n\n\nEffect\nWhen an enemy unit engaged with your unit is selected to make a fall-back move , that enemy unit must use the desperate escape mode, with -1 to those hazard rolls if that enemy unit is battle-shocked.",
+                        "$text": "When\nYour opponent's Movement phase, when a unit is selected to make a fall-back move, if that unit is engaged with a friendly Sword Brethren Squad unit.\n\nTarget\nThat Sword Brethren Squad unit.\n\nEffect\nWhen an enemy unit engaged with your unit is selected to make a fall-back move , that enemy unit must use the desperate escape mode, with -1 to those hazard rolls if that enemy unit is battle-shocked.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -155170,6 +155311,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "e421-5d84-2268-e6ea", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -155193,7 +155335,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, when a friendly Chaplain/Judiciar unit is selected to fight.\n\n\nTarget\nThat Chaplin/Judiciar unit.\n\n\nEffect\nYour unit’s melee attacks can re-roll hit rolls of 1.\nOr: Your unit’s melee attacks that target a Monster/Vehicle unit can re-roll hit rolls of 1 and wound rolls of 1.",
+                        "$text": "When\nFight phase, when a friendly Chaplain/Judiciar unit is selected to fight.\n\nTarget\nThat Chaplin/Judiciar unit.\n\nEffect\nYour unit’s melee attacks can re-roll hit rolls of 1.\nOr: Your unit’s melee attacks that target a Monster/Vehicle unit can re-roll hit rolls of 1 and wound rolls of 1.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -155206,6 +155348,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Movement Phase", "id": "6c82-754f-2018-b9e1", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -155229,7 +155372,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Movement Phase\n\n\nWhen\nYour opponent’s Movement phase, when an enemy unit ends a move within 8” of a friendly Adeptus Astartes Infantry unit.\n\n\nTarget\nThat Adeptus Astartes Infantry unit.\n\n\nEffect\nYour unit can make a surge move of up to D6”.",
+                        "$text": "When\nYour opponent’s Movement phase, when an enemy unit ends a move within 8” of a friendly Adeptus Astartes Infantry unit.\n\nTarget\nThat Adeptus Astartes Infantry unit.\n\nEffect\nYour unit can make a surge move of up to D6”.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -155242,6 +155385,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "1b6b-c370-774c-c7a4", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -155265,7 +155409,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nThe Fight phase, when a friendly Adeptus Astartes Infantry unit is selected to fight.\n\n\nTarget\nThat Adeptus Astartes Infantry unit.\n\n\nEffect\nYour unit’s melee attacks have [PRECISION].",
+                        "$text": "When\nThe Fight phase, when a friendly Adeptus Astartes Infantry unit is selected to fight.\n\nTarget\nThat Adeptus Astartes Infantry unit.\n\nEffect\nYour unit’s melee attacks have [PRECISION].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -155278,6 +155422,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Charge Phase", "id": "0406-44fe-bb30-3577", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -155301,7 +155446,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Charge Phase\n\n\nWhen\nYour opponent’s Charge phase, when an enemy unit selects charge targets.\n\n\nTarget\nOne Adeptus Astartes Infantry unit that was selected as a charge target by that enemy unit this phase.\n\n\nEffect\nThat enemy unit must make a battle-shock roll, with -1 to that battle-shock roll.",
+                        "$text": "When\nYour opponent’s Charge phase, when an enemy unit selects charge targets.\n\nTarget\nOne Adeptus Astartes Infantry unit that was selected as a charge target by that enemy unit this phase.\n\nEffect\nThat enemy unit must make a battle-shock roll, with -1 to that battle-shock roll.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -155314,6 +155459,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "6f2c-ec79-d67e-3ceb", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -155337,7 +155483,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, when a friendly Adeptus Astartes Infantry unit is selected to make a pile-in/consolidation move.\n\n\nTarget\nThat Adeptus Astartes Infantry unit.\n\n\nEffect\nWhen making that pile-in/consolidation move, your unit can move up to D3+3”.",
+                        "$text": "When\nFight phase, when a friendly Adeptus Astartes Infantry unit is selected to make a pile-in/consolidation move.\n\nTarget\nThat Adeptus Astartes Infantry unit.\n\nEffect\nWhen making that pile-in/consolidation move, your unit can move up to D3+3”.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -155350,6 +155496,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "1aba-5ace-180e-a00c", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "08db-3cda-0590-c4ab", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -155373,7 +155523,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting & Fight Phase\n\n\nWhen\nYour Shooting phase or the Fight phase, when a friendly Adeptus Astartes unit is selected to attack.\n\n\nTarget\nThat Adeptus Astartes unit.\n\n\nEffect\nYour unit can ignore modifiers to your unit’s:\n\n\nBS and WS.\nHit rolls.",
+                        "$text": "When\nYour Shooting phase or the Fight phase, when a friendly Adeptus Astartes unit is selected to attack.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nYour unit can ignore modifiers to your unit’s:\n\nBS and WS.\nHit rolls.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -155453,6 +155603,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "de4e-88ab-d83e-44b2", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -155476,7 +155627,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour opponent's Shooting phase, when an enemy unit targets a friendly Ravenwing Fly/Mounted unit.\n\n\nTarget\nThat Ravenwing Fly/Mounted unit.\n\n\nEffect\nYour unit has Stealth.",
+                        "$text": "When\nYour opponent's Shooting phase, when an enemy unit targets a friendly Ravenwing Fly/Mounted unit.\n\nTarget\nThat Ravenwing Fly/Mounted unit.\n\nEffect\nYour unit has Stealth.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -155489,6 +155640,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "97a6-afab-fd1d-2fd9", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -155512,7 +155664,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase, when a friendly Ravenwing Fly unit has shot.\n\n\nTarget\nThat Ravenwing Fly unit.\n\n\nEffect\nVisible enemy units within 6\" of your unit have +3\" detection range.",
+                        "$text": "When\nYour Shooting phase, when a friendly Ravenwing Fly unit has shot.\n\nTarget\nThat Ravenwing Fly unit.\n\nEffect\nVisible enemy units within 6\" of your unit have +3\" detection range.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -155525,6 +155677,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "92bf-6329-e1b2-03ae", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -155548,7 +155701,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour opponent's Shooting phase, when an enemy unit that targeted a friendly unengaged Ravenwing Fly unit has shot.\n\n\nTarget\nThat Ravenwing Fly unit.\n\n\nEffect\nYour unit can make a normal move of up to D3+3\".",
+                        "$text": "When\nYour opponent's Shooting phase, when an enemy unit that targeted a friendly unengaged Ravenwing Fly unit has shot.\n\nTarget\nThat Ravenwing Fly unit.\n\nEffect\nYour unit can make a normal move of up to D3+3\".",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156087,6 +156240,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "fa57-2ae7-52c4-c4e8", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156110,7 +156264,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\nWhen\nYour Shooting phase, when a friendly HELLBLASTER SQUAD unit has shot.\n\nTarget\nThat HELLBLASTER SQUAD.\n\nEffect\nSelect one enemy unit hit by your unit's plasma ranged attacks. That enemy unit is seared until the start of your next turn:\nWhile a unit is seared, that unit has -2\" M.",
+                        "$text": "When\nYour Shooting phase, when a friendly HELLBLASTER SQUAD unit has shot.\n\nTarget\nThat HELLBLASTER SQUAD.\n\nEffect\nSelect one enemy unit hit by your unit's plasma ranged attacks. That enemy unit is seared until the start of your next turn:\nWhile a unit is seared, that unit has -2\" M.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156123,6 +156277,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "bc85-f773-a448-3b85", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156159,6 +156314,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "f02e-6a60-8854-5e18", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156262,6 +156418,13 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Fight Phase", "id": "4148-00f6-0d80-fea8", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"},
+                  {"name": "Charge Phase", "id": "9861-b1e3-8c11-56c2", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"},
+                  {"name": "Movement Phase", "id": "1a1b-df59-4d62-4f0f", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"},
+                  {"name": "Command Phase", "id": "97f2-4c3b-45ce-2f1e", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"},
+                  {"name": "Shooting Phase", "id": "2998-92f9-d14e-a4fc", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156285,7 +156448,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Any Phase\n\n\nWhen\nAny phase, when a friendly ADEPTUS ASTARTES VEHICLE unit is destroyed, before rolling for deadly demise.\n\n\nTarget\nThat friendly ADEPTUS ASTARTES VEHICLE unit.\n\n\nEffect\nChange any deadly demise rolls made for this unit to an unmodified 6.",
+                        "$text": "When\nAny phase, when a friendly ADEPTUS ASTARTES VEHICLE unit is destroyed, before rolling for deadly demise.\n\nTarget\nThat friendly ADEPTUS ASTARTES VEHICLE unit.\n\nEffect\nChange any deadly demise rolls made for this unit to an unmodified 6.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156298,6 +156461,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "f713-5ec1-4534-d7e0", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156321,7 +156485,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase, when a friendly Adeptus Astartes Vehicle unit (excluding Dedicated Transport/Fly/Walker units) is selected to shoot.\n\n\nTarget\nThat Adeptus Astartes Vehicle unit.\n\n\nEffect\nYour unit’s ranged attacks have [Lethal Hits: Vehicle] and +1 to wound against enemy Vehicle models",
+                        "$text": "When\nYour Shooting phase, when a friendly Adeptus Astartes Vehicle unit (excluding Dedicated Transport/Fly/Walker units) is selected to shoot.\n\nTarget\nThat Adeptus Astartes Vehicle unit.\n\nEffect\nYour unit’s ranged attacks have [Lethal Hits: Vehicle] and +1 to wound against enemy Vehicle models",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156334,6 +156498,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "c47d-05f5-960c-539d", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156357,7 +156522,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase, when a friendly Ironwing unit has shot.\n\n\nTarget\nThat Ironwing unit.\n\n\nEffect\nSelect one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll.",
+                        "$text": "When\nYour Shooting phase, when a friendly Ironwing unit has shot.\n\nTarget\nThat Ironwing unit.\n\nEffect\nSelect one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156437,6 +156602,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "762e-2085-7365-e102", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156460,7 +156626,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, when a friendly Adeptus Astartes Infantry unit is selected to fight.\n\n\nTarget\nThat Adeptus Astartes Infantry.\n\n\nEffect\nYour unit’s melee attacks have [Precision].",
+                        "$text": "When\nFight phase, when a friendly Adeptus Astartes Infantry unit is selected to fight.\n\nTarget\nThat Adeptus Astartes Infantry.\n\nEffect\nYour unit’s melee attacks have [Precision].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156473,6 +156639,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Command Phase", "id": "f9d2-88c4-2b44-153d", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156496,7 +156663,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Command Phase\n\n\nWhen\nYour Command phase.\n\n\nTarget\nOne friendly Adeptus Astartes Infantry unit.\n\n\nEffect\nThe assault doctrine or tactical doctrine is active for your unit, until the start of your next Command phase.",
+                        "$text": "When\nYour Command phase.\n\nTarget\nOne friendly Adeptus Astartes Infantry unit.\n\nEffect\nThe assault doctrine or tactical doctrine is active for your unit, until the start of your next Command phase.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156509,6 +156676,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Movement Phase", "id": "f2d0-425c-4360-c70d", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156532,7 +156700,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Movement Phase\n\n\nWhen\nYour opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Firewing unit.\n\n\nTarget\nThat Firewing unit.\n\n\nEffect\nYour unit can make a normal move of:\n\n\nUp to D6\".\nOr: If the assault doctrine is active for your unit, up to 6\".",
+                        "$text": "When\nYour opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Firewing unit.\n\nTarget\nThat Firewing unit.\n\nEffect\nYour unit can make a normal move of:\n\nUp to D6\".\nOr: If the assault doctrine is active for your unit, up to 6\".",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156612,6 +156780,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Command Phase", "id": "ea5d-b5eb-b3e1-3e8d", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156621,7 +156790,7 @@
                   {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
                   {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
                   {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
-                  {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 3},
+                  {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 6},
                   {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
                   {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
                 ],
@@ -156635,7 +156804,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Any Phase\n\n\n\n\nWhen\nAny time in the 3rd, 4th, or 5th battle round.\n\n\n\n\nTarget\nAn Objective.\n\n\n\n\nEffect\nEvery Unit within 8\" of that Objective is:\nBattle Shocked\nAnd takes 3D6 Mortal Wounds\n\n\n\n\nRestriction\nYou cannot use this stratagem more than once per battle.",
+                        "$text": "When\nYour Command phase in the 3rd, 4th, or 5th battle round.\n\nTarget\nAn Objective.\n\nEffect\nEvery Unit within 8\" of that Objective is:\nBattle Shocked\nAnd takes 4D3 Mortal Wounds\n\nRestriction\nYou cannot use this stratagem more than once per battle.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156648,6 +156817,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "265e-e2bd-4071-7e0d", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "41ea-203d-32d4-1eb9", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156671,7 +156844,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting & Fight Phase\n\n\nWhen\nYour Shooting phase or the Fight phase when a friendly ADEPTUS ASTARTES unit is selected to attack.\n\n\nTarget\nThat ADEPTUS ASTARTES unit.\n\n\nEffect\nYour unit’s attacks have [SUSTAINED HITS 1].\n\n\nIf your unit is a VEHICLE unit, have +1 to wound rolls.",
+                        "$text": "When\nYour Shooting phase or the Fight phase when a friendly ADEPTUS ASTARTES unit is selected to attack.\n\nTarget\nThat ADEPTUS ASTARTES unit.\n\nEffect\nYour unit’s attacks have [SUSTAINED HITS 1].\n\nIf your unit is a VEHICLE unit, have +1 to wound rolls.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156684,6 +156857,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "aca5-ec83-741e-6c97", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156707,7 +156881,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase, when a friendly Adeptus Astartes infantry unit is selected to attack.\n\n\nTarget\nThat Adeptus Astartes infantry.\n\n\nEffect\nYour unit’s ranged [HAZARDOUS] attacks have +1AP.",
+                        "$text": "When\nYour Shooting phase, when a friendly Adeptus Astartes infantry unit is selected to attack.\n\nTarget\nThat Adeptus Astartes infantry.\n\nEffect\nYour unit’s ranged [HAZARDOUS] attacks have +1AP.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156806,6 +156980,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "43e9-abab-a085-81ce", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "5d5c-8d0f-3efc-3f72", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156829,7 +157007,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\n\n\nWhen\nFight phase, when a friendly Chaplain unit is selected to fight.\n\n\n\n\nTarget\nThat Chaplain unit.\n\n\n\n\nEffect\nYour unit’s melee attacks can re-roll hit rolls of 1 and wound rolls of 1.",
+                        "$text": "When\nYour Shooting phase or the Fight phase, before a Chaplain unit is selected to attack.\n\nTarget\nThat Chaplain unit.\n\nEffect\nYour unit’s attacks can re-roll hit rolls of 1 and wound rolls of 1.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156842,6 +157020,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Fight Phase", "id": "cc3d-1461-375d-ba0b", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"},
+                  {"name": "Shooting Phase", "id": "3907-da16-5875-0b7d", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156865,7 +157047,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nThe beginning of your Fight Phase\n\nTarget\n\nA friendly engaged Templar Brethren unit\n\n\nEffect\nFor every enemy model that Templar Brethren unit kills this fight phase, increase that Templar Brethren's OC by 1 until the beginning of your next movement phase.\n\n\nDesigner Note: Templar Brethren have 10 OC in a five man squad. For each kill the total unit OC goes up by 1, i.e. 10 -> 11, not per model, i.e. 2 -> 3.",
+                        "$text": "When\nYour opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly Templar Brethren unit.\n\nTarget\nThat Templar Brethren unit.\n\nEffect\nThat unit has +1 to Sv rolls until that enemy unit has attacked.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156878,6 +157060,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Command Phase", "id": "08e3-e9db-6107-fdee", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156901,7 +157084,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Command Phase\n\n\nWhen\nYour Command Phase, when a friendly Templar Brethren unit is on an Objective\n\n\nTarget\nThat Templar Brethren unit.\n\n\nEffect\n\nThat Objective is Secured with an OC of 5",
+                        "$text": "When\nYour Command Phase, when a friendly Templar Brethren unit is on an Objective\n\nTarget\nThat Templar Brethren unit.\n\nEffect\nThat Objective is Secured.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156914,6 +157097,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "2039-cc20-63ea-0e41", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156937,7 +157121,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, a friendly Templar Brethren unit fights\n\n\nTarget\nThat Templar Brethren unit.\n\n\nEffect\nThat unit's melee attacks have [CLEAVE]",
+                        "$text": "When\nFight phase, a friendly Templar Brethren unit fights\n\nTarget\nThat Templar Brethren unit.\n\nEffect\nThat unit's melee attacks have [CLEAVE 2]",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156950,6 +157134,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "37b7-bf09-a595-090f", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "5bbf-8963-9a24-5c9d", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -156973,7 +157161,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting & Fight Phase\n\nWhen\nYour opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Templar Brethren unit.\n\nTarget\nThat Templar Brethren unit.\n\nEffect\nAttacks that target your unit have -1 to wound until that enemy unit has attacked.",
+                        "$text": "When\nYour opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Templar Brethren unit.\n\nTarget\nThat Templar Brethren unit.\n\nEffect\nAttacks that target your unit have -1 to wound until that enemy unit has attacked.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -156986,6 +157174,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "0ea2-dc09-027b-f423", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157009,7 +157198,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, when an enemy unit targets a friendly Templar Brethren unit.\n\n\nTarget\nThat Templar Brethren unit.\n\n\nEffect\nWhen a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if the tactical doctrine is active for your unit:\n\n\nOn a 3+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+                        "$text": "When\nFight phase, when an enemy unit targets a friendly Templar Brethren unit.\n\nTarget\nThat Templar Brethren unit.\n\nEffect\nWhen a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if the tactical doctrine is active for your unit:\n\nOn a 3+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157056,6 +157245,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "cad0-3f52-44d4-589d", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157079,7 +157269,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\n\n\nWhen\nYour Shooting phase when a ADEPTUS ASTARTES unit is selected to shoot.\n\n\n\n\nTarget\nThat ADEPTUS ASTARTES unit.\n\n\n\n\nEffect\nYour unit’s Bolt Weapons attacks have [HAZARDOUS] and [BLAST]",
+                        "$text": "When\nYour Shooting phase when a ADEPTUS ASTARTES unit is selected to shoot.\n\nTarget\nThat ADEPTUS ASTARTES unit.\n\nEffect\nYour unit’s Bolt Weapons attacks have [HAZARDOUS] and [BLAST]",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157092,6 +157282,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "d917-fed1-8d5a-327d", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157115,7 +157306,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase when a ADEPTUS ASTARTES unit is selected to shoot.\n\n\nTarget\nThat ADEPTUS ASTARTES unit.\n\n\nEffect\nYour unit’s Bolt Weapon attacks:\n\n\nCan re-roll wound rolls of 1.\nHave [IGNORES COVER].",
+                        "$text": "When\nYour Shooting phase when a ADEPTUS ASTARTES unit is selected to shoot.\n\nTarget\nThat ADEPTUS ASTARTES unit.\n\nEffect\nYour unit’s Bolt Weapon attacks:\n\nCan re-roll wound rolls of 1.\nHave [IGNORES COVER].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157128,6 +157319,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "b142-9ca6-9a18-b255", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157151,7 +157343,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase when a ADEPTUS ASTARTES unit is selected to shoot.\n\n\nTarget\nThat ADEPTUS ASTARTES unit.\n\n\nEffect\nYour unit’s Bolt Weapons attacks have [ANTI-INFANTRY 4+] or [ANTI-MOUNTED 4+].",
+                        "$text": "When\nYour Shooting phase when a ADEPTUS ASTARTES unit is selected to shoot.\n\nTarget\nThat ADEPTUS ASTARTES unit.\n\nEffect\nYour unit’s Bolt Weapons attacks have [ANTI-INFANTRY 5+] or [ANTI-MOUNTED 4+].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157198,6 +157390,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "5c25-a0dc-7628-7803", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157207,7 +157400,7 @@
                   {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
                   {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
                   {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
-                  {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 1},
+                  {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 2},
                   {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
                   {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
                 ],
@@ -157221,7 +157414,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, when a friendly Adeptus Astartes unit is selected to fight.\n\n\nTarget\nThat Adeptus Astartes unit.\n\n\nEffect\nYour unit’s Chain Weapon attacks have:\n\n\n[Lethal Hits], +1 Damage.",
+                        "$text": "When\nFight phase, when a friendly Adeptus Astartes unit is selected to fight.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nYour unit’s Chain Weapon attacks have:\n\n[Lethal Hits], +1 Damage.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157234,6 +157427,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "54db-8b86-7df9-62eb", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157257,7 +157451,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, when a friendly Adeptus Astartes unit is selected to fight.\n\n\nTarget\nThat Adeptus Astartes unit.\n\n\nEffect\nYour unit’s Chain Weapon attacks have:\n\n\n[Cleave].\nOr: If the devastator doctrine is active for your unit, [Cleave] and [Sustained Hits 2].",
+                        "$text": "When\nFight phase, when a friendly Adeptus Astartes unit is selected to fight.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nYour unit’s Chain Weapon attacks have:\n\n[Cleave].\nOr: If the devastator doctrine is active for your unit, [Cleave] and [Sustained Hits 2].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157270,6 +157464,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "d679-df29-8138-0fd0", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157293,7 +157488,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, when a friendly Adeptus Astartes unit is selected to fight.\n\n\nTarget\nThat Adeptus Astartes unit.\n\n\nEffect\nYour unit’s Chain Weapon attacks have:\n\n\n[Anti-Infantry 3+]",
+                        "$text": "When\nFight phase, when a friendly Adeptus Astartes unit is selected to fight.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nYour unit’s Chain Weapon attacks have:\n\n[Anti-Infantry 3+]",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157340,6 +157535,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "2244-f06d-e893-02fc", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157363,7 +157559,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase \n\n\nWhen\nThe Fight phase, when a friendly Adeptus Astartes Infantry.\n\n\nTarget\nThat Adeptus Astartes Infatry unit.\n\n\n\n\nEffect\nYour unit’s Power Weapon attacks have:\n\n\n[Sustained Hits 1]",
+                        "$text": "When\nThe Fight phase, when a friendly Adeptus Astartes Infantry.\n\nTarget\nThat Adeptus Astartes Infatry unit.\n\nEffect\nYour unit’s Power Weapon attacks have the [Sustained Hits 1] ability.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157376,6 +157572,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "b810-6566-d3e4-1a85", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157399,7 +157596,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\n\n\nWhen\nFight phase, when an enemy unit targets a friendly Adeptus Astartes unit equipped with Power Weapons.\n\n\n\n\nTarget\nThat Adeptus Astartes unit.\n\n\n\n\nEffect\nThat enemy unit has -1 to hit rolls.",
+                        "$text": "When\nFight phase, when an enemy unit targets a friendly Adeptus Astartes unit equipped with Power Weapons.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nThat enemy unit has -1 to hit rolls.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157412,6 +157609,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "60b1-f12d-1d79-09be", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157435,7 +157633,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, when a friendly Adeptus Astartes unit is selected to fight.\n\n\nTarget\nThat Adeptus Astartes unit.\n\n\nEffect\nYour unit’s melee attacks have:\n\n\n[Cleave].\nOr: If the assault doctrine is active for your unit, [Cleave] and [Lance]",
+                        "$text": "When\nFight phase, when a friendly Adeptus Astartes unit is selected to fight.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nYour unit’s melee attacks have:\n\n[Cleave].\nOr: If the assault doctrine is active for your unit, [Cleave] and [Lance]",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157456,6 +157654,13 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "10e7-5d58-8dda-19df", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Movement Phase", "id": "1bda-e182-006d-7c72", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"},
+                  {"name": "Command Phase", "id": "65da-ee13-eeca-0e01", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"},
+                  {"name": "Fight Phase", "id": "54d7-7d7a-1853-fa9d", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"},
+                  {"name": "Charge Phase", "id": "ce34-786e-2402-3230", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157479,7 +157684,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Any Phase\n\nWhen\nAny phase, just after you make one of the following rolls for a friendly unit or model:\n\nAdvance roll\nCharge roll\nDamage roll\nHazard roll\nHit roll\nSave roll\nWound roll\nA roll to determine the number of attacks generated with a weapon.\n\nTarget\nThat unit or model.\n\nEffect\nYou re-roll that roll. If you are rolling more than one dice together, select one of those dice to re-roll (excluding charge rolls, which you must re-roll in full).",
+                        "$text": "When\nAny phase, just after you make one of the following rolls for a friendly unit or model:\n\nAdvance roll\nCharge roll\nDamage roll\nHazard roll\nHit roll\nSave roll\nWound roll\nA roll to determine the number of attacks generated with a weapon.\n\nTarget\nThat unit or model.\n\nEffect\nYou re-roll that roll. If you are rolling more than one dice together, select one of those dice to re-roll (excluding charge rolls, which you must re-roll in full).",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157492,6 +157697,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Command Phase", "id": "7b77-309b-24fa-d993", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157515,7 +157721,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Command Phase\n\n\nWhen\nBattle‑shock step of your Command phase, just before you make a battle-shock roll for a friendly unit.\n\n\nTarget\nThat unit.\n\n\nEffect\nThat battle-shock roll, is automatically successful\n\n\nRestriction\nYou cannot use this stratagem more than once per battle.",
+                        "$text": "When\nBattle‑shock step of your Command phase, just before you make a battle-shock roll for a friendly unit.\n\nTarget\nThat unit.\n\nEffect\nThat battle-shock roll, is automatically successful\n\nRestriction\nYou cannot use this stratagem more than once per battle.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157528,6 +157734,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Command Phase", "id": "433f-c3fa-d5be-7f9b", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157551,7 +157758,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Command Phase - Strategic Ploy\n\nWhen\nEnd of your Command phase.\n\nTarget\nOne of your active Secondary Mission cards.\n\nEffect\nDiscard it and draw one new Secondary Mission card.",
+                        "$text": "When\nEnd of your Command phase.\n\nTarget\nOne of your active Secondary Mission cards.\n\nEffect\nDiscard it and draw one new Secondary Mission card.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157564,6 +157771,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Movement Phase", "id": "3fa0-b600-2b7b-8aa7", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157587,7 +157795,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Movement Phase\n\n\nWhen\nEnd of your opponent’s Movement phase.\n\n\nTarget\nOne friendly unengaged unit (excluding TITANIC units).\n\n\nEffect\nYour unit shoots using snap shooting(15.09).",
+                        "$text": "When\nEnd of your opponent’s Movement phase.\n\nTarget\nOne friendly unengaged unit (excluding TITANIC units).\n\nEffect\nYour unit shoots using snap shooting(15.09).",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157600,6 +157808,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Movement Phase", "id": "f5fa-8d4f-bfca-b386", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157623,7 +157832,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Movement Phase\n\nWhen\nEnd of your opponent’s Movement phase.\n\nTarget\nOne friendly unit that is in strategic reserves (excluding AIRCRAFT).\n\nEffect\nYour unit makes an ingress move(20.04).\n\nRestriction\nYou cannot use this stratagem during the first battle round.",
+                        "$text": "When\nEnd of your opponent’s Movement phase.\n\nTarget\nOne friendly unit that is in strategic reserves (excluding AIRCRAFT).\n\nEffect\nYour unit makes an ingress move(20.04).\n\nRestriction\nYou cannot use this stratagem during the first battle round.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157636,6 +157845,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "2361-ba4b-e745-1587", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157659,7 +157869,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase.\n\n\nTarget\nOne friendly unengaged EXPLOSIVES/GRENADES unit that is eligible to shoot and did not make an advance move this turn.\n\n\nEffect\nResolve the following sequence: 1. Select one EXPLOSIVES/GRENADES model in your unit. 2. Select one unengaged enemy unit within 8\" of and visible to that model. 3. Roll six D6: for each 4+, that enemy unit suffers 1 mortal wound (06.02).",
+                        "$text": "When\nYour Shooting phase.\n\nTarget\nOne friendly unengaged EXPLOSIVES/GRENADES unit that is eligible to shoot and did not make an advance move this turn.\n\nEffect\nResolve the following sequence: 1. Select one EXPLOSIVES/GRENADES model in your unit. 2. Select one unengaged enemy unit within 8\" of and visible to that model. 3. Roll six D6: for each 4+, that enemy unit suffers 1 mortal wound (06.02).",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157672,6 +157882,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "4cb0-7f58-6934-e429", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157695,7 +157906,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\nWhen\nStart of your opponent’s Shooting phase.\n\nTarget\nOne friendly SMOKE unit.\n\nEffect\nUntil the end of the phase, each time an attack targets either your SMOKE unit, or a unit that is not fully visible to the attacking model because of one or more models in your SMOKE unit, the target has the benefit of cover against that attack (13.08).",
+                        "$text": "When\nStart of your opponent’s Shooting phase.\n\nTarget\nOne friendly SMOKE unit.\n\nEffect\nUntil the end of the phase, each time an attack targets either your SMOKE unit, or a unit that is not fully visible to the attacking model because of one or more models in your SMOKE unit, the target has the benefit of cover against that attack (13.08).",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157708,6 +157919,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Charge Phase", "id": "7ad9-700d-f132-7c4e", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157731,7 +157943,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Charge Phase\n\n\nWhen\nEnd of your opponent’s Charge phase.\n\n\nTarget\nOne friendly unengaged unit within 12\" of one or more enemy units. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit.\n\n\nEffect\nResolve a charge with your unit (11.02). While doing so, before making the charge roll, you must select one of the following modes:\n\n\nLeap to Defend: When selecting charge targets, you can only select enemy units that made a charge move this phase and are within the maximum distance.\n+1 CP\nInto the Fray:\nWhen making the charge roll, if the result is greater than 6 (after modifiers), change it to 6.\nWhen selecting charge targets, you can select any enemy units that are within 6\" of your unit and within the maximum distance.",
+                        "$text": "When\nEnd of your opponent’s Charge phase.\n\nTarget\nOne friendly unengaged unit within 12\" of one or more enemy units. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit.\n\nEffect\nResolve a charge with your unit (11.02). While doing so, before making the charge roll, you must select one of the following modes:\n\nLeap to Defend: When selecting charge targets, you can only select enemy units that made a charge move this phase and are within the maximum distance.\n+1 CP\nInto the Fray:\nWhen making the charge roll, if the result is greater than 6 (after modifiers), change it to 6.\nWhen selecting charge targets, you can select any enemy units that are within 6\" of your unit and within the maximum distance.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157744,6 +157956,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Charge Phase", "id": "6634-e124-644c-fbcb", "hidden": false, "primary": false, "targetId": "120d-ab32-b046-072f"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157767,7 +157980,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Charge Phase\n\nWhen\nYour Charge phase, just after a friendly MONSTER/VEHICLE unit ends a charge move.\n\nTarget\nThat MONSTER/VEHICLE unit\n\nEffect\nResolve the following sequence:\n\n1. Select one enemy unit engaged with your unit.\n\n2. Select one model in your unit engaged with that enemy unit.\n\n3. Roll a number of D6 equal to the T characteristic of that model: for each 1, your unit suffers 1 mortal wound; for each 5+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds per unit)",
+                        "$text": "When\nYour Charge phase, just after a friendly MONSTER/VEHICLE unit ends a charge move.\n\nTarget\nThat MONSTER/VEHICLE unit\n\nEffect\nResolve the following sequence:\n\n1. Select one enemy unit engaged with your unit.\n\n2. Select one model in your unit engaged with that enemy unit.\n\n3. Roll a number of D6 equal to the T characteristic of that model: for each 1, your unit suffers 1 mortal wound; for each 5+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds per unit)",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157780,6 +157993,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "492d-f628-8ba6-8928", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157803,7 +158017,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight phase, just after a friendly CHARACTER unit is selected to fight.\n\n\n\\Target\nThat CHARACTER unit.\n\n\nEffect\nSelect one CHARACTER model in your unit. Until the end of the phase, that model’s melee weapons have the [PRECISION] ability.",
+                        "$text": "When\nFight phase, just after a friendly CHARACTER unit is selected to fight.\n\n\nTarget\nThat CHARACTER unit.\n\n\nEffect\nSelect one CHARACTER model in your unit. Until the end of the phase, that model’s melee weapons have the [PRECISION] ability.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157816,6 +158030,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "ebbb-4a78-3797-61cc", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157839,7 +158054,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Fight Phase\n\n\nWhen\nFight step of your opponent’s Fight phase, just after an enemy unit has resolved its attacks.\n\n\nTarget\nOne friendly unit that is eligible to fight.\n\n\nEffect\nUntil the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight (12.04).",
+                        "$text": "When\nFight step of your opponent’s Fight phase, just after an enemy unit has resolved its attacks.\n\nTarget\nOne friendly unit that is eligible to fight.\n\nEffect\nUntil the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight (12.04).",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157886,6 +158101,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Command Phase", "id": "944e-0483-2ed7-4b1c", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157909,7 +158125,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Command Phase\n\n\nWhen\nEnd of your opponent's Fight phase.\n\n\nTarget\nA friendly Fly unit on an objective that you control or is uncontrolled.\n\n\nEffect\nThat objective is secured.",
+                        "$text": "When\nEnd of your opponent's Fight phase.\n\n\nTarget\nA friendly Fly unit on an objective that you control or is uncontrolled.\n\n\nEffect\nThat objective is secured.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157922,6 +158138,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "f7be-5125-e186-1dcf", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157945,7 +158162,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting Phase\n\n\nWhen\nYour Shooting phase, when a friendly Aircraft unit shoots.\n\n\nTarget\nThat Aircraft unit.\n\n\nEffect\nThis units attacks have -1 AP and +1 to wound when targeting enemy Monster/Vehicle units.",
+                        "$text": "When\nYour Shooting phase, when a friendly Aircraft unit shoots.\n\n\nTarget\nThat Aircraft unit.\n\n\nEffect\nThis units attacks have -1 AP and +1 to wound when targeting enemy Monster/Vehicle units.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -157958,6 +158175,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Movement Phase", "id": "fdae-75a4-8d42-1444", "hidden": false, "primary": false, "targetId": "bd70-c548-1a9c-76da"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -157981,7 +158199,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Movement Phase\n\n\nWhen\nYour Movement phase, when a friendly unit disembarks a friendly Aircraft unit.\n\n\nTarget\nThat disembarking unit.\n\n\nEffect\nYour unit is still eligible to charge this turn, and has +1S in melee if the Assault Doctrine is active for that unit.",
+                        "$text": "When\nYour Movement phase, when a friendly unit disembarks a friendly Aircraft unit.\n\n\nTarget\nThat disembarking unit.\n\n\nEffect\nYour unit is still eligible to charge this turn, and has +1S in melee if the Assault Doctrine is active for that unit.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -158028,6 +158246,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "292d-3e54-525c-da2c", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -158064,6 +158283,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Command Phase", "id": "af77-c237-ff3a-b124", "hidden": false, "primary": false, "targetId": "d598-45dd-1bb4-4ed3"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -158100,6 +158320,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Fight Phase", "id": "0194-e997-50e7-7c9c", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"},
+                  {"name": "Shooting Phase", "id": "0252-9418-8b96-72ed", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -158136,6 +158360,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "b6fb-a485-3d5f-8100", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -158172,6 +158397,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "20c0-39b5-0457-405a", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -158208,6 +158434,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "9cf4-ac58-0606-9b13", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -158278,6 +158505,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "a68e-4b8b-9c5d-f1dd", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -158314,6 +158542,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Fight Phase", "id": "2d59-47d7-6257-db63", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -158350,6 +158579,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "50d1-065c-3c3a-d277", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "bd2d-3ccf-50d8-b643", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -158386,6 +158619,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "c32f-65ba-4ef3-04ea", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -158422,6 +158656,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Shooting Phase", "id": "ad14-62d9-8ec4-79bf", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -158458,6 +158693,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "Shooting Phase", "id": "3d8e-ed1b-c504-d615", "hidden": false, "primary": false, "targetId": "d363-8d13-557a-bc87"},
+                  {"name": "Fight Phase", "id": "5e25-a7f9-44d7-03c3", "hidden": false, "primary": false, "targetId": "0422-cd55-c5a1-f2d9"}
+                ],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -158481,7 +158720,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Shooting & Fight Phase\n\nWhen\nYour opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Astartes unit.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nAttacks that target your unit have -1 AP until that enemy unit has attacked.",
+                        "$text": "When\nYour opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Astartes unit.\n\nTarget\nThat Adeptus Astartes unit.\n\nEffect\nAttacks that target your unit have -1 AP until that enemy unit has attacked.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]

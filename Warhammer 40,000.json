@@ -1259,7 +1259,12 @@
       {"name": "Allies: Tyranids", "id": "747a-c6a9-6f4f-7f09", "hidden": false},
       {"name": "Custom Units", "id": "e875-4d09-70f8-e315", "hidden": true},
       {"name": "Faction: Carcharodon Astra", "id": "5905-a1dc-cf9f-8154", "hidden": false},
-      {"name": "Faction: Minotaurs", "id": "11b4-bc2a-3abd-dd4c", "hidden": false}
+      {"name": "Faction: Minotaurs", "id": "11b4-bc2a-3abd-dd4c", "hidden": false},
+      {"name": "Fight Phase", "id": "0422-cd55-c5a1-f2d9", "hidden": false},
+      {"name": "Command Phase", "id": "d598-45dd-1bb4-4ed3", "hidden": false},
+      {"name": "Shooting Phase", "id": "d363-8d13-557a-bc87", "hidden": false},
+      {"name": "Movement Phase", "id": "bd70-c548-1a9c-76da", "hidden": false},
+      {"name": "Charge Phase", "id": "120d-ab32-b046-072f", "hidden": false}
     ],
     "costTypes": [
       {
