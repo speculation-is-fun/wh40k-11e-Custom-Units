@@ -4878,7 +4878,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "categoryLinks": [{"name": "Melee Weapon", "id": "dede-e335-e069-ac22", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+                "categoryLinks": [
+                  {"name": "Melee Weapon", "id": "dede-e335-e069-ac22", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"},
+                  {"name": "Power Weapon", "id": "ccc4-3b67-eb30-19cd", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}
+                ],
                 "constraints": [
                   {"id": "e1fe-a6b8-524e-90fd", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "ce1-1619-e5ce-a093", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}

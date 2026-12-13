@@ -9124,7 +9124,10 @@
         "comment": "A6 WS2+ S5",
         "import": true,
         "type": "upgrade",
-        "categoryLinks": [{"name": "Melee Weapon", "id": "ba13-b8e9-e482-8de7", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+        "categoryLinks": [
+          {"name": "Melee Weapon", "id": "ba13-b8e9-e482-8de7", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"},
+          {"name": "Power Weapon", "id": "7911-15a3-7ecf-ecf1", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}
+        ],
         "constraints": [{"id": "5bec-8090-5b94-257", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "infoLinks": [{"name": "Twin-linked", "id": "7de1-fc01-f599-3e52", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
         "profiles": [
@@ -14183,6 +14186,7 @@
         "comment": "A4 WS3+ S4",
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Power Weapon", "id": "ec2c-cd05-63dc-9d42", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
         "infoLinks": [{"name": "Twin-linked", "id": "deb4-c572-667f-1500", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
         "profiles": [
           {
@@ -19504,6 +19508,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Power Weapon", "id": "0b06-cb9c-84e4-ed42", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                     "constraints": [
                       {"id": "846c-bc2e-a2d7-38d2-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "846c-bc2e-a2d7-38d2-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -19707,6 +19712,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Power Weapon", "id": "d593-cb21-3d74-ea6d", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
                         "infoLinks": [{"name": "Twin-linked", "id": "5ca1-e30c-9d7d-2e4b", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
                         "profiles": [
                           {
@@ -21278,6 +21284,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Power Weapon", "id": "676a-88e9-e02b-475c", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
         "infoLinks": [{"name": "Twin-linked", "id": "f558-83c-1b37-8f6", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
         "profiles": [
           {
@@ -47213,6 +47220,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Bolt Weapon", "id": "6813-0505-fed4-5901", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                         "entryLinks": [{"name": "Weapon Upgrades", "id": "de6d-4f79-8b35-e14b", "hidden": false, "import": true, "targetId": "8cf2-a48c-58d2-cb4e", "type": "selectionEntryGroup"}],
                         "profiles": [
                           {
@@ -47244,7 +47252,7 @@
       {
         "name": "Lieutenant in Reiver Armour",
         "id": "6dfd-beb0-5b01-b21e",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "model",
         "associations": [
@@ -48030,7 +48038,10 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "categoryLinks": [{"name": "Ranged Weapon", "id": "dbf3-e042-4561-2f4b", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
+                    "categoryLinks": [
+                      {"name": "Ranged Weapon", "id": "dbf3-e042-4561-2f4b", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"},
+                      {"name": "Bolt Weapon", "id": "9df3-391b-db3d-2e4b", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}
+                    ],
                     "constraints": [{"id": "0828-84e7-ad47-3a80", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [{"name": "Weapon Upgrades", "id": "86cc-e4c4-48fa-acd7", "hidden": false, "import": true, "targetId": "8cf2-a48c-58d2-cb4e", "type": "selectionEntryGroup"}],
                     "infoLinks": [
@@ -71748,6 +71759,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Power Weapon", "id": "aa59-517a-d4a7-e3b3", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
         "infoLinks": [{"name": "Twin-linked", "id": "733f-787a-d833-e4cf", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
         "profiles": [
           {
@@ -71910,7 +71922,10 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "categoryLinks": [{"name": "Melee Weapon", "id": "fcf4-2e5c-1465-d749", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
+        "categoryLinks": [
+          {"name": "Melee Weapon", "id": "fcf4-2e5c-1465-d749", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"},
+          {"name": "Power Weapon", "id": "2b4d-ebcb-817d-4e30", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}
+        ],
         "infoLinks": [{"name": "Twin-linked", "id": "de01-b60a-96ee-61b7", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
         "profiles": [
           {
@@ -94268,6 +94283,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Bolt Weapon", "id": "5115-7b15-749a-7538", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                         "entryLinks": [{"name": "Weapon Upgrades", "id": "9468-5473-2b4c-aaba", "hidden": false, "import": true, "targetId": "8cf2-a48c-58d2-cb4e", "type": "selectionEntryGroup"}],
                         "profiles": [
                           {
@@ -94796,6 +94812,15 @@
                         "entryLinks": [
                           {"name": "Weapon Modifications", "id": "25b1-7d53-0739-6614", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
+                      },
+                      {
+                        "name": "Thunder Hammer",
+                        "id": "9e9c-cf1e-9b53-86f2",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3acf-2a72-a5a2-84a2",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
                       }
                     ],
                     "modifiers": [
@@ -94858,6 +94883,15 @@
                         "entryLinks": [
                           {"name": "Weapon Modifications", "id": "5444-6c47-d385-f3d6", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
+                      },
+                      {
+                        "name": "Plasma pistol",
+                        "id": "0085-e7d4-91b4-6000",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "25c2-104f-fa0c-809e",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
                       }
                     ],
                     "modifiers": [
@@ -94888,6 +94922,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Bolt Weapon", "id": "b774-b583-b5b9-5d86", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                         "constraints": [{"id": "2c9e-b312-b1f2-1f0b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "entryLinks": [
                           {"name": "Weapon Modifications", "id": "00a5-4fd4-8239-b3da", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
@@ -95103,7 +95138,7 @@
                             "characteristics": [
                               {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
                               {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
+                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                               {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                               {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
@@ -95664,6 +95699,7 @@
                         "import": true,
                         "targetId": "e1b5-a74f-b2ec-c7ed",
                         "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}],
                         "entryLinks": [
                           {"name": "Weapon Modifications", "id": "ef72-09dc-8b7e-3fa9", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
@@ -95675,6 +95711,7 @@
                         "import": true,
                         "targetId": "eafc-b80a-2dee-6c84",
                         "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}],
                         "entryLinks": [
                           {"name": "Weapon Modifications", "id": "a21c-860f-994b-a178", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
@@ -95686,8 +95723,21 @@
                         "import": true,
                         "targetId": "36aa-c29e-8f8-c662",
                         "type": "selectionEntry",
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": -5}],
                         "entryLinks": [
                           {"name": "Weapon Modifications", "id": "150a-342f-b887-2514", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      },
+                      {
+                        "name": "Power Dagger",
+                        "id": "7a65-8eb7-5d83-0b04",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "86ee-de2b-9b29-be9e",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "3f99-e249-b9cb-df6a", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "d613-6e46-a7e4-32c4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                         ]
                       }
                     ],
@@ -95781,6 +95831,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Bolt Weapon", "id": "80e0-c174-dd06-222b", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                         "constraints": [{"id": "2f7f-67f4-0492-64c0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "entryLinks": [
                           {"name": "Weapon Modifications", "id": "442f-a6c0-f34c-a14a", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
@@ -97615,11 +97666,11 @@
             "sortIndex": 3,
             "entryLinks": [
               {
-                "name": "Combat Knife",
+                "name": "Power Dagger",
                 "id": "2b3d-1576-9951-0f12",
                 "hidden": false,
                 "import": true,
-                "targetId": "05f0-0765-b156-08af",
+                "targetId": "86ee-de2b-9b29-be9e",
                 "type": "selectionEntry",
                 "constraints": [
                   {"id": "1118-f38e-9874-cae2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
@@ -118278,6 +118329,14 @@
                 "scope": "force",
                 "type": "increment",
                 "value": 1
+              },
+              {
+                "affects": "self.entries.group.recursive.cb29-f4bb-ff15-6b11.profiles.Melee Weapons",
+                "field": "ab33-d393-96ce-ccba",
+                "position": "",
+                "scope": "force",
+                "type": "increment",
+                "value": 1
               }
             ],
             "rules": [
@@ -118763,6 +118822,14 @@
                     "value": 1
                   }
                 ]
+              },
+              {
+                "affects": "self.entries.group.recursive.profiles.Ranged Weapons",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "force",
+                "skipIfPresent": "Assault",
+                "type": "append",
+                "value": "Assault"
               }
             ],
             "rules": [
@@ -118881,6 +118948,14 @@
                     "value": 1
                   }
                 ]
+              },
+              {
+                "affects": "self.entries.group.recursive.profiles.Ranged Weapons",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "force",
+                "skipIfPresent": "Heavy",
+                "type": "append",
+                "value": "Heavy"
               }
             ],
             "rules": [
@@ -127366,12 +127441,12 @@
                   }
                 ],
                 "modifiers": [
-                  {"affects": "cb29-f4bb-ff15-6b11.profiles.Ranged Weapons", "field": "9896-9419-16a1-92fc", "scope": "parent", "type": "increment", "value": 6},
+                  {"affects": "cb29-f4bb-ff15-6b11.profiles.Ranged Weapons", "field": "9896-9419-16a1-92fc", "type": "increment", "value": 6},
                   {
                     "field": "hidden",
                     "type": "set",
                     "value": true,
-                    "conditions": [{"childId": "cb29-f4bb-ff15-6b11", "childName": "Plasma", "field": "selections", "scope": "self", "shared": true, "type": "notInstanceOf", "value": 1}]
+                    "conditions": [{"childId": "cb29-f4bb-ff15-6b11", "childName": "Plasma", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1}]
                   }
                 ],
                 "profiles": [
@@ -127459,7 +127534,7 @@
                         "childName": "Hellblaster Squad",
                         "field": "selections",
                         "includeChildSelections": false,
-                        "scope": "self",
+                        "scope": "ancestor",
                         "shared": true,
                         "type": "notInstanceOf",
                         "value": 1
@@ -127643,7 +127718,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Forge-Wright model only. Friendly -wing units within 6\" of this model get +1 to hit rolls, +1 S, and -1 AP",
+                        "$text": "Forge-Wright model only. (Once per phase, per model) Select one friendly Ironwing unit within 6\" of this model. That unit gets +1 to hit rolls, +1 S, and -1 AP for the rest of the phase.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -128110,10 +128185,26 @@
                     "value": true,
                     "conditionGroups": [
                       {
-                        "type": "and",
+                        "type": "or",
                         "conditions": [
-                          {"childId": "4c18-f5ae-8c3a-15b0", "childName": "Eskaton", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1},
-                          {"childId": "9cfd-1c32-585f-7d5c", "childName": "Character", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1}
+                          {
+                            "childId": "7a75-0338-6c2c-7dd7",
+                            "childName": "Eskaton in Terminator Armor [Custom Units]",
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "shared": true,
+                            "type": "notInstanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "0684-26ab-76a8-8fe4",
+                            "childName": "Eskaton [Custom Units]",
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "shared": true,
+                            "type": "notInstanceOf",
+                            "value": 1
+                          }
                         ]
                       }
                     ]
@@ -128129,7 +128220,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "(Once per Battle) Eskaton model only. In your shooting phase in the 2nd, 3rd, or 4th battle round, you can use this ability.\n\n\nEvery unit within 6\" of the center objective(s) must take a Leadership test at -2. On a success that unit takes 1D6 Mortal Wounds. On a failed test, that unit is battle-shocked and takes 3D3 Mortal Wounds. On a 2 that unit is battle shocked and takes 5D3 Mortal Wounds",
+                        "$text": "(Once per Battle) Eskaton model only. In your shooting phase in the 2nd, 3rd, or 4th battle round, you can use this ability.\n\n\nEvery unit within 6\" of the center objective(s) must take a Leadership test at -2. On a success that unit takes 1D3 Mortal Wounds. On a failed test, that unit is battle-shocked and takes 2D3 Mortal Wounds. On a 2 that unit is battle shocked and takes 3D3 Mortal Wounds",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -128219,7 +128310,7 @@
                   },
                   {
                     "affects": "self.entries.group.recursive.profiles.Ranged Weapons",
-                    "field": "893f-9000-ccf7-648e",
+                    "field": "7f1b-8591-2fcf-d01c",
                     "join": ", ",
                     "scope": "parent",
                     "skipIfPresent": "Assault",
@@ -128428,7 +128519,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Adeptus Astartes model only. This unit has 5+ InSv and friendly Adeptus Astartes units within 6\" of this model have a 6+ InSv when the Tactical Doctrine is active for this unit",
+                        "$text": "Adeptus Astartes model only. This unit has 5+ InSv and friendly Adeptus Astartes Infantry or Adeptus Astartes Mounted units within 6\" of this model have a 6+ InSv when the Tactical Doctrine is active for this unit",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -130129,9 +130220,7 @@
                     "affects": "self.entries.group.recursive.d218-baab-30ac-67f9.profiles.Ranged Weapons",
                     "field": "7f1b-8591-2fcf-d01c",
                     "join": ", ",
-                    "scope": "parent",
-                    "skipIfPresent": "Sustained Hits 1: non-Monster/Vehicle",
-                    "type": "cumulative-add",
+                    "type": "append",
                     "value": "Devastating Wounds"
                   },
                   {

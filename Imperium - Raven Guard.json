@@ -214,6 +214,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Power Weapon", "id": "3b5f-2b58-c069-2bed", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
             "constraints": [
               {"id": "85e2-58ed-992b-9901", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "ded4-cfd8-9dfa-462", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -363,6 +364,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [{"name": "Power Weapon", "id": "eade-aeba-7b56-8d3f", "hidden": false, "primary": false, "targetId": "72a2-ff76-451c-9d12"}],
             "constraints": [
               {"id": "67c9-75e2-4632-2059-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "67c9-75e2-4632-2059-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}

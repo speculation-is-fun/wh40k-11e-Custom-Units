@@ -410,8 +410,7 @@
                     "sortIndex": 8,
                     "type": "instanceOf",
                     "value": 1
-                  },
-                  {"childId": "5179-8ede-45e3-49a2", "childName": "Tacticus", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                  }
                 ]
               }
             ]
