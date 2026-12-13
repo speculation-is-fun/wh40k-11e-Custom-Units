@@ -17520,10 +17520,10 @@
                         "typeName": "Melee Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                          {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                          {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
                           {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
                           {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
-                          {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+                          {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
                           {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
                           {"name": "Keywords", "$text": "Cleave, Devastating Wounds, Precision", "typeId": "893f-9000-ccf7-648e"}
                         ]
@@ -17617,7 +17617,7 @@
                         "typeName": "Melee Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                          {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                          {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
                           {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
                           {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                           {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
@@ -17734,7 +17734,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
@@ -17797,7 +17797,7 @@
                         "typeName": "Melee Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                          {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                          {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
                           {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
                           {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                           {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
@@ -18063,7 +18063,7 @@
                         "typeName": "Melee Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                          {"name": "A", "$text": "7", "typeId": "2337-daa1-6682-b110"},
+                          {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
                           {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
                           {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
                           {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
@@ -18177,7 +18177,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
@@ -18332,7 +18332,7 @@
                             "typeName": "Melee Weapons",
                             "characteristics": [
                               {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
                               {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
                               {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                               {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
@@ -18351,7 +18351,6 @@
                         "categoryLinks": [{"name": "Bolt Weapon", "id": "5bff-defc-b397-a9fe", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                         "constraints": [{"id": "16a3-d6a2-ea89-579a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "infoLinks": [
-                          {"name": "Precision", "id": "bd5c-2356-972b-29a9", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
                           {"name": "Close-quarters", "id": "87f7-5f97-45ad-eee9", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
                           {"name": "Devastating Wounds", "id": "02c5-7cbc-d5ec-c022", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
                           {"name": "Rapid Fire", "id": "becb-cc83-e14e-e61f", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}
@@ -18370,7 +18369,7 @@
                               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Precision, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                              {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
                             ]
                           }
                         ]
@@ -18756,7 +18755,7 @@
                             "typeName": "Melee Weapons",
                             "characteristics": [
                               {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
                               {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
                               {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                               {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
@@ -18895,7 +18894,7 @@
                             "typeName": "Ranged Weapons",
                             "characteristics": [
                               {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
                               {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
                               {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
@@ -18995,7 +18994,7 @@
                             "typeName": "Melee Weapons",
                             "characteristics": [
                               {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
                               {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
                               {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                               {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
