@@ -1971,7 +1971,7 @@
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "18", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "D6+3", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "D", "$text": "D3+6", "typeId": "a354-c1c8-a745-f9e3"},
                           {"name": "Keywords", "$text": "Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       },
@@ -1983,12 +1983,12 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "D6+3", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "D3+3", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Blast 2", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -2029,9 +2029,9 @@
                           {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Melta 2", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Melta 3", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -3263,6 +3263,9 @@
                     "import": true,
                     "type": "upgrade",
                     "categoryLinks": [{"name": "Melta Weapon", "id": "625e-896e-2b97-02a5", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}],
+                    "entryLinks": [
+                      {"name": "Weapon Modifications", "id": "4340-9886-a783-71a9", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                    ],
                     "infoLinks": [{"name": "Melta", "id": "495c-39a2-3a27-c71c", "hidden": false, "targetId": "7cdb-fb99-44a9-8849", "type": "rule"}],
                     "profiles": [
                       {
@@ -4936,9 +4939,9 @@
                     "characteristics": [
                       {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
                       {"name": "A", "$text": "12", "typeId": "3bb-c35f-f54-fb08"},
-                      {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "AP", "$text": "1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Sustained Hits 2", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
@@ -4975,12 +4978,12 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "2D6", "typeId": "3bb-c35f-f54-fb08"},
-                      {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "A", "$text": "7", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Blast 2", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   }
                 ]
@@ -5010,6 +5013,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "c04d-9389-9c57-2493", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-5 wounds remaining", "id": "800-fd43-56f0-526e", "hidden": false, "targetId": "3106-d752-30b8-b24d", "type": "profile"},
           {
@@ -5058,23 +5062,6 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "0a82-2ca2-6290-7d07",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
               }
             ]
           }
@@ -5467,6 +5454,7 @@
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "cae3-b5f1-d902-48ae", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-5 wounds remaining", "id": "3a18-ed73-d0f8-c14d", "hidden": false, "targetId": "3106-d752-30b8-b24d", "type": "profile"},
           {
@@ -5515,23 +5503,6 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "0a82-2ca2-6290-7d07",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
               }
             ]
           }
@@ -7889,6 +7860,7 @@
                     "type": "selectionEntryGroup"
                   }
                 ],
+                "infoLinks": [{"name": "Rapid Fire", "id": "34eb-6824-c80e-67bc", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}],
                 "profiles": [
                   {
                     "name": "Boltgun",
@@ -7898,12 +7870,12 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                      {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "Keywords", "$text": "Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   }
                 ]
@@ -7959,6 +7931,30 @@
                   {"id": "74d8-2a6d-ed53-87b3", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "8cdf-3e1a-5dbe-6266", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
+                "entryLinks": [
+                  {
+                    "name": "Laser Destroyer",
+                    "id": "11e7-2ba1-b9eb-3662",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "d37e-a9c2-b3fa-4643",
+                    "type": "selectionEntry",
+                    "entryLinks": [
+                      {"name": "Weapon Modifications", "id": "f2bf-1b28-ac25-052a", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                    ]
+                  },
+                  {
+                    "name": "Quad Heavy Bolter",
+                    "id": "150e-7b0f-ff04-1202",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "a961-df10-fce4-7cc2",
+                    "type": "selectionEntry",
+                    "entryLinks": [
+                      {"name": "Weapon Modifications", "id": "8927-f89e-f64f-6161", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                    ]
+                  }
+                ],
                 "selectionEntries": [
                   {
                     "name": "Graviton cannon",
@@ -7992,90 +7988,12 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "D6", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Anti-Vehicle 2+, Blast, Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Laser destroyer",
-                    "id": "2096-1d75-f788-326",
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "entryLinks": [
-                      {
-                        "name": "Weapon Modifications",
-                        "id": "57fe-307a-b0a3-1364",
-                        "flatten": false,
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "f9da-852a-d7f0-92e9",
-                        "type": "selectionEntryGroup"
-                      }
-                    ],
-                    "infoLinks": [{"name": "Heavy", "id": "3bf7-b67b-e096-1987", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"}],
-                    "profiles": [
-                      {
-                        "name": "Laser destroyer",
-                        "id": "b200-67e2-d824-6bfd",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
-                          {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                          {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "D3+4", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Quad heavy bolter",
-                    "id": "81b-3440-e7a1-cd0b",
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "entryLinks": [
-                      {
-                        "name": "Weapon Modifications",
-                        "id": "a4c4-75a4-66ac-32d1",
-                        "flatten": false,
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "f9da-852a-d7f0-92e9",
-                        "type": "selectionEntryGroup"
-                      }
-                    ],
-                    "infoLinks": [
-                      {"name": "Heavy", "id": "757b-af0a-ead2-b8ae", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"},
-                      {"name": "Twin-linked", "id": "20d1-855-59b9-eb7c", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"},
-                      {"name": "Sustained Hits", "id": "c505-f99e-2d4d-d30e", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}
-                    ],
-                    "profiles": [
-                      {
-                        "name": "Quad heavy bolter",
-                        "id": "d879-7373-cfcb-a8d0",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
-                          {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                          {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Heavy, Twin-linked, Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Anti-Vehicle 2+, Blast 2, Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -8131,7 +8049,7 @@
                           {"name": "A", "$text": "D6+4", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
                           {"name": "Keywords", "$text": "Blast, Heavy, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
@@ -8892,7 +8810,7 @@
                       {"name": "S", "$text": "14", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                       {"name": "D", "$text": "D3+3", "typeId": "3254-9fe6-d824-513e"},
-                      {"name": "Keywords", "$text": "Anti-VEHICLE 3+", "typeId": "893f-9000-ccf7-648e"}
+                      {"name": "Keywords", "$text": "\n", "typeId": "893f-9000-ccf7-648e"}
                     ]
                   }
                 ]
@@ -8934,8 +8852,8 @@
                       {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
                       {"name": "A", "$text": "5", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                      {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Melta 2", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
@@ -9988,50 +9906,20 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "modifiers": [{"field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
-                    "selectionEntries": [
+                    "entryLinks": [
                       {
-                        "name": "Quad heavy bolter",
-                        "id": "123b-9895-596e-bea1",
+                        "name": "Quad Heavy Bolter",
+                        "id": "7cf9-6d2c-49be-3bb7",
                         "hidden": false,
                         "import": true,
-                        "type": "upgrade",
+                        "targetId": "a961-df10-fce4-7cc2",
+                        "type": "selectionEntry",
                         "constraints": [
-                          {"id": "6094-b31c-b9b7-4196", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "717a-d717-89ce-f0df", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "9df3-31e8-3bdf-3a63", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "1e73-8763-658c-5a63", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                         ],
                         "entryLinks": [
-                          {
-                            "name": "Weapon Modifications",
-                            "id": "c643-b76d-b2f7-2a6b",
-                            "flatten": false,
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
-                          }
-                        ],
-                        "infoLinks": [
-                          {"name": "Twin-linked", "id": "57a9-163e-e032-2bb7", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"},
-                          {"name": "Sustained Hits", "id": "f5fc-6b00-6df2-4b2e", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}
-                        ],
-                        "profiles": [
-                          {
-                            "name": "Quad heavy bolter",
-                            "id": "a6cb-3a0f-81a1-cdf3",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Twin-linked, Sustained Hits 1", "typeId": "7f1b-8591-2fcf-d01c"}
-                            ]
-                          }
+                          {"name": "Weapon Modifications", "id": "7fd1-7adf-7fe3-3f88", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
                       }
                     ]
@@ -10262,8 +10150,8 @@
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+                      {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Blast 1", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   }
                 ]
@@ -10577,8 +10465,8 @@
                       {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "16", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "D6+3", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "D3+6", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   }
@@ -11283,7 +11171,7 @@
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   }
@@ -11336,38 +11224,12 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "72\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "2D6", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "A", "$text": "7", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                      {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
-                    ],
-                    "modifiers": [
-                      {
-                        "field": "3bb-c35f-f54-fb08",
-                        "join": "",
-                        "type": "append",
-                        "value": "+0",
-                        "conditionGroups": [
-                          {
-                            "type": "or",
-                            "conditions": [
-                              {"childId": "2801-9f1c-645d-cb3d", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atLeast", "value": 1},
-                              {
-                                "childId": "4c77-bf52-15d1-5080",
-                                "childName": "The Tyrant's Standard",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "root-entry",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
-                          }
-                        ]
-                      }
+                      {"name": "Keywords", "$text": "Blast 2", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   }
                 ]
@@ -11525,45 +11387,20 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "selectionEntries": [
+                    "entryLinks": [
                       {
-                        "name": "Quad lascannon",
-                        "id": "2a94-e17c-f8fb-bb9f",
+                        "name": "Quad Lascannon",
+                        "id": "75f9-8d68-66d3-ac4d",
                         "hidden": false,
                         "import": true,
-                        "type": "upgrade",
+                        "targetId": "8fd3-d46b-789b-b622",
+                        "type": "selectionEntry",
                         "constraints": [
-                          {"id": "e7d2-44e2-81c1-0143", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "fc78-d5ec-9e76-2f1d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "eea0-64a0-a392-614d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "4235-617d-0cc7-404d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                         ],
                         "entryLinks": [
-                          {
-                            "name": "Weapon Modifications",
-                            "id": "b979-77bc-1834-488e",
-                            "flatten": false,
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
-                          }
-                        ],
-                        "profiles": [
-                          {
-                            "name": "Quad lascannon",
-                            "id": "a2b3-dfdd-7d61-625c",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
-                            ]
-                          }
+                          {"name": "Weapon Modifications", "id": "d699-ae70-4b45-0d2e", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
                       }
                     ]
@@ -11574,46 +11411,20 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "selectionEntries": [
+                    "entryLinks": [
                       {
-                        "name": "Laser destroyer",
-                        "id": "7872-97d6-2ff-3a79",
+                        "name": "Laser Destroyer",
+                        "id": "c820-20f4-c4d8-1275",
                         "hidden": false,
                         "import": true,
-                        "type": "upgrade",
+                        "targetId": "d37e-a9c2-b3fa-4643",
+                        "type": "selectionEntry",
                         "constraints": [
-                          {"id": "abe2-996f-17e1-83d7", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "b6b8-c184-3201-c70d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "ee0e-ad22-0fa7-0533", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "0dc0-47d5-4097-b975", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                         ],
                         "entryLinks": [
-                          {
-                            "name": "Weapon Modifications",
-                            "id": "6ee6-fb51-904e-2f6e",
-                            "flatten": false,
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
-                          }
-                        ],
-                        "infoLinks": [{"name": "Heavy", "id": "ddcf-2d65-f009-9e82", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"}],
-                        "profiles": [
-                          {
-                            "name": "Laser destroyer",
-                            "id": "3886-5e76-97ce-3c98",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "D3+4", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
-                            ]
-                          }
+                          {"name": "Weapon Modifications", "id": "2c0a-3709-67b0-ffd0", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
                       }
                     ]
@@ -11624,40 +11435,20 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "modifiers": [{"field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
-                    "selectionEntries": [
+                    "entryLinks": [
                       {
-                        "name": "Quad heavy bolter",
-                        "id": "22cf-ff8d-e99f-4ec2",
+                        "name": "Quad Heavy Bolter",
+                        "id": "2919-ee34-5d55-caf7",
                         "hidden": false,
                         "import": true,
-                        "type": "upgrade",
+                        "targetId": "a961-df10-fce4-7cc2",
+                        "type": "selectionEntry",
                         "constraints": [
-                          {"id": "3904-2a92-6218-5bf7-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "3904-2a92-6218-5bf7-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "c327-2c7b-e3a8-2fda", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "cb3e-66b2-246c-0760", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                         ],
-                        "infoLinks": [
-                          {"name": "Rapid Fire", "id": "be4d-8582-a8a0-434a", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"},
-                          {"name": "Twin-linked", "id": "8f19-3ccd-a31c-1c79", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"},
-                          {"name": "Sustained Hits", "id": "af9a-30f7-8b42-93cf", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}
-                        ],
-                        "profiles": [
-                          {
-                            "name": "Quad heavy bolter",
-                            "id": "8b2d-edcf-9ff6-0a0c",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Rapid Fire 6, Sustained Hits 1, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
-                            ]
-                          }
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "7604-3f74-c5c9-9152", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
                       }
                     ]
@@ -11820,7 +11611,7 @@
                       {"name": "A", "$text": "D3+1", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "24", "typeId": "2229-f494-25db-c5d3"},
-                      {"name": "AP", "$text": "-5", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "12", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Blast, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
@@ -11979,46 +11770,20 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "modifiers": [{"field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
-                    "selectionEntries": [
+                    "entryLinks": [
                       {
-                        "name": "Quad lascannon",
-                        "id": "f1cc-ea5e-b57a-92bf",
+                        "name": "Quad Lascannon",
+                        "id": "03c0-24aa-aa06-53fd",
                         "hidden": false,
                         "import": true,
-                        "type": "upgrade",
+                        "targetId": "8fd3-d46b-789b-b622",
+                        "type": "selectionEntry",
                         "constraints": [
-                          {"id": "8936-5ffe-5beb-18e1", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "9545-9659-699f-125d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "521b-09f9-0e28-46e4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "9ea6-b2ec-f1eb-cbb4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                         ],
                         "entryLinks": [
-                          {
-                            "name": "Weapon Modifications",
-                            "id": "9cfe-11ef-43c2-75a5",
-                            "flatten": false,
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
-                          }
-                        ],
-                        "profiles": [
-                          {
-                            "name": "Quad lascannon",
-                            "id": "c6a8-a0c9-e47c-db0a",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
-                            ]
-                          }
+                          {"name": "Weapon Modifications", "id": "7212-80b4-b6cc-915b", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
                       }
                     ]
@@ -12029,46 +11794,20 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "selectionEntries": [
+                    "entryLinks": [
                       {
-                        "name": "Laser destroyer",
-                        "id": "354-1a1d-f6a2-50b0",
+                        "name": "Laser Destroyer",
+                        "id": "6e0c-9cc2-d532-44cc",
                         "hidden": false,
                         "import": true,
-                        "type": "upgrade",
+                        "targetId": "d37e-a9c2-b3fa-4643",
+                        "type": "selectionEntry",
                         "constraints": [
-                          {"id": "cb5-ab6f-1721-9ebf", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "78ef-4c0a-1dd0-9ac5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "bcbc-6e04-a226-a36e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "583e-3453-9c31-7d1e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                         ],
                         "entryLinks": [
-                          {
-                            "name": "Weapon Modifications",
-                            "id": "d705-64a0-849d-5fe1",
-                            "flatten": false,
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
-                          }
-                        ],
-                        "infoLinks": [{"name": "Heavy", "id": "b7e0-afc8-1a30-7d32", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"}],
-                        "profiles": [
-                          {
-                            "name": "Laser destroyer",
-                            "id": "7596-15ef-a2ba-86d5",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "D3+4", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
-                            ]
-                          }
+                          {"name": "Weapon Modifications", "id": "bca7-e1db-c3af-9b13", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
                       }
                     ]
@@ -15386,12 +15125,12 @@
             "typeName": "Ranged Weapons",
             "characteristics": [
               {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
-              {"name": "A", "$text": "D6", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
-              {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Blast 1", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
         ]
@@ -17203,6 +16942,7 @@
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
         ],
+        "entryLinks": [{"name": "Hexagrammaton", "id": "5ba3-82dd-839d-593f", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Damaged: 1-8 wounds remaining", "id": "ddae-0f46-6743-2e94", "hidden": false, "targetId": "4362-2036-1522-de2e", "type": "profile"},
           {
@@ -17232,23 +16972,6 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "0a82-2ca2-6290-7d07",
-            "conditions": [
-              {
-                "childId": "470a-6daa-9014-12df",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 0
               }
             ]
           },
@@ -19899,7 +19622,7 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "A", "$text": "5", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
@@ -19915,7 +19638,7 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "A", "$text": "5", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
@@ -19977,7 +19700,7 @@
                     "typeName": "Ranged Weapons",
                     "characteristics": [
                       {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
-                      {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
@@ -20819,45 +20542,20 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "selectionEntries": [
+                    "entryLinks": [
                       {
-                        "name": "Quad lascannon",
-                        "id": "b22a-2c04-f2fd-debd",
+                        "name": "Quad Lascannon",
+                        "id": "56d1-3698-8682-a46f",
                         "hidden": false,
                         "import": true,
-                        "type": "upgrade",
+                        "targetId": "8fd3-d46b-789b-b622",
+                        "type": "selectionEntry",
                         "constraints": [
-                          {"id": "3a4c-2a54-1c51-08d2", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "ac19-7756-4462-cf73", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "2f0d-7a7b-f6f1-130d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "c6fa-4d3d-b44b-3111", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                         ],
                         "entryLinks": [
-                          {
-                            "name": "Weapon Modifications",
-                            "id": "5ecd-2e4f-3764-115c",
-                            "flatten": false,
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
-                          }
-                        ],
-                        "profiles": [
-                          {
-                            "name": "Quad lascannon",
-                            "id": "71e3-b624-b991-84fa",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
-                            ]
-                          }
+                          {"name": "Weapon Modifications", "id": "e1bb-a6ac-1f68-e82b", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
                       }
                     ]
@@ -20868,46 +20566,20 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "selectionEntries": [
+                    "entryLinks": [
                       {
-                        "name": "Laser destroyer",
-                        "id": "b36c-56cb-a905-ce1f",
+                        "name": "Laser Destroyer",
+                        "id": "77f8-2c48-38d7-b509",
                         "hidden": false,
                         "import": true,
-                        "type": "upgrade",
+                        "targetId": "d37e-a9c2-b3fa-4643",
+                        "type": "selectionEntry",
                         "constraints": [
-                          {"id": "cc97-cbc3-afd0-7f67", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "2fa6-621e-efe5-ca31", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "bd0e-439d-a862-d4cd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "734b-737d-6c6a-1eae", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                         ],
                         "entryLinks": [
-                          {
-                            "name": "Weapon Modifications",
-                            "id": "653d-cfc4-9702-67a7",
-                            "flatten": false,
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
-                          }
-                        ],
-                        "infoLinks": [{"name": "Heavy", "id": "8e1b-5801-5f32-4aeb", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"}],
-                        "profiles": [
-                          {
-                            "name": "Laser destroyer",
-                            "id": "b816-73b5-1562-487d",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "D3+4", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
-                            ]
-                          }
+                          {"name": "Weapon Modifications", "id": "26fa-a495-7314-7cb3", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
                       }
                     ]
@@ -20918,40 +20590,20 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "modifiers": [{"field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
-                    "selectionEntries": [
+                    "entryLinks": [
                       {
-                        "name": "Quad heavy bolter",
-                        "id": "647b-6e91-7f5b-2543",
+                        "name": "Quad Heavy Bolter",
+                        "id": "b833-a551-2b50-a37d",
                         "hidden": false,
                         "import": true,
-                        "type": "upgrade",
+                        "targetId": "a961-df10-fce4-7cc2",
+                        "type": "selectionEntry",
                         "constraints": [
-                          {"id": "94f5-a2fa-16cc-a5af", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "3c40-1e6a-ba20-a1a6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "85a3-468a-6d9d-6f30", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "ae7a-bca7-b245-fdeb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                         ],
-                        "infoLinks": [
-                          {"name": "Rapid Fire", "id": "c1eb-d0bd-028f-2cd4", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"},
-                          {"name": "Twin-linked", "id": "5d25-0908-22b6-d56f", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"},
-                          {"name": "Sustained Hits", "id": "3738-a006-4c16-f394", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}
-                        ],
-                        "profiles": [
-                          {
-                            "name": "Quad heavy bolter",
-                            "id": "1b68-3ed6-23fc-afe2",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Rapid Fire 6, Sustained Hits 1, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
-                            ]
-                          }
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "6fa2-5b5d-b6fa-47de", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
                       }
                     ]
@@ -21311,45 +20963,20 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "selectionEntries": [
+                    "entryLinks": [
                       {
-                        "name": "Quad lascannon",
-                        "id": "da1d-c510-df4a-0b63",
+                        "name": "Quad Lascannon",
+                        "id": "15f9-157b-e70b-50ca",
                         "hidden": false,
                         "import": true,
-                        "type": "upgrade",
+                        "targetId": "8fd3-d46b-789b-b622",
+                        "type": "selectionEntry",
                         "constraints": [
-                          {"id": "babd-0d46-7ad3-202e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "7932-2b9b-b2cd-374e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "5548-aa94-c129-bae2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "23e1-78a0-914f-274a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                         ],
                         "entryLinks": [
-                          {
-                            "name": "Weapon Modifications",
-                            "id": "c2a6-ca23-b32a-f85c",
-                            "flatten": false,
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
-                          }
-                        ],
-                        "profiles": [
-                          {
-                            "name": "Quad lascannon",
-                            "id": "30dc-2b74-0b1d-085c",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
-                            ]
-                          }
+                          {"name": "Weapon Modifications", "id": "5091-1803-0dc6-843e", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
                       }
                     ]
@@ -21360,46 +20987,20 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "selectionEntries": [
+                    "entryLinks": [
                       {
-                        "name": "Laser destroyer",
-                        "id": "1120-12ac-a8f3-0857",
+                        "name": "Laser Destroyer",
+                        "id": "898e-adf8-0bd6-b540",
                         "hidden": false,
                         "import": true,
-                        "type": "upgrade",
+                        "targetId": "d37e-a9c2-b3fa-4643",
+                        "type": "selectionEntry",
                         "constraints": [
-                          {"id": "4aa1-b455-d391-6993", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "b3af-7145-13a6-af78", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "8ef5-b8a2-a1c6-97f9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "c932-05c8-f16a-287f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                         ],
                         "entryLinks": [
-                          {
-                            "name": "Weapon Modifications",
-                            "id": "e1be-3f9c-864f-aad2",
-                            "flatten": false,
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
-                          }
-                        ],
-                        "infoLinks": [{"name": "Heavy", "id": "f2e8-d405-8100-443c", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"}],
-                        "profiles": [
-                          {
-                            "name": "Laser destroyer",
-                            "id": "cc18-f914-d4c2-50e8",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "D3+4", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
-                            ]
-                          }
+                          {"name": "Weapon Modifications", "id": "1c56-8930-e1be-e722", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
                       }
                     ]
@@ -21410,40 +21011,20 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "modifiers": [{"field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
-                    "selectionEntries": [
+                    "entryLinks": [
                       {
-                        "name": "Quad heavy bolter",
-                        "id": "8595-d64a-c5cc-64d6",
+                        "name": "Quad Heavy Bolter",
+                        "id": "5b29-2786-3861-93cb",
                         "hidden": false,
                         "import": true,
-                        "type": "upgrade",
+                        "targetId": "a961-df10-fce4-7cc2",
+                        "type": "selectionEntry",
                         "constraints": [
-                          {"id": "a35b-cbaa-8ddc-1dd3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "4e2d-5e89-43e7-2c2e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "b559-80a4-0147-2c7b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "8f01-ac68-87f0-02b6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
                         ],
-                        "infoLinks": [
-                          {"name": "Rapid Fire", "id": "3566-cab5-0826-8696", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"},
-                          {"name": "Twin-linked", "id": "1a48-61a5-0c56-e6fd", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"},
-                          {"name": "Sustained Hits", "id": "c9ca-f69e-5724-1182", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}
-                        ],
-                        "profiles": [
-                          {
-                            "name": "Quad heavy bolter",
-                            "id": "5001-beff-ea82-0e50",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                              {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
-                              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
-                              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                              {"name": "Keywords", "$text": "Rapid Fire 6, Sustained Hits 1, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
-                            ]
-                          }
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "907d-3594-db0d-4c99", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
                       }
                     ]
@@ -23587,7 +23168,7 @@
                       }
                     ],
                     "infoLinks": [{"name": "Devastating Wounds", "id": "d8e5-1527-4ffa-4019", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
-                    "modifiers": [{"field": "category", "scope": "parent", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
+                    "modifiers": [{"field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
                     "profiles": [
                       {
                         "name": "Punisher rotary cannon",
@@ -23717,6 +23298,88 @@
                   }
                 ]
               }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Laser Destroyer",
+        "id": "d37e-a9c2-b3fa-4643",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Heavy", "id": "7b9f-51d4-c0de-e979", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Laser Destroyer",
+            "id": "3bdb-c819-6356-2e84",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "72\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "D6+3", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Quad Lascannon",
+        "id": "8fd3-d46b-789b-b622",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Quad Lascannon",
+            "id": "bd68-e163-aa38-57b1",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "", "typeId": "7f1b-8591-2fcf-d01c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Quad Heavy Bolter",
+        "id": "a961-df10-fce4-7cc2",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Twin-linked", "id": "3c8e-498b-d976-4b14", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"},
+          {"name": "Rapid Fire", "id": "e488-4e26-2c1b-bd91", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"},
+          {"name": "Sustained Hits", "id": "c793-ce83-f255-32f5", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}
+        ],
+        "modifiers": [{"field": "category", "type": "add", "value": "1c08-e7e4-55b9-8e30"}],
+        "profiles": [
+          {
+            "name": "Quad Heavy Bolter",
+            "id": "a81e-a2d7-b1df-1467",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Rapid Fire 4, Sustained Hits 2, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
         ]

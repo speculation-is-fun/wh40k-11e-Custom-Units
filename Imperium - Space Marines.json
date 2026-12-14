@@ -22251,7 +22251,7 @@
                         "import": true,
                         "targetId": "e008-470a-83cb-c5e6",
                         "type": "selectionEntry",
-                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}],
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
                         "entryLinks": [
                           {"name": "Weapon Modifications", "id": "294b-81e2-5a6d-5f7f", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
@@ -22361,7 +22361,7 @@
                         "import": true,
                         "targetId": "e008-470a-83cb-c5e6",
                         "type": "selectionEntry",
-                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}]
                       },
                       {"name": "Grav-cannon", "id": "cd75-8d41-cb0b-fbee", "hidden": false, "import": true, "targetId": "f6a1-a037-fa1c-4cb5", "type": "selectionEntry"}
                     ]
@@ -22381,7 +22381,6 @@
         "categoryLinks": [{"name": "Bolt Weapon", "id": "6070-ad3a-e1c6-6f53", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
         "infoLinks": [
           {"name": "Twin-linked", "id": "6154-f39f-42d2-8ba1", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"},
-          {"name": "Close-quarters", "id": "9f01-c823-4e52-b3c9", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
           {"name": "Rapid Fire", "id": "cc43-e65f-cc6c-f6b8", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}
         ],
         "profiles": [
@@ -22398,7 +22397,7 @@
               {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Close-quarters, Rapid Fire 3, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Rapid Fire 3, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
         ]
@@ -22423,7 +22422,7 @@
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-              {"name": "D", "$text": "D6+1", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
@@ -72606,12 +72605,12 @@
             "typeName": "Ranged Weapons",
             "characteristics": [
               {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-              {"name": "A", "$text": "D3", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
-              {"name": "D", "$text": "D3", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "Blast 1", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
         ]
@@ -116470,8 +116469,8 @@
           {"name": "Faction: Adeptus Astartes", "id": "8109-2c93-6e97-123d", "primary": false, "targetId": "6e7-40c-58d9-e402"},
           {"name": "Tacticus", "id": "4797-0943-8c6a-7509", "primary": false, "targetId": "5179-8ede-45e3-49a2"},
           {"name": "Librarian", "id": "d236-47cb-9016-d902", "primary": false, "targetId": "2c02-e616-7038-bcd7"},
-          {"name": "Leader", "id": "0091-c100-d0b7-8d77", "primary": false, "targetId": "1556-9b56-fba6-4370"},
-          {"name": "Explosives", "id": "7faa-f19e-6a3a-bbcc", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"}
+          {"name": "Explosives", "id": "7faa-f19e-6a3a-bbcc", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
+          {"name": "Support", "id": "0fe4-c0c7-aea6-656b", "hidden": false, "primary": false, "targetId": "7dcd-7f61-69a7-0294"}
         ],
         "constraints": [
           {"id": "bc8e-6feb-391d-e460", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 6},
@@ -116537,7 +116536,7 @@
           {"name": "Hexagrammaton", "id": "647d-c7a9-6ba3-75b8", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
-          {"name": "Leader", "id": "4c45-c692-e561-163f", "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Support", "id": "4c45-c692-e561-163f", "targetId": "3342-2180-9c5d-925f", "type": "rule"},
           {"name": "Psychic Hood", "id": "f534-b97a-dafb-33e4", "hidden": false, "targetId": "116b-b23c-4ea4-30ed", "type": "profile"},
           {"name": "Combat Doctrines", "id": "11d7-f0ec-e39e-cdee", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
           {"name": "Librarius", "id": "6c5f-49f9-e402-e9cd", "hidden": false, "targetId": "7264-1bb3-6181-3e3e", "type": "rule"},
