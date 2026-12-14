@@ -30558,6 +30558,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Bolt Weapon", "id": "be56-3893-3108-030f", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                         "constraints": [{"id": "67bc-245c-d6bd-3e32", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 0}],
                         "entryLinks": [
                           {"name": "Weapon Modifications", "id": "2d44-fc82-7e0a-66dd", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
@@ -30740,6 +30741,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "Bolt Weapon", "id": "4e0c-bf19-7104-ab26", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                         "infoLinks": [
                           {"name": "Assault", "id": "4d91-c4ce-833b-956d", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"},
                           {"name": "Twin-linked", "id": "1f08-bc10-8e4c-2444", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"},
@@ -39257,6 +39259,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "Bolt Weapon", "id": "a631-1fb7-03cc-b989", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                 "constraints": [
                   {"id": "d883-1fa4-4fa3-a5de", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "8db9-90ab-f6e1-f21b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
