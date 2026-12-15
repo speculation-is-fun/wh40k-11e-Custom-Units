@@ -12236,6 +12236,47 @@
                     "import": true,
                     "targetId": "e7f9-66f5-9b9e-c587",
                     "type": "selectionEntry"
+                  },
+                  {
+                    "name": "Sergeant Melee Weapons",
+                    "id": "cc50-83ea-945a-8b44",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "048f-0d61-7985-f10e",
+                    "type": "selectionEntryGroup",
+                    "selectionEntries": [
+                      {
+                        "name": "Templar Chainsword",
+                        "id": "6d61-eb39-a434-0dba",
+                        "collective": true,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "categoryLinks": [
+                          {"name": "Chain Weapon", "id": "9c10-914c-5fac-102d", "hidden": false, "primary": false, "targetId": "2e73-b4c9-6069-ad09"},
+                          {"name": "Melee Weapon", "id": "eec6-b2bf-f497-8cd2", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}
+                        ],
+                        "infoLinks": [{"name": "Sustained Hits", "id": "b9b0-78bf-75bb-5de6", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
+                        "profiles": [
+                          {
+                            "name": "Templar Chainsword",
+                            "id": "c841-8642-c4cd-c447",
+                            "hidden": false,
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                              {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                              {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
+                              {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+                              {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+                              {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+                              {"name": "Keywords", "$text": "Sustained Hits 1", "typeId": "893f-9000-ccf7-648e"}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "profiles": [
@@ -12281,17 +12322,6 @@
                         ]
                       },
                       {
-                        "name": "Power weapon",
-                        "id": "9ebc-878e-00ef-07c4",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "50dd-3e76-d993-4d1a",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "201e-a64e-2143-7aa9", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      },
-                      {
                         "name": "Plasma pistol",
                         "id": "1597-0bfa-24af-bbe0",
                         "hidden": false,
@@ -12303,17 +12333,6 @@
                         ]
                       },
                       {
-                        "name": "Templar Chainsword",
-                        "id": "a5f2-9f70-6c23-7ca8",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "76d0-11ba-f136-5b4e",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "f4fe-69c1-8eb5-cf75", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      },
-                      {
                         "name": "Templar Bolt Carbine",
                         "id": "c4eb-2b94-bf91-98a4",
                         "hidden": false,
@@ -12322,84 +12341,6 @@
                         "type": "selectionEntry",
                         "entryLinks": [
                           {"name": "Weapon Modifications", "id": "8955-4325-9ff6-e04a", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      },
-                      {
-                        "name": "Thunder Hammer",
-                        "id": "fd3e-2b45-ba1c-1c70",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "4913-96d4-2b1f-2c21",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "50d4-4fc6-46a4-3268", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Weapon 2",
-                    "id": "bfd8-e3ec-72c1-7d24",
-                    "defaultSelectionEntryId": "38-fca-2eb5-af1",
-                    "hidden": false,
-                    "constraints": [
-                      {"id": "d311-b7b1-fd2c-eed4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "9fe5-a0fc-4e3d-c723", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ],
-                    "entryLinks": [
-                      {
-                        "name": "Power weapon",
-                        "id": "082e-ab21-d728-3929",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "50dd-3e76-d993-4d1a",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "1ff0-b85c-0f70-bce2", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      },
-                      {
-                        "name": "Templar Chainsword",
-                        "id": "49fc-8e3c-f19d-0538",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "76d0-11ba-f136-5b4e",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "0120-1ae0-3ac3-41d8", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      },
-                      {
-                        "name": "Power fist",
-                        "id": "4ece-736c-4631-50e8",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "f8d8-7e77-4b71-faac",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "b2b5-b46f-bd04-1a9e", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      },
-                      {
-                        "name": "Thunder Hammer",
-                        "id": "66f7-1176-57fe-0717",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "4913-96d4-2b1f-2c21",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "9f00-0432-141c-c91a", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      },
-                      {
-                        "name": "Knives and Fists",
-                        "id": "aff1-41f9-4345-fc13",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "b552-e2fb-4634-b098",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "bbd2-8985-c6b0-06d0", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                         ]
                       }
                     ]

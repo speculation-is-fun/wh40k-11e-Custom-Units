@@ -10089,58 +10089,14 @@
                       {"id": "bb2c-129c-fbe6-e6bf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
                       {"id": "e5c8-c37f-3194-5200", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
                     ]
-                  }
-                ],
-                "profiles": [
+                  },
                   {
-                    "name": "Dreadwing Interemptor Praefectus",
-                    "id": "cfe8-8a6e-8271-cb51",
+                    "name": "Sergeant Melee Weapons",
+                    "id": "d011-118f-38bb-cdbd",
                     "hidden": false,
-                    "typeId": "c547-1836-d8a-ff4f",
-                    "typeName": "Unit",
-                    "characteristics": [
-                      {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
-                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
-                      {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
-                      {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
-                      {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
-                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
-                      {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
-                      {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
-                    ]
-                  }
-                ],
-                "selectionEntryGroups": [
-                  {
-                    "name": "Melee Option",
-                    "id": "304b-527a-fbef-7b6a",
-                    "defaultSelectionEntryId": "464b-51e7-0c71-6895",
-                    "hidden": false,
-                    "constraints": [{"id": "3d52-ee75-d090-f824", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                    "entryLinks": [
-                      {
-                        "name": "Power fist",
-                        "id": "d79f-d628-5238-6626",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "eafc-b80a-2dee-6c84",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "aef8-d11a-ec18-0872", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      },
-                      {
-                        "name": "Astartes Chainsword",
-                        "id": "e7ea-56d8-db52-44ad",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "f241-f2ab-c2bd-cf0e",
-                        "type": "selectionEntry",
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "8153-7b1c-36f9-b742", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ]
-                      }
-                    ],
+                    "import": true,
+                    "targetId": "048f-0d61-7985-f10e",
+                    "type": "selectionEntryGroup",
                     "selectionEntries": [
                       {
                         "name": "Terranic Greatblade",
@@ -10184,6 +10140,25 @@
                           }
                         ]
                       }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Dreadwing Interemptor Praefectus",
+                    "id": "cfe8-8a6e-8271-cb51",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                      {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+                      {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                      {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                      {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+                      {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                      {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
                     ]
                   }
                 ]
