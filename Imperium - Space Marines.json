@@ -6098,6 +6098,22 @@
         "import": true,
         "targetId": "e662-343d-fe38-27b1",
         "type": "selectionEntry"
+      },
+      {
+        "name": "Deimos Pattern Rhino[Custom Units]",
+        "id": "d0fc-47e8-3a93-859f",
+        "hidden": false,
+        "import": true,
+        "targetId": "fd9c-9163-3abe-d53f",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Deimos Whirlwind Missile Tank [Custom Units]",
+        "id": "a356-a126-c2d1-30cc",
+        "hidden": false,
+        "import": true,
+        "targetId": "a70d-93be-e973-ba6d",
+        "type": "selectionEntry"
       }
     ],
     "infoLinks": [
@@ -117908,7 +117924,7 @@
                         "type": "upgrade",
                         "categoryLinks": [{"name": "Bolt Weapon", "id": "89e9-4e58-3e02-cbc0", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                         "costs": [
-                          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+                          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
                           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
                           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -117934,8 +117950,8 @@
                             "characteristics": [
                               {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
                               {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                              {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
                               {"name": "Keywords", "$text": "Heavy, Sustained Hits 2", "typeId": "7f1b-8591-2fcf-d01c"}
@@ -118124,7 +118140,7 @@
                         "type": "upgrade",
                         "categoryLinks": [{"name": "Bolt Weapon", "id": "a1ff-9956-d64e-0de1", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
                         "costs": [
-                          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+                          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
                           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
                           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -118150,8 +118166,8 @@
                             "characteristics": [
                               {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
                               {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
-                              {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                              {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                              {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
                               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
                               {"name": "Keywords", "$text": "Heavy, Sustained Hits 2", "typeId": "7f1b-8591-2fcf-d01c"}
@@ -119912,23 +119928,6 @@
           }
         ],
         "modifiers": [
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "set",
-            "value": 180,
-            "conditions": [
-              {
-                "id": "1d7c-eceb-36f0-caa3",
-                "childId": "ef40-1143-1292-ed29",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "e662-343d-fe38-27b1",
-                "shared": true,
-                "type": "atLeast",
-                "value": 6
-              }
-            ]
-          },
           {
             "field": "aee0-6eab-833f-3873",
             "type": "set",
