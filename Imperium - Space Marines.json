@@ -56367,21 +56367,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Narthecium",
-                    "id": "9601-877a-f093-a04a",
-                    "hidden": false,
-                    "typeId": "9cc3-6d83-4dd3-9b64",
-                    "typeName": "Abilities",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "$text": "While this unit contains an Apothecary, in your Command phase, you can return 1 destroyed model (excluding Character models) to this unit",
-                        "typeId": "9b8f-694b-e5e-b573"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Command Squad",
+                    "name": "Apothecary",
                     "id": "f784-555c-178c-bdf3",
                     "hidden": false,
                     "typeId": "c547-1836-d8a-ff4f",
@@ -56396,6 +56382,14 @@
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
                       {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                     ]
+                  },
+                  {
+                    "name": "Narthecium",
+                    "id": "83fd-6b1d-d0f5-89e8",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [{"name": "Description", "$text": "In your Command phase, this unit heals D3+1 wounds. ", "typeId": "9b8f-694b-e5e-b573"}]
                   }
                 ],
                 "selectionEntryGroups": [
@@ -56503,6 +56497,7 @@
                     "type": "selectionEntry"
                   }
                 ],
+                "infoLinks": [{"name": "Raise the Banner", "id": "5de7-a6d5-bc4a-a113", "hidden": false, "targetId": "4873-996f-a8a2-bcb1", "type": "profile"}],
                 "profiles": [
                   {
                     "name": "Astartes Banner",
@@ -56519,7 +56514,7 @@
                     ]
                   },
                   {
-                    "name": "Command Squad",
+                    "name": "Company Ancient",
                     "id": "4652-3441-9eff-cc88",
                     "hidden": false,
                     "typeId": "c547-1836-d8a-ff4f",
@@ -56664,7 +56659,7 @@
                     ]
                   },
                   {
-                    "name": "Command Squad",
+                    "name": "Company Champion",
                     "id": "a02d-70a9-9ba3-3bde",
                     "hidden": false,
                     "typeId": "c547-1836-d8a-ff4f",
@@ -56673,10 +56668,10 @@
                       {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
                       {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
                       {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
-                      {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                      {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
                       {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
                       {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
-                      {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                      {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
                       {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
                     ]
                   }
@@ -56705,10 +56700,10 @@
                         "typeName": "Melee Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                          {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                          {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
                           {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
                           {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
-                          {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+                          {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
                           {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
                           {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"}
                         ]
@@ -56838,9 +56833,18 @@
                     "type": "selectionEntry"
                   }
                 ],
+                "modifiers": [
+                  {
+                    "affects": "7fda-f23f-c551-4bfd.profiles.Unit",
+                    "field": "55a7-5b54-c60d-11dc",
+                    "type": "set",
+                    "value": "4+",
+                    "conditions": [{"childId": "ad43-53c5-6-1bde", "childName": "Astartes Shield", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                  }
+                ],
                 "profiles": [
                   {
-                    "name": "Command Squad",
+                    "name": "Company Veterans",
                     "id": "829e-39a5-30b7-e772",
                     "hidden": false,
                     "typeId": "c547-1836-d8a-ff4f",
@@ -117718,7 +117722,13 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "If this unit Remained Stationary this turn its ranged weapons can reroll hit rolls of 1.", "typeId": "9b8f-694b-e5e-b573"}]
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this unit Remained Stationary this turn, and/or disembarked from a TRANSPORT that Remained Stationary this turn, its ranged weapons can reroll hit rolls of 1.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -118578,7 +118588,13 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "If this unit remained stationary this turn its [Heavy] weapons have +1 to wound.", "typeId": "9b8f-694b-e5e-b573"}]
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this unit Remained Stationary this turn, and/or disembarked from a TRANSPORT that Remained Stationary this turn, its [Heavy] weapons have +1 to wound.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntries": [
