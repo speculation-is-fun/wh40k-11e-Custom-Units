@@ -46435,6 +46435,23 @@
             "conditionGroups": [
               {
                 "type": "or",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "5a41-db63-808c-1450",
+                        "childName": "Deathwing Command Squad [Custom Units]",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {"childId": "5179-8ede-45e3-49a2", "childName": "Tacticus", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  }
+                ],
                 "conditions": [
                   {
                     "childId": "9ba8-7087-dcbd-9fd8",
@@ -48073,6 +48090,21 @@
                         "type": "atLeast",
                         "value": 1
                       }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "5a41-db63-808c-1450",
+                        "childName": "Deathwing Command Squad [Custom Units]",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {"childId": "5179-8ede-45e3-49a2", "childName": "Tacticus", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
                     ]
                   }
                 ],
@@ -50230,6 +50262,21 @@
                         "type": "atLeast",
                         "value": 1
                       }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "5a41-db63-808c-1450",
+                        "childName": "Deathwing Command Squad [Custom Units]",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {"childId": "5179-8ede-45e3-49a2", "childName": "Tacticus", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
                     ]
                   }
                 ],
@@ -53997,6 +54044,23 @@
             "conditionGroups": [
               {
                 "type": "or",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "5a41-db63-808c-1450",
+                        "childName": "Deathwing Command Squad [Custom Units]",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {"childId": "5179-8ede-45e3-49a2", "childName": "Tacticus", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  }
+                ],
                 "conditions": [
                   {
                     "childId": "9e2c-48af-8c2b-ea68",
@@ -54878,6 +54942,23 @@
             "conditionGroups": [
               {
                 "type": "or",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "5a41-db63-808c-1450",
+                        "childName": "Deathwing Command Squad [Custom Units]",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {"childId": "5179-8ede-45e3-49a2", "childName": "Tacticus", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  }
+                ],
                 "conditions": [
                   {
                     "childId": "9e2c-48af-8c2b-ea68",
@@ -57248,6 +57329,23 @@
             "conditionGroups": [
               {
                 "type": "or",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "5a41-db63-808c-1450",
+                        "childName": "Deathwing Command Squad [Custom Units]",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {"childId": "5179-8ede-45e3-49a2", "childName": "Tacticus", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  }
+                ],
                 "conditions": [
                   {
                     "childId": "9ba8-7087-dcbd-9fd8",
@@ -57781,6 +57879,21 @@
                         "type": "atLeast",
                         "value": 1
                       }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "5a41-db63-808c-1450",
+                        "childName": "Deathwing Command Squad [Custom Units]",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {"childId": "5179-8ede-45e3-49a2", "childName": "Tacticus", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
                     ]
                   }
                 ],
@@ -64772,6 +64885,23 @@
             "conditionGroups": [
               {
                 "type": "or",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "5a41-db63-808c-1450",
+                        "childName": "Deathwing Command Squad [Custom Units]",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {"childId": "5179-8ede-45e3-49a2", "childName": "Tacticus", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  }
+                ],
                 "conditions": [
                   {
                     "childId": "802a-a287-ac94-38a0",
