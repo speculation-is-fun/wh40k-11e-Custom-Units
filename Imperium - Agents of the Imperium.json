@@ -1694,6 +1694,14 @@
             "modifiers": [{"field": "category", "type": "set-primary", "value": "742f-5727-1bc9-6da5"}, {"field": "category", "type": "add", "value": "49d5-cc63-72d1-7bcb"}]
           }
         ]
+      },
+      {
+        "name": "Inquisitor Gandalf and Retinue [Custom Units]",
+        "id": "64ba-a749-96e0-0cb9",
+        "hidden": false,
+        "import": true,
+        "targetId": "9994-4701-c14c-69f9",
+        "type": "selectionEntry"
       }
     ],
     "profileTypes": [
@@ -33371,6 +33379,879 @@
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "\n", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
+          }
+        ]
+      },
+      {
+        "name": "Inquisitor Gandalf and Retinue [Custom Units]",
+        "id": "9994-4701-c14c-69f9",
+        "hidden": false,
+        "import": true,
+        "page": 11,
+        "publicationId": "4115-3627-e608-39f6",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Infantry", "id": "948f-26b6-d80e-582b", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Grenades", "id": "4395-5789-7a80-3e1b", "hidden": false, "primary": false, "targetId": "5a61-81ac-eb7c-a87e"},
+          {"name": "Imperium", "id": "1f34-3b4a-81b9-8ee7", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
+          {"name": "Faction: Agents of the Imperium", "id": "67cc-d6fc-9187-b3f7", "hidden": false, "primary": false, "targetId": "5128-90b-e4a5-dcbd"},
+          {"name": "Character", "id": "f9be-9b96-e0ff-d08b", "hidden": false, "primary": true, "targetId": "9cfd-1c32-585f-7d5c"}
+        ],
+        "constraints": [{"id": "b21c-f433-4f9f-ee62", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 150},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0}
+        ],
+        "infoLinks": [{"name": "Deep Strike", "id": "acd2-9c86-5d2c-bc89", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "id": "442f-80ce-3661-1107",
+                "childId": "9d3b-38d9-2d95-fac7",
+                "childName": "Show Custom Units",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "4f3a-f0f7-6647-348d",
+            "conditions": [{"childId": "b00-cd86-4b4c-97ba", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Catechism of Death",
+            "id": "e88d-c64e-b4ba-126e",
+            "hidden": false,
+            "page": 11,
+            "publicationId": "4115-3627-e608-39f6",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While this unit contains Inquisitor Gandalf, melee weapons equipped by models in this unit have the [DEVASTATING WOUNDS] ability.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Unflinching",
+            "id": "00d2-0496-d118-f66e",
+            "hidden": false,
+            "page": 11,
+            "publicationId": "4115-3627-e608-39f6",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "You can re-roll Battle-shock tests for this unit.", "typeId": "9b8f-694b-e5e-b573"}]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Inquisitor Gandalf",
+            "id": "d848-9355-18f3-bfad",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "categoryLinks": [
+              {"name": "Epic Hero", "id": "3d44-98e9-afda-6a6e", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
+              {"name": "Character", "id": "b26b-6cb7-dd48-2faa", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
+              {"name": "Inquisitor", "id": "fc85-7292-636d-8781", "hidden": false, "primary": false, "targetId": "92d3-447e-a71e-6739"}
+            ],
+            "constraints": [
+              {"id": "a09a-924e-07aa-e3ec", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "1ef4-3f05-5d21-406a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Inquisitor Gandalf",
+                "id": "7711-2c12-3eac-3f7a",
+                "hidden": false,
+                "page": 11,
+                "publicationId": "4115-3627-e608-39f6",
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "3+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Wizened Staff",
+                "id": "3ae7-a5a3-8169-5006",
+                "hidden": false,
+                "import": true,
+                "page": 11,
+                "publicationId": "4115-3627-e608-39f6",
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "f14a-e0c0-0d1a-37be", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "fc37-de3a-ff97-9bf1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "infoLinks": [{"name": "Psychic", "id": "a933-1119-4dd6-b098", "hidden": false, "targetId": "e9c4-2bb8-12ee-cd1b", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Wizened Staff",
+                    "id": "b68b-0692-e947-61c5",
+                    "hidden": false,
+                    "page": 11,
+                    "publicationId": "4115-3627-e608-39f6",
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "Psychic", "typeId": "893f-9000-ccf7-648e"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Warlord",
+                "id": "3d80-cfc2-a587-17c9",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "categoryLinks": [{"name": "Warlord", "id": "d51b-65b4-25a5-ca6b", "hidden": false, "primary": false, "targetId": "5c0e-4c31-d51b-e470"}],
+                "constraints": [{"id": "0925-1949-be65-18a3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {
+                "name": "Maiar Fire",
+                "id": "8344-89a7-2988-0fe8",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "e1f1-d76f-1310-138b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "2ed3-d4b7-b357-0d7e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "infoLinks": [
+                  {"name": "Psychic", "id": "d6f7-522c-97ec-841b", "hidden": false, "targetId": "e9c4-2bb8-12ee-cd1b", "type": "rule"},
+                  {"name": "Close-quarters", "id": "2fbb-a748-4d72-e9f8", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
+                  {"name": "Devastating Wounds", "id": "47d7-b9d0-7b37-f831", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}
+                ],
+                "profiles": [
+                  {
+                    "name": "Maiar Fire",
+                    "id": "898f-4018-4f36-c615",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "5", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Psychic", "typeId": "7f1b-8591-2fcf-d01c"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Peregrin Took",
+            "id": "8be8-52fa-7b46-df50",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "c2ea-839b-a6f7-ac6c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+              {"id": "f367-a8f6-551f-9495", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Peregrin Took",
+                "id": "dab1-aa54-97c6-84fc",
+                "hidden": false,
+                "page": 11,
+                "publicationId": "4115-3627-e608-39f6",
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "2", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "6+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "25mm", "typeId": "nr-base-size"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Sniper Rifle",
+                "id": "ea8f-5851-2f99-9473",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "558a-a05b-0c3e-e492", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "2738-08c4-bbb0-4416", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "infoLinks": [{"name": "Precision", "id": "a811-3a32-bda7-d410", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Sniper Rifle",
+                    "id": "f6b1-a7cc-424e-8459",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "30\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Precision", "typeId": "7f1b-8591-2fcf-d01c"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Barrow-blade",
+                "id": "dbcf-c0c3-2aa2-8740",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "a2dc-aa3e-5cae-a820", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "4c10-f059-18b6-511d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Barrow-blade",
+                    "id": "6708-b6f9-6252-053a",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Aragorn",
+            "id": "7db0-1e8c-d008-57a5",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "0474-3a15-3c99-6c40", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "988f-e815-d9ba-6fd5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Aragorn",
+                "id": "09ba-88e9-8c12-1664",
+                "hidden": false,
+                "page": 11,
+                "publicationId": "4115-3627-e608-39f6",
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "3", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Anduril",
+                "id": "19a7-10a2-8ad7-11a0",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "1bec-3416-ef29-daf3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "b85c-d07c-e75e-f0fb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "infoLinks": [{"name": "Precision", "id": "4761-5aaf-dbbb-1c77", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Anduril",
+                    "id": "ea09-8548-9541-a359",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "Precision", "typeId": "893f-9000-ccf7-648e"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Legolas",
+            "id": "c245-1846-5b2d-c720",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "67e4-b962-f252-ba76", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "ef55-6fc8-eeae-fcdf", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Legolas",
+                "id": "7316-8b02-c90f-1c06",
+                "hidden": false,
+                "page": 11,
+                "publicationId": "4115-3627-e608-39f6",
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "7\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "3", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Elven Knives",
+                "id": "7bac-8f0d-70a7-6fda",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "178c-1e41-797a-be8b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "a09f-d759-c418-4b63", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "infoLinks": [{"name": "Twin-linked", "id": "30f5-76bb-d319-fa4c", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Fae Knives",
+                    "id": "3814-ccc1-1b8c-a0d1",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "Twin-linked", "typeId": "893f-9000-ccf7-648e"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Bow of Galadhrim",
+                "id": "5580-ba2b-46cd-209c",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "e5aa-3496-6e73-8926", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "ebe2-2595-a9c9-c687", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "infoLinks": [{"name": "Precision", "id": "0900-dc83-1cc4-405c", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Bow of Galadhrim",
+                    "id": "97f6-6c19-1bf6-8db0",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "30\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Precision", "typeId": "7f1b-8591-2fcf-d01c"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Merriadoc Brandybuck",
+            "id": "5c34-da60-b30a-7963",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "4922-ed45-41af-c7d3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+              {"id": "fbb8-46b8-e730-22e3", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Merriadoc Brandybuck",
+                "id": "077d-33ec-0f35-6830",
+                "hidden": false,
+                "page": 11,
+                "publicationId": "4115-3627-e608-39f6",
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "2", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "6+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "25mm", "typeId": "nr-base-size"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Sniper Rifle",
+                "id": "8855-d530-d4a3-a3e2",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "2bb8-9a1f-646b-6a05", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "7ae4-7232-6823-7974", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "infoLinks": [{"name": "Precision", "id": "f10c-ab5a-82ef-138f", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Sniper Rifle",
+                    "id": "dfcb-4abb-9f98-6fcd",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "30\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Precision", "typeId": "7f1b-8591-2fcf-d01c"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Dagger of Westernesse",
+                "id": "706f-542d-da66-07a9",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "9e1d-713d-4164-0b26", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "2c04-cd3f-ccaf-e282", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Dagger of Westernesse",
+                    "id": "fc00-df21-9316-ce8d",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Boromir",
+            "id": "bf25-0f01-c580-79c9",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "c03b-a853-5abe-3f9e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "eee6-27e8-a8b2-ac54", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Boromir",
+                "id": "9e0c-ef0a-100e-7d4c",
+                "hidden": false,
+                "page": 11,
+                "publicationId": "4115-3627-e608-39f6",
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "3", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Gondorian Blade",
+                "id": "43a9-0d4e-1d45-aa83",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "6d60-5202-f16a-20cd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "590e-50d1-0d03-4b32", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Gondorian Blade",
+                    "id": "0148-e22f-6862-714d",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "\n", "typeId": "893f-9000-ccf7-648e"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Samwise Gamgee",
+            "id": "aa73-5e94-565d-7c8f",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "1c0f-a1d1-0754-7b8f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "3dc0-d477-1bc7-eff6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Samwise Gamgee",
+                "id": "6848-16c2-9baa-d861",
+                "hidden": false,
+                "page": 11,
+                "publicationId": "4115-3627-e608-39f6",
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "2", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "6+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Sniper Rifle",
+                "id": "f398-0ecd-f5ad-c6b2",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "be96-23df-0882-f38a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "65ae-2ca6-2256-6bfe", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "infoLinks": [{"name": "Precision", "id": "b022-1055-4e6f-1775", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Sniper Rifle",
+                    "id": "c1a6-b9b9-1048-d4eb",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "30\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Precision", "typeId": "7f1b-8591-2fcf-d01c"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Iron pan",
+                "id": "a3f3-27a6-ceed-f24c",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "c063-6201-7edb-b558", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "bd72-c258-442f-3e6f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "infoLinks": [{"name": "Devastating Wounds", "id": "7d2b-51dd-05e0-7a2c", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Iron pan",
+                    "id": "ebc5-666a-cdaf-4ae0",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "2", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Gimli",
+            "id": "e483-72f1-17f7-c21c",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "1c28-e566-593c-91c2", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "e364-0165-644a-3b4e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Gimli",
+                "id": "782a-c737-d525-22aa",
+                "hidden": false,
+                "page": 11,
+                "publicationId": "4115-3627-e608-39f6",
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "3", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Dwarven Waraxe",
+                "id": "60c4-e2d4-c8ec-7555",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "d13b-5e76-bdfe-b54a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "d0c9-8718-8a92-08f0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "infoLinks": [{"name": "Cleave", "id": "b34d-b97d-0c33-8e0b", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "War axe",
+                    "id": "93b2-1915-9705-70c3",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "7", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "Cleave", "typeId": "893f-9000-ccf7-648e"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Frodo Baggins",
+            "id": "0caa-651c-480b-8e8f",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "7232-8d52-639e-56c3", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "afdd-43ce-8c80-2cc3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Frodo Baggins",
+                "id": "e996-6976-aa7c-c12c",
+                "hidden": false,
+                "page": 11,
+                "publicationId": "4115-3627-e608-39f6",
+                "typeId": "c547-1836-d8a-ff4f",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                  {"name": "T", "$text": "2", "typeId": "d29d-cf75-fc2d-34a4"},
+                  {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                  {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+                  {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                  {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+                  {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+                  {"name": "Base", "$text": "25mm", "typeId": "nr-base-size"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Sting",
+                "id": "51fc-2cf8-f5f1-d5c9",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "ed91-46c8-150c-a77a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "3569-3fa7-bf22-7d47", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "infoLinks": [
+                  {"name": "Devastating Wounds", "id": "a23a-401b-0f7e-716c", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+                  {"name": "Anti", "id": "4813-4033-01df-3fcd", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}
+                ],
+                "profiles": [
+                  {
+                    "name": "Sting",
+                    "id": "75a5-847a-23f8-df11",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "Anti-Chaos 2+, Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Sniper Rifle",
+                "id": "c3da-2027-d063-1abc",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "808c-de0b-2639-0f76", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "3689-cf22-82aa-0846", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "infoLinks": [{"name": "Precision", "id": "d07d-1951-210c-26b7", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Sniper Rifle",
+                    "id": "721b-f6f6-403c-871e",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "30\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Precision", "typeId": "7f1b-8591-2fcf-d01c"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Crusade",
+            "id": "80bd-bad7-e568-ff1c",
+            "hidden": false,
+            "sortIndex": 1,
+            "entryLinks": [{"name": "Mighty Champions", "id": "3ec6-1fd9-472b-9e5f", "hidden": false, "import": true, "targetId": "f842-6e90-bc5a-80f1", "type": "selectionEntryGroup"}]
           }
         ]
       }
