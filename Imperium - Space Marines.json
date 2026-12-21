@@ -6033,7 +6033,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Assault Squad [Custom Units]",
+        "name": "Despoiler Squad [Custom Units]",
         "id": "3181-7072-e859-78db",
         "hidden": false,
         "import": true,
@@ -6042,7 +6042,7 @@
         "entryLinks": [{"name": "Enhancements", "id": "bc05-6105-912c-6fa0", "hidden": false, "import": true, "targetId": "9e5d-de4c-c5d1-1d3e", "type": "selectionEntryGroup"}]
       },
       {
-        "name": "Assault Squad with Jump Packs [Custom Units]",
+        "name": "Assault Squad [Custom Units]",
         "id": "e92c-40cf-5e4c-bcf2",
         "hidden": false,
         "import": true,
@@ -113151,7 +113151,17 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 170,
-            "conditions": [{"childId": "e702-d8eb-4f18-38e1", "childName": "Despoilers", "field": "selections", "scope": "parent", "shared": true, "type": "greaterThan", "value": 5}]
+            "conditions": [
+              {
+                "childId": "e702-d8eb-4f18-38e1",
+                "childName": "Despoilers",
+                "field": "selections",
+                "scope": "a152-f7ac-daeb-50c5",
+                "shared": true,
+                "type": "greaterThan",
+                "value": 5
+              }
+            ]
           }
         ],
         "profiles": [
@@ -113817,7 +113827,18 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 190,
-            "conditions": [{"childId": "77c3-0565-dbca-063c", "childName": "Assault Squad", "field": "selections", "scope": "parent", "shared": true, "type": "greaterThan", "value": 5}]
+            "conditions": [
+              {
+                "childId": "77c3-0565-dbca-063c",
+                "childName": "Assault Squad",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "831f-e1ff-f15f-eb5c",
+                "shared": true,
+                "type": "greaterThan",
+                "value": 5
+              }
+            ]
           }
         ],
         "profiles": [
@@ -119373,7 +119394,17 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 170,
-            "conditions": [{"childId": "c062-70e5-a303-b78e", "childName": "Breachers", "field": "selections", "scope": "parent", "shared": true, "type": "greaterThan", "value": 5}]
+            "conditions": [
+              {
+                "childId": "c062-70e5-a303-b78e",
+                "childName": "Breachers",
+                "field": "selections",
+                "scope": "0cd7-ba0e-1c65-fdee",
+                "shared": true,
+                "type": "greaterThan",
+                "value": 5
+              }
+            ]
           }
         ],
         "profiles": [
