@@ -33385,7 +33385,7 @@
       {
         "name": "Inquisitor Gandalf and Retinue [Custom Units]",
         "id": "9994-4701-c14c-69f9",
-        "hidden": false,
+        "hidden": true,
         "import": true,
         "page": 11,
         "publicationId": "4115-3627-e608-39f6",

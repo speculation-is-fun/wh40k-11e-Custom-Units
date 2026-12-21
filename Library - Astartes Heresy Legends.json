@@ -1992,6 +1992,44 @@
                           {"name": "Keywords", "$text": "Blast 2", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Flashburn Shells",
+                        "id": "c108-15bd-62ff-4097",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "costs": [
+                          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0}
+                        ],
+                        "profiles": [
+                          {
+                            "name": "➤ Kratos battlecannon - Flashburn Shells",
+                            "id": "7e56-6cd1-1261-6a63",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+                              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                              {"name": "S", "$text": "18", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                              {"name": "D", "$text": "2D3+5", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "Keywords", "$text": "Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
+                            ]
+                          }
+                        ]
+                      }
                     ]
                   },
                   {
@@ -2005,7 +2043,17 @@
                       {"name": "Damage Dx Weapon", "id": "e493-87cb-74cf-4a5c", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"},
                       {"name": "Melta Weapon", "id": "d9a6-3fc9-129b-f105", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}
                     ],
-                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 30},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                      {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0}
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -2030,9 +2078,9 @@
                           {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Melta 3", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Melta 4", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
