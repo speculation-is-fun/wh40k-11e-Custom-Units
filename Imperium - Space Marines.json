@@ -119880,7 +119880,8 @@
           {"name": "Faction: Adeptus Astartes", "id": "c985-8a42-13c0-efe5", "primary": false, "targetId": "6e7-40c-58d9-e402"},
           {"name": "Jump Pack", "id": "d2fc-d2f0-4cd7-1b09", "primary": false, "targetId": "dda2-bb0a-215e-ad9c"},
           {"name": "Fly", "id": "9ce1-6e5f-c3f6-99b2", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
-          {"name": "Destroyer Squad", "id": "c6dc-17a3-0265-ee78", "hidden": false, "primary": false, "targetId": "a438-4429-f88c-0dcb"}
+          {"name": "Destroyer Squad", "id": "c6dc-17a3-0265-ee78", "hidden": false, "primary": false, "targetId": "a438-4429-f88c-0dcb"},
+          {"name": "Tacticus", "id": "2aa6-bd3e-62bb-a8af", "hidden": false, "primary": false, "targetId": "5179-8ede-45e3-49a2"}
         ],
         "constraints": [
           {"id": "2ee7-0a53-273c-544c", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 3},
@@ -120796,9 +120797,8 @@
           {"name": "Grenades", "id": "fe2c-d877-2aa6-ef28", "primary": false, "targetId": "5a61-81ac-eb7c-a87e"},
           {"name": "Imperium", "id": "5b46-f498-a396-3118", "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
           {"name": "Faction: Adeptus Astartes", "id": "89e9-ae12-e3b2-c822", "primary": false, "targetId": "6e7-40c-58d9-e402"},
-          {"name": "Jump Pack", "id": "e3c5-7c43-044e-dd7f", "primary": false, "targetId": "dda2-bb0a-215e-ad9c"},
-          {"name": "Fly", "id": "8ce7-c1da-3007-51e8", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
-          {"name": "Destroyer Squad", "id": "33db-a887-cf5a-5174", "hidden": false, "primary": false, "targetId": "a438-4429-f88c-0dcb"}
+          {"name": "Destroyer Squad", "id": "33db-a887-cf5a-5174", "hidden": false, "primary": false, "targetId": "a438-4429-f88c-0dcb"},
+          {"name": "Tacticus", "id": "4676-e4ab-b336-e680", "hidden": false, "primary": false, "targetId": "5179-8ede-45e3-49a2"}
         ],
         "constraints": [
           {"id": "457d-24ea-3726-97d9", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 3},
@@ -120832,7 +120832,6 @@
           {"name": "Hexagrammaton", "id": "aafc-04b8-8707-12f2", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
-          {"name": "Deep Strike", "id": "7d4c-69dc-0e1f-14ee", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Combat Doctrines", "id": "6935-1ca9-98ba-874f", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
           {"name": "Templar Vows", "id": "4ce6-6dc2-fca5-fb66", "hidden": false, "targetId": "f26c-4b28-aaea-40cf", "type": "rule"}
         ],
