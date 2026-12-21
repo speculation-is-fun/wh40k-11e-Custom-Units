@@ -19551,7 +19551,9 @@
           {"name": "Tacticus", "id": "1cb7-9dca-c752-5cad", "hidden": false, "primary": false, "targetId": "5179-8ede-45e3-49a2"},
           {"name": "Faction: Adeptus Astartes", "id": "b31d-cb20-894b-ea2d", "hidden": false, "primary": false, "targetId": "6e7-40c-58d9-e402"},
           {"name": "Moritat", "id": "3b45-1908-4c7f-5a05", "hidden": false, "primary": false, "targetId": "28f2-2ac9-4af1-45cd"},
-          {"name": "Custom Units", "id": "97ec-b813-1af9-1ff9", "hidden": false, "primary": false, "targetId": "e875-4d09-70f8-e315"}
+          {"name": "Custom Units", "id": "97ec-b813-1af9-1ff9", "hidden": false, "primary": false, "targetId": "e875-4d09-70f8-e315"},
+          {"name": "Jump Pack", "id": "d620-abce-68af-0fd1", "hidden": false, "primary": false, "targetId": "dda2-bb0a-215e-ad9c"},
+          {"name": "Fly", "id": "b6b6-3201-c31b-5f82", "hidden": false, "primary": false, "targetId": "c619-2086-bbcf-69c9"}
         ],
         "constraints": [{"id": "fa21-4442-9740-327d", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 3}],
         "costs": [
@@ -19576,7 +19578,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "2D3"}]
           },
-          {"name": "Lone Operative", "id": "7699-41ba-ea9a-bef4", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"}
+          {"name": "Lone Operative", "id": "7699-41ba-ea9a-bef4", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"},
+          {"name": "Deep Strike", "id": "49ea-3352-6364-8501", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
         ],
         "modifiers": [
           {
@@ -19607,13 +19610,13 @@
             "typeId": "c547-1836-d8a-ff4f",
             "typeName": "Unit",
             "characteristics": [
-              {"name": "M", "$text": "8\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
               {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
               {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
               {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
-              {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
-              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
             ]
           },
@@ -23457,6 +23460,258 @@
               {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Rapid Fire 4, Sustained Hits 2, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Moritat Mortalis [Custom Units]",
+        "id": "3cbd-b677-218a-cdb9",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Character", "id": "f602-2e50-2050-019c", "hidden": false, "primary": true, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Infantry", "id": "4698-2431-82b2-ed64", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
+          {"name": "Imperium", "id": "df7c-c99a-babf-0d21", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
+          {"name": "Tacticus", "id": "df70-ede9-0472-a9eb", "hidden": false, "primary": false, "targetId": "5179-8ede-45e3-49a2"},
+          {"name": "Faction: Adeptus Astartes", "id": "141c-e348-9cd2-460b", "hidden": false, "primary": false, "targetId": "6e7-40c-58d9-e402"},
+          {"name": "Moritat", "id": "1e55-05af-e51d-fee4", "hidden": false, "primary": false, "targetId": "28f2-2ac9-4af1-45cd"},
+          {"name": "Custom Units", "id": "265d-c0ad-ddd1-2655", "hidden": false, "primary": false, "targetId": "e875-4d09-70f8-e315"}
+        ],
+        "constraints": [{"id": "fad4-0727-6451-21b6", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 3}],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "infoLinks": [
+          {"name": "Combat Doctrines", "id": "0b08-70ac-8363-de1d", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
+          {
+            "name": "Deadly Demise",
+            "id": "e724-5707-6495-e2b2",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "2D3"}]
+          },
+          {"name": "Lone Operative", "id": "2ba0-f491-6d06-6199", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9d3b-38d9-2d95-fac7",
+                "childName": "Show Custom Units",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Moritat Mortalis",
+            "id": "087a-a8f1-4ea7-d511",
+            "hidden": false,
+            "page": 15,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "4", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+            ]
+          },
+          {
+            "name": "Master Combatant",
+            "id": "881c-047e-73a4-dd8c",
+            "hidden": false,
+            "page": 15,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This model has [Fights First] and can reroll 1s to hit and wound.", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Legacy of Pyrrhus",
+            "id": "2dd4-081b-bc7c-3ca4",
+            "hidden": false,
+            "page": 15,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "Deadly demise rolls for this unit succeed on a 4+", "typeId": "9b8f-694b-e5e-b573"}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear",
+            "id": "2f5b-7046-129e-56b9",
+            "hidden": false,
+            "constraints": [
+              {"id": "2761-0694-238c-1f36", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+              {"id": "61e4-8aba-717a-cd0f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Twin Plasma Pistols",
+                "id": "b24c-d2ef-4a6c-3b42",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+                ],
+                "entryLinks": [
+                  {"name": "Weapon Modifications", "id": "3415-3e21-a034-f23d", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                ],
+                "infoLinks": [
+                  {"name": "Close-quarters", "id": "f0ee-ff21-3347-5249", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
+                  {"name": "Devastating Wounds", "id": "b5df-2c33-4bfe-fdd2", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+                  {"name": "Hazardous", "id": "572a-3d45-ad15-a019", "hidden": false, "targetId": "8367-374c-f87-c627", "type": "rule"},
+                  {"name": "Precision", "id": "d51c-52f9-6c42-240d", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
+                  {"name": "Twin-linked", "id": "6f46-42d2-ce2a-cf0c", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}
+                ],
+                "profiles": [
+                  {
+                    "name": "Twin Plasma Pistols",
+                    "id": "dccc-6727-21b5-c03b",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "Devastating Wounds, Hazardous, Precision, Twin-Linked", "typeId": "893f-9000-ccf7-648e"}
+                    ]
+                  },
+                  {
+                    "name": "Twin Plasma Pistols - Overcharged",
+                    "id": "eb5a-26e9-a0b0-9e49",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "5", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Hazardous, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
+                    ]
+                  },
+                  {
+                    "name": "Twin Plasma Pistols - Standard",
+                    "id": "562b-b433-8eb1-8ca2",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "5", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Close-quarters, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Twin Volkite Serpentae",
+                "id": "632f-c159-3c62-73ec",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "categoryLinks": [{"name": "Volkite Weapon", "id": "7886-c41a-ebba-c4c9", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0}
+                ],
+                "entryLinks": [
+                  {"name": "Weapon Modifications", "id": "9c5f-006c-c8d4-9d59", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                ],
+                "infoLinks": [
+                  {"name": "Close-quarters", "id": "db8c-4d23-f979-9804", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
+                  {"name": "Devastating Wounds", "id": "31f7-4126-0af6-780f", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+                  {"name": "Precision", "id": "31d1-4519-aa26-192a", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"},
+                  {"name": "Twin-linked", "id": "4406-158f-5598-cc8b", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"},
+                  {"name": "Cleave", "id": "35bc-11fd-ff57-ce08", "hidden": false, "targetId": "bf16-5d16-4725-f912", "type": "rule"}
+                ],
+                "profiles": [
+                  {
+                    "name": "Twin Volkite Serpentae",
+                    "id": "7c17-2ede-e331-c40a",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                      {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
+                      {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                      {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
+                      {"name": "AP", "$text": "0", "typeId": "41a0-1301-112a-e2f2"},
+                      {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "Keywords", "$text": "Cleave, Devastating Wounds, Precision, Twin-linked", "typeId": "893f-9000-ccf7-648e"}
+                    ]
+                  },
+                  {
+                    "name": "Twin Volkite Serpentae",
+                    "id": "c2fb-5c24-bce3-ecbb",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
+                    ]
+                  }
+                ]
+              }
             ]
           }
         ]
