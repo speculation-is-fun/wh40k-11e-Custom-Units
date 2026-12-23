@@ -15139,7 +15139,7 @@
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "characteristics": [
-              {"name": "Range", "$text": "48", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
               {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
               {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
