@@ -126065,6 +126065,35 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Melta Bomb",
+        "id": "286f-1eb2-1724-0e9a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Melta", "id": "19e3-ae52-e0ce-198d", "hidden": false, "targetId": "7cdb-fb99-44a9-8849", "type": "rule"},
+          {"name": "One Shot", "id": "e76a-9c4a-c7a6-dfcc", "hidden": false, "targetId": "cd26-1611-860a-91e4", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Melta Bomb",
+            "id": "6faa-1e58-47fb-4291",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Range", "$text": "6\"", "typeId": "9896-9419-16a1-92fc"},
+              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+              {"name": "S", "$text": "11", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "One Shot", "typeId": "7f1b-8591-2fcf-d01c"}
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
