@@ -117246,7 +117246,7 @@
         "type": "upgrade",
         "categoryLinks": [{"name": "Melee Weapon", "id": "eb19-47a5-3862-9458", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -122408,7 +122408,8 @@
                         "import": true,
                         "targetId": "318b-f308-b25c-b8d9",
                         "type": "selectionEntry",
-                        "constraints": [{"id": "2572-e2ac-c98f-93c2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                        "constraints": [{"id": "2572-e2ac-c98f-93c2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
                       },
                       {
                         "name": "Power weapon",
@@ -122417,7 +122418,8 @@
                         "import": true,
                         "targetId": "c4b5-68e-2266-f459",
                         "type": "selectionEntry",
-                        "constraints": [{"id": "cb58-9990-4457-b852", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                        "constraints": [{"id": "cb58-9990-4457-b852", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
                       }
                     ]
                   }
@@ -122615,7 +122617,8 @@
                         "import": true,
                         "targetId": "318b-f308-b25c-b8d9",
                         "type": "selectionEntry",
-                        "constraints": [{"id": "0b99-57ae-3ea9-024b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                        "constraints": [{"id": "0b99-57ae-3ea9-024b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
                       },
                       {
                         "name": "Power weapon",
@@ -122624,7 +122627,8 @@
                         "import": true,
                         "targetId": "c4b5-68e-2266-f459",
                         "type": "selectionEntry",
-                        "constraints": [{"id": "e066-4821-c001-2fff", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                        "constraints": [{"id": "e066-4821-c001-2fff", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
                       }
                     ]
                   }
@@ -123172,6 +123176,124 @@
                       {"id": "6928-f7e4-4bea-1c24", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "0e00-b36e-f29d-b139", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ]
+                  },
+                  {
+                    "name": "Combi Weapons",
+                    "id": "4bec-2a0e-6f6a-ed98",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "2f16-53dd-7d67-e922",
+                    "type": "selectionEntryGroup",
+                    "entryLinks": [
+                      {
+                        "name": "Bolt Rifle",
+                        "id": "3e5b-68ed-d078-15df",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "6155-c404-a228-cb72",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "02a4-23f0-c4bc-4741", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                      },
+                      {
+                        "name": "Volkite Charger",
+                        "id": "9ffd-3686-8ce5-557e",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "e985-3311-3429-cfcf",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "cf79-a7b1-965b-3034", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 2}]
+                      }
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Astartes Shotgun",
+                        "id": "7f98-e94e-4e57-c40f",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "7e54-480a-a34f-9a30", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [
+                          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 2},
+                          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                        ],
+                        "infoLinks": [
+                          {"name": "Blast", "id": "2da5-3a58-2871-9d86", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+                          {"name": "Assault", "id": "747e-76a6-8113-160d", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"}
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Astartes Shotgun",
+                            "id": "c402-7222-e906-e6c2",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+                              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                              {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "Keywords", "$text": "Assault, Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Disintegrator Rifle",
+                        "id": "84df-a197-c5b2-fe92",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "4d43-c2fa-a040-c1e1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [
+                          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+                          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                        ],
+                        "infoLinks": [
+                          {"name": "Rapid Fire", "id": "e380-0841-6790-a392", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"},
+                          {"name": "Anti", "id": "e6d5-f875-c828-f54d", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"},
+                          {"name": "Devastating Wounds", "id": "3919-072e-11e2-e3c4", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Disintegrator Rifle",
+                            "id": "194c-ff03-7355-cc49",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+                              {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                              {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "Keywords", "$text": "Anti-Infantry 5+, Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "profiles": [
@@ -123190,135 +123312,6 @@
                       {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
                       {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
                       {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
-                    ]
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Bolt Rifle",
-                    "id": "fb28-4f10-2630-135a",
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "entryLinks": [
-                      {
-                        "name": "Combi Weapons",
-                        "id": "4bec-2a0e-6f6a-ed98",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "2f16-53dd-7d67-e922",
-                        "type": "selectionEntryGroup",
-                        "entryLinks": [
-                          {
-                            "name": "Bolt Rifle",
-                            "id": "3e5b-68ed-d078-15df",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "6155-c404-a228-cb72",
-                            "type": "selectionEntry",
-                            "constraints": [{"id": "02a4-23f0-c4bc-4741", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-                          },
-                          {
-                            "name": "Volkite Charger",
-                            "id": "9ffd-3686-8ce5-557e",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "e985-3311-3429-cfcf",
-                            "type": "selectionEntry",
-                            "constraints": [{"id": "cf79-a7b1-965b-3034", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 2}]
-                          }
-                        ],
-                        "selectionEntries": [
-                          {
-                            "name": "Astartes Shotgun",
-                            "id": "7f98-e94e-4e57-c40f",
-                            "hidden": false,
-                            "import": true,
-                            "type": "upgrade",
-                            "constraints": [{"id": "7e54-480a-a34f-9a30", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                            "costs": [
-                              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 2},
-                              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
-                              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
-                              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
-                              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
-                              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
-                              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
-                              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
-                              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
-                              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
-                              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
-                            ],
-                            "infoLinks": [
-                              {"name": "Blast", "id": "2da5-3a58-2871-9d86", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
-                              {"name": "Assault", "id": "747e-76a6-8113-160d", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"}
-                            ],
-                            "profiles": [
-                              {
-                                "name": "Astartes Shotgun",
-                                "id": "c402-7222-e906-e6c2",
-                                "hidden": false,
-                                "typeId": "f77d-b953-8fa4-b762",
-                                "typeName": "Ranged Weapons",
-                                "characteristics": [
-                                  {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
-                                  {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
-                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                                  {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
-                                  {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
-                                  {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                                  {"name": "Keywords", "$text": "Assault, Blast", "typeId": "7f1b-8591-2fcf-d01c"}
-                                ]
-                              }
-                            ]
-                          },
-                          {
-                            "name": "Disintegrator Rifle",
-                            "id": "84df-a197-c5b2-fe92",
-                            "hidden": false,
-                            "import": true,
-                            "type": "upgrade",
-                            "constraints": [{"id": "4d43-c2fa-a040-c1e1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                            "costs": [
-                              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
-                              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
-                              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
-                              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
-                              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
-                              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
-                              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
-                              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
-                              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
-                              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
-                              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
-                            ],
-                            "infoLinks": [
-                              {"name": "Rapid Fire", "id": "e380-0841-6790-a392", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"},
-                              {"name": "Anti", "id": "e6d5-f875-c828-f54d", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"},
-                              {"name": "Devastating Wounds", "id": "3919-072e-11e2-e3c4", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}
-                            ],
-                            "profiles": [
-                              {
-                                "name": "Disintegrator Rifle",
-                                "id": "194c-ff03-7355-cc49",
-                                "hidden": false,
-                                "typeId": "f77d-b953-8fa4-b762",
-                                "typeName": "Ranged Weapons",
-                                "characteristics": [
-                                  {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
-                                  {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
-                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                                  {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
-                                  {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                                  {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                                  {"name": "Keywords", "$text": "Anti-Infantry 5+, Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
-                                ]
-                              }
-                            ]
-                          }
-                        ]
-                      }
                     ]
                   }
                 ]
@@ -125869,7 +125862,104 @@
                     "targetId": "048f-0d61-7985-f10e",
                     "type": "selectionEntryGroup"
                   },
-                  {"name": "Heavy Weapons", "id": "4142-5c8a-35b8-140d", "hidden": false, "import": true, "targetId": "b5d4-aaf9-ca8d-1ba7", "type": "selectionEntryGroup"}
+                  {
+                    "name": "Special or Heavy Weapon",
+                    "id": "1eb4-e3f0-8f70-f6ce",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "91bb-390d-9c82-e82c",
+                    "type": "selectionEntryGroup",
+                    "selectionEntries": [
+                      {
+                        "name": "Disintegrator Blaster",
+                        "id": "a8ae-3b6c-563e-f3d9",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "2cfc-4fcc-b276-0ea8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [
+                          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                        ],
+                        "infoLinks": [
+                          {"name": "Rapid Fire", "id": "32e2-2b19-c965-e1fe", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"},
+                          {"name": "Anti", "id": "b369-a288-5538-3f7f", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"},
+                          {"name": "Devastating Wounds", "id": "714d-f745-b7a8-39b4", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Disintegrator Blaster",
+                            "id": "2712-fae6-460c-6d1b",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+                              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                              {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                              {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "Keywords", "$text": "Anti-Infantry 5+, Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Heavy Disintegrator",
+                        "id": "84a7-09ac-3cec-936b",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "dda3-5350-36e1-0d45", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [
+                          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15},
+                          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                        ],
+                        "infoLinks": [
+                          {"name": "Rapid Fire", "id": "63fe-bd0e-8ea3-96c3", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"},
+                          {"name": "Anti", "id": "143f-a45b-8851-d886", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"},
+                          {"name": "Devastating Wounds", "id": "936d-efad-2307-89f6", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Heavy Disintegrator",
+                            "id": "a242-7d34-2a9e-7a05",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "30\"", "typeId": "9896-9419-16a1-92fc"},
+                              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                              {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                              {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "Keywords", "$text": "Anti-Infantry 5+, Devastating Wounds, Rapid Fire 2", "typeId": "7f1b-8591-2fcf-d01c"}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
                 ],
                 "profiles": [
                   {
