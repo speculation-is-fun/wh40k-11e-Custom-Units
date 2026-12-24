@@ -6131,7 +6131,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Destroyer Squad [Custom Units]",
+        "name": "Destroyer Assault Squad [Custom Units]",
         "id": "7002-3739-8774-d3ce",
         "hidden": false,
         "import": true,
@@ -128088,7 +128088,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "categoryLinks": [{"name": "Purge the Foe", "id": "b00d-51ca-948d-bea5", "hidden": false, "primary": false, "targetId": "6fe0-3dbe-f7e0-10bb"}],
+            "categoryLinks": [{"name": "Priority Assets", "id": "bc76-fc14-f3e0-5aa2", "hidden": false, "primary": false, "targetId": "0936-9767-1cc7-52ae"}],
             "constraints": [{"id": "f9d8-905a-65e1-e44d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [
               {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
