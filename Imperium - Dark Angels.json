@@ -16526,7 +16526,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 330,
+            "value": 310,
             "conditions": [
               {
                 "childId": "d971-fbd6-7414-0bba",
@@ -16775,6 +16775,40 @@
                         "characteristics": [{"name": "Description", "$text": "This model has 4 wounds and a 5+ InSv.", "typeId": "9b8f-694b-e5e-b573"}]
                       }
                     ]
+                  },
+                  {
+                    "name": "Deathwing bolt pistol",
+                    "id": "c927-ceb4-34c9-71e1",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "4d1b-8d47-73d7-bf76", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
+                    "constraints": [
+                      {"id": "1904-d938-4d88-fe23", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                      {"id": "13bf-57d2-f68f-e223", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                    ],
+                    "infoLinks": [
+                      {"name": "Devastating Wounds", "id": "b8ac-0c3f-be76-b2d2", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+                      {"name": "Close-quarters", "id": "2d3b-22d3-c0da-c5d8", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Deathwing bolt pistol",
+                        "id": "1380-13e2-f301-e1b6",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds", "typeId": "7f1b-8591-2fcf-d01c"}
+                        ]
+                      }
+                    ]
                   }
                 ]
               },
@@ -16829,7 +16863,7 @@
                         "characteristics": [
                           {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
                           {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
-                          {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
+                          {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
                           {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
                           {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                           {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
@@ -16862,7 +16896,7 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "A", "$text": "D3", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
                           {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
@@ -16947,7 +16981,6 @@
                       {"id": "4def-2921-dfd7-ebbb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
                     ],
                     "infoLinks": [
-                      {"name": "Close-quarters", "id": "caee-d620-1194-dcae", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"},
                       {"name": "Devastating Wounds", "id": "8dcb-340a-43f0-fe0d", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
                       {"name": "Rapid Fire", "id": "97c9-231e-7d1d-3d9d", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}
                     ],
@@ -16965,7 +16998,41 @@
                           {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Deathwing bolt pistol",
+                    "id": "4c07-5ba9-5869-d079",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "categoryLinks": [{"name": "Bolt Weapon", "id": "1fa8-619b-de2f-846b", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
+                    "constraints": [
+                      {"id": "f994-5663-71fa-9a19", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                      {"id": "dba2-c10c-fdcd-a3a4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                    ],
+                    "infoLinks": [
+                      {"name": "Devastating Wounds", "id": "1132-5c8b-94e6-effa", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+                      {"name": "Close-quarters", "id": "5d6b-da8b-d0b7-f4e3", "hidden": false, "targetId": "5238-5ad4-52f7-6eb4", "type": "rule"}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Deathwing bolt pistol",
+                        "id": "8b51-c2e9-d933-928b",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+                          {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Close-quarters, Devastating Wounds", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
