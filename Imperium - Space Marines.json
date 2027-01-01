@@ -400,7 +400,8 @@
       {"name": "Veteran Tactical Squad", "id": "c477-d097-3aad-1e8d", "hidden": false},
       {"name": "Veteran Assault Squad", "id": "69e8-607a-5d76-594c", "hidden": false},
       {"name": "Veteran Despoiler Squad", "id": "4c7c-2a98-97b6-2ab5", "hidden": false},
-      {"name": "Veteran Heavy Support Squad", "id": "8bf7-fb28-d11b-290c", "hidden": false}
+      {"name": "Veteran Heavy Support Squad", "id": "8bf7-fb28-d11b-290c", "hidden": false},
+      {"name": "Xian Pattern Rhino Chassis", "id": "bf10-2e3f-fdac-710e", "hidden": false}
     ],
     "costTypes": [
       {
@@ -6192,6 +6193,14 @@
         "hidden": false,
         "import": true,
         "targetId": "cb27-dff3-d584-ae32",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Xian Pattern Rhino Chassis",
+        "id": "1b21-9a4a-754a-f255",
+        "hidden": false,
+        "import": true,
+        "targetId": "27fe-4e2d-21c2-f136",
         "type": "selectionEntry"
       }
     ],
@@ -40054,7 +40063,7 @@
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
                       {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
-                      {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
                     ]
                   }
@@ -71880,8 +71889,8 @@
               {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
               {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-              {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
-              {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Rapid Fire 2", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
@@ -72790,7 +72799,7 @@
               {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
               {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-              {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Blast 2", "typeId": "7f1b-8591-2fcf-d01c"}
@@ -72806,7 +72815,7 @@
               {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
               {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-              {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
               {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Blast , Hazardous", "typeId": "7f1b-8591-2fcf-d01c"}
@@ -97171,7 +97180,7 @@
           {"id": "9ea9-ecf9-f943-1716", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 95},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -97179,6 +97188,7 @@
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
           {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
           {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
           {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
           {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
         ],
@@ -99836,7 +99846,7 @@
               {"name": "A", "$text": "5", "typeId": "2337-daa1-6682-b110"},
               {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
               {"name": "S", "$text": "8", "typeId": "ab33-d393-96ce-ccba"},
-              {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
+              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
               {"name": "Keywords", "$text": "Devastating Wounds", "typeId": "893f-9000-ccf7-648e"}
             ]
@@ -116789,6 +116799,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "constraints": [
+                  {"id": "8d15-abbd-38a7-b9b8", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "ce32-1341-8a7c-d675", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
                 "entryLinks": [
                   {"name": "Weapon Modifications", "id": "69e8-360b-3f74-a28a", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                 ],
@@ -124798,10 +124812,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [
-                  {"id": "d07e-5b5e-6e1f-8d74", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                  {"id": "b0ed-b441-0690-91ca", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                ],
+                "constraints": [{"id": "d07e-5b5e-6e1f-8d74", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}],
                 "entryLinks": [
                   {
                     "name": "Terminator Honours upgrade",
@@ -124902,7 +124913,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Despoiler Sergeant",
+                    "name": "Despoiler",
                     "id": "f53b-40d7-7eb3-6dc1",
                     "hidden": false,
                     "typeId": "c547-1836-d8a-ff4f",
@@ -126091,6 +126102,1776 @@
               {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "One Shot", "typeId": "7f1b-8591-2fcf-d01c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Xian Pattern Rhino Chassis",
+        "id": "27fe-4e2d-21c2-f136",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Vehicle", "id": "4cd2-6172-4d82-d0c1", "hidden": false, "primary": true, "targetId": "dbd4-63-af05-998"},
+          {"name": "Imperium", "id": "6a17-90f4-6de8-edfb", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
+          {"name": "Faction: Adeptus Astartes", "id": "fa8f-9d6f-4082-ffd4", "hidden": false, "primary": false, "targetId": "6e7-40c-58d9-e402"},
+          {"name": "Smoke", "id": "1f74-9777-0900-a713", "hidden": false, "primary": false, "targetId": "6df-937-16bc-8c1a"},
+          {"name": "Xian Pattern Rhino Chassis", "id": "7e53-91ff-6c48-b413", "hidden": false, "primary": false, "targetId": "bf10-2e3f-fdac-710e"}
+        ],
+        "constraints": [
+          {"id": "b8eb-b113-970b-590b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
+          {"id": "c584-2230-dcdd-6318", "field": "75bb-ded1-c86d-bdf0", "scope": "self", "shared": true, "type": "max", "value": 3},
+          {"id": "4016-aa96-b3f3-bc30", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 0},
+          {"id": "ae94-7772-cfc6-f2fb", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0}
+        ],
+        "costs": [
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85},
+          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+          {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+        ],
+        "entryLinks": [
+          {"name": "Crusade", "id": "6d19-5859-9806-4cbb", "hidden": false, "import": true, "targetId": "9a99-f13c-a667-e698", "type": "selectionEntryGroup"},
+          {"name": "Hexagrammaton", "id": "9ffd-6e07-cf5b-38be", "hidden": false, "import": true, "targetId": "d779-7811-3bfe-44d7", "type": "selectionEntryGroup"}
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "7877-2a54-cb40-9612",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "2"}]
+          },
+          {
+            "name": "Damaged",
+            "id": "d7d1-4960-39a3-00e4",
+            "hidden": false,
+            "targetId": "c68c-a968-354f-bb99",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "3"}]
+          },
+          {"name": "Combat Doctrines", "id": "a37e-1d61-4efa-5aef", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}
+        ],
+        "modifierGroups": [
+          {
+            "comment": "Crusade modifiers",
+            "type": "and",
+            "modifiers": [
+              {
+                "field": "c584-2230-dcdd-6318",
+                "type": "set",
+                "value": 6,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {"childId": "1511-18fe-f51e-7b9d", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atLeast", "value": 1},
+                      {
+                        "childId": "9cfd-1c32-585f-7d5c",
+                        "childName": "Character",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "4016-aa96-b3f3-bc30",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "d1a5-4297-168b-11cd",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "self",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "ae94-7772-cfc6-f2fb",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "d1a5-4297-168b-11cd",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "self",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Battle-ready)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 5},
+                      {
+                        "childId": "cac3-71d1-ea4b-795d",
+                        "field": "forces",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Blooded)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 5},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 15}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Battle-hardened)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 15},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 30}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Heroic)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 30},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 50}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Legendary)",
+                "conditions": [{"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 50}]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "9d3b-38d9-2d95-fac7",
+                "childName": "Show Custom Units",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "b8eb-b113-970b-590b",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "d62d-db22-4893-4bc0",
+                "childName": "1. Incursion (1000 Point limit)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear",
+            "id": "09e2-58a5-d9f4-97cd",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Armoured Tracks",
+                "id": "73fa-e87f-7505-0017",
+                "hidden": false,
+                "import": true,
+                "targetId": "d3da-d5f3-70a9-50ed",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "2570-9642-d72f-15a4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "5913-a5bc-7268-0082", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Weapon Modifications", "id": "f60c-e9df-cb87-e973", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                ]
+              },
+              {"name": "Hunter-killer missile", "id": "932b-85e8-fb07-c449", "hidden": false, "import": true, "targetId": "2523-36d-531f-9910", "type": "selectionEntry"}
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Specialization",
+                "id": "a3b9-3512-f044-26b7",
+                "hidden": false,
+                "constraints": [
+                  {"id": "7d5d-b961-d961-c6d7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "9d08-e0f4-ef95-be2f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Transport",
+                    "id": "0a0e-85ef-5c7e-c7eb",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "7ae7-d550-8f09-b8e4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "profiles": [
+                      {
+                        "name": "Xian Pattern Rhino",
+                        "id": "92f6-1d5a-9fa9-287a",
+                        "hidden": false,
+                        "typeId": "c547-1836-d8a-ff4f",
+                        "typeName": "Unit",
+                        "characteristics": [
+                          {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                          {"name": "T", "$text": "9", "typeId": "d29d-cf75-fc2d-34a4"},
+                          {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                          {"name": "W", "$text": "12", "typeId": "750a-a2ec-90d3-21fe"},
+                          {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                          {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
+                          {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                          {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
+                        ]
+                      },
+                      {
+                        "name": "Xian Pattern Rhino",
+                        "id": "51b6-b29f-f8ed-cf3f",
+                        "hidden": false,
+                        "typeId": "74f8-5443-9d6d-1f1e",
+                        "typeName": "Transport",
+                        "characteristics": [
+                          {
+                            "name": "Capacity",
+                            "$text": "This model has a transport capacity of 12 ADEPTUS ASTARTES INFANTRY models. Each GRAVIS model takes up the space of 2 models. It cannot transport JUMP PACK/TERMINATOR/CENTURION models",
+                            "typeId": "30f2-be70-861d-1b84"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Veiling Smoke",
+                        "id": "e2ea-685c-d501-3ada",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [
+                          {
+                            "name": "Description",
+                            "$text": "(Once per phase, per unit) You can target this unit with the Smokescreen stratagem, regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase.",
+                            "typeId": "9b8f-694b-e5e-b573"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Close Fire Support",
+                    "id": "bee6-79d7-f01e-8ea4",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "3e4e-f8f2-8370-06a5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                      {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                      {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                      {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Xian Pattern Razorback",
+                        "id": "8ce1-5f39-4a6f-30d8",
+                        "hidden": false,
+                        "typeId": "c547-1836-d8a-ff4f",
+                        "typeName": "Unit",
+                        "characteristics": [
+                          {"name": "M", "$text": "10\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                          {"name": "T", "$text": "9", "typeId": "d29d-cf75-fc2d-34a4"},
+                          {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                          {"name": "W", "$text": "12", "typeId": "750a-a2ec-90d3-21fe"},
+                          {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                          {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
+                          {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                          {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
+                        ]
+                      },
+                      {
+                        "name": "Xian Pattern Razorback",
+                        "id": "2986-ee8a-f847-e927",
+                        "hidden": false,
+                        "typeId": "74f8-5443-9d6d-1f1e",
+                        "typeName": "Transport",
+                        "characteristics": [
+                          {
+                            "name": "Capacity",
+                            "$text": "This model has a transport capacity of 6 ADEPTUS ASTARTES INFANTRY models. Each GRAVIS model takes up the space of 2 models. It cannot transport JUMP PACK/TERMINATOR/CENTURION models",
+                            "typeId": "30f2-be70-861d-1b84"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Fire Support",
+                        "id": "02de-691d-d322-ecb0",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [
+                          {
+                            "name": "Description",
+                            "$text": "In your Shooting phase, after this model has  shot, select one enemy unit it scored one or more hits against this phase. Until the end of the phase, each time a friendly model that disembarked from this Transport this turn makes an attack that targets that enemy unit, you can re-roll the Wound roll.",
+                            "typeId": "9b8f-694b-e5e-b573"
+                          }
+                        ]
+                      }
+                    ],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "Heavy Weapon",
+                        "id": "e947-2077-3292-c4a6",
+                        "hidden": false,
+                        "constraints": [{"id": "432b-2067-08e2-70e8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "entryLinks": [
+                          {
+                            "name": "Twin assault cannon",
+                            "id": "599b-b5b3-cf02-abe2",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "4641-242b-9584-c54a",
+                            "type": "selectionEntry",
+                            "constraints": [{"id": "ca73-2fb9-6049-5ef5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+                          },
+                          {
+                            "name": "Twin heavy bolter",
+                            "id": "70b5-eb28-782c-c1c1",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "d107-1e89-9d3f-c9c7",
+                            "type": "selectionEntry",
+                            "constraints": [{"id": "59ac-aa11-0d6f-1673", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                          },
+                          {
+                            "name": "Twin heavy flamer",
+                            "id": "aa63-f68e-2af8-46e3",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "28c2-3ff0-43c1-380d",
+                            "type": "selectionEntry",
+                            "constraints": [{"id": "6db6-4ff1-9bcf-bbbd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                          },
+                          {
+                            "name": "Twin multi-melta",
+                            "id": "0e16-51ad-1fdd-0540",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "6fad-2d0d-8ff9-5f8f",
+                            "type": "selectionEntry",
+                            "constraints": [{"id": "7c34-1a35-8010-ec41", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15}]
+                          },
+                          {
+                            "name": "Twin plasma cannon",
+                            "id": "5a89-d221-c9b2-d6bb",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "d609-d14b-3da9-9bd1",
+                            "type": "selectionEntry",
+                            "constraints": [{"id": "26e1-e0d5-3a64-ecbc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                          },
+                          {
+                            "name": "Twin lascannon",
+                            "id": "593f-84fd-842e-58ec",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "2d53-dff4-e01f-bef4",
+                            "type": "selectionEntry",
+                            "constraints": [{"id": "50f3-f749-80af-f9b7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                          },
+                          {
+                            "name": "Twin autocannon",
+                            "id": "f4d1-eccf-e48e-96af",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "9f56-5d6e-54a6-9b94",
+                            "type": "selectionEntry",
+                            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Anti-Air",
+                    "id": "7956-a101-f96b-cef7",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "01e5-130b-463a-60d0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 35},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                      {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                      {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                      {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Xian Pattern Hunter-Stalker",
+                        "id": "d9fb-d588-6c6f-ea79",
+                        "hidden": false,
+                        "typeId": "c547-1836-d8a-ff4f",
+                        "typeName": "Unit",
+                        "characteristics": [
+                          {"name": "M", "$text": "8\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                          {"name": "T", "$text": "10", "typeId": "d29d-cf75-fc2d-34a4"},
+                          {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                          {"name": "W", "$text": "12", "typeId": "750a-a2ec-90d3-21fe"},
+                          {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                          {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
+                          {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                          {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
+                        ]
+                      },
+                      {
+                        "name": "Auspex Scramblers",
+                        "id": "cadc-b379-186f-ec31",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [
+                          {
+                            "name": "Description",
+                            "$text": "When an enemy [Fly] unit makes a ranged attack against this model, it has -1 to hit and this model has the benefit of cover against that attack.",
+                            "typeId": "9b8f-694b-e5e-b573"
+                          }
+                        ]
+                      }
+                    ],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "Primary Weapon",
+                        "id": "6e07-1de9-a421-cbc6",
+                        "hidden": false,
+                        "constraints": [
+                          {"id": "948d-3b71-defa-4ecd", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "3270-8c2b-7661-b18a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "948d-3b71-defa-4ecd",
+                            "type": "set",
+                            "value": 2,
+                            "conditions": [{"childId": "8acf-5b5e-8a4a-4be9", "childName": "Icarus Stormcannon", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                          },
+                          {
+                            "field": "3270-8c2b-7661-b18a",
+                            "type": "set",
+                            "value": 2,
+                            "conditions": [{"childId": "8acf-5b5e-8a4a-4be9", "childName": "Icarus Stormcannon", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                          }
+                        ],
+                        "selectionEntries": [
+                          {
+                            "name": "Icarus Stormcannon",
+                            "id": "d569-8914-a7a3-c16d",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "constraints": [{"id": "cb4e-5552-77a7-1d9c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                            "entryLinks": [
+                              {"name": "Weapon Modifications", "id": "960f-9410-f3ac-4c16", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                            ],
+                            "infoLinks": [{"name": "Anti", "id": "722b-30b0-b65c-0665", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}],
+                            "profiles": [
+                              {
+                                "name": "Icarus Stormcannon",
+                                "id": "8acf-5b5e-8a4a-4be9",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "6", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Anti-Fly 2+", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Skyspear Missile Launcher",
+                            "id": "d332-71ea-35e1-835e",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "constraints": [{"id": "3b86-ceae-723b-494d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "entryLinks": [
+                              {"name": "Weapon Modifications", "id": "5916-4906-3cff-6210", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                            ],
+                            "infoLinks": [
+                              {"name": "Heavy", "id": "0004-68f5-daa2-c908", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"},
+                              {"name": "Devastating Wounds", "id": "2f21-9b26-0525-9f0f", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+                              {"name": "Anti", "id": "a3a9-3a21-2c9f-9943", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Skyspear Missile Launcher",
+                                "id": "71b3-3907-fa3f-0567",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "60\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "D3+5", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Anti-Fly 3+, Devastating Wounds, Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Bombardment",
+                    "id": "fb85-98c8-0f6e-3047",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "21d2-513a-d6ba-3923", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 50},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                      {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                      {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                      {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Xian Pattern Whirlwind",
+                        "id": "fef9-28ea-3da3-2298",
+                        "hidden": false,
+                        "typeId": "c547-1836-d8a-ff4f",
+                        "typeName": "Unit",
+                        "characteristics": [
+                          {"name": "M", "$text": "8\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                          {"name": "T", "$text": "10", "typeId": "d29d-cf75-fc2d-34a4"},
+                          {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                          {"name": "W", "$text": "12", "typeId": "750a-a2ec-90d3-21fe"},
+                          {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                          {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
+                          {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                          {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
+                        ]
+                      },
+                      {
+                        "name": "Reliable Artillery",
+                        "id": "210e-3af7-2d94-0b1a",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [
+                          {
+                            "name": "Description",
+                            "$text": "If this model Remained Stationary this turn, its [Indirect Fire] weapons hit on an unmodified 4+.",
+                            "typeId": "9b8f-694b-e5e-b573"
+                          }
+                        ]
+                      }
+                    ],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "Missile Array",
+                        "id": "cc4f-9e9f-20f4-a950",
+                        "hidden": false,
+                        "constraints": [{"id": "a135-eb2b-2a4c-aeb2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "selectionEntries": [
+                          {
+                            "name": "Scorpius multi-launcher",
+                            "id": "b349-eade-c0d0-4d10",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "constraints": [{"id": "42f8-3464-66ee-ce48", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "entryLinks": [
+                              {"name": "Weapon Modifications", "id": "d048-8ebc-41ca-b6ea", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                            ],
+                            "infoLinks": [
+                              {"name": "Heavy", "id": "f5d8-8f98-e130-98f6", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"},
+                              {"name": "Blast", "id": "7286-b680-0a70-8f24", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+                              {"name": "Indirect Fire", "id": "2da7-0f4d-443c-4246", "hidden": false, "targetId": "4ddd-4e29-acdd-5e6d", "type": "rule"}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Scorpius multi-launcher",
+                                "id": "24d4-27b8-a047-87a2",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "60\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "D6+6", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Blast 3, Heavy, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Whirlwind Vengeance Launcher",
+                            "id": "9db8-6b62-46d6-3970",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "constraints": [{"id": "bec2-4321-258f-79e1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "entryLinks": [
+                              {"name": "Weapon Modifications", "id": "22d6-ab5b-4343-4b79", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                            ],
+                            "infoLinks": [
+                              {"name": "Indirect Fire", "id": "7579-c6cb-4666-3242", "hidden": false, "targetId": "4ddd-4e29-acdd-5e6d", "type": "rule"},
+                              {"name": "Blast", "id": "50c2-0057-0e3e-e7f0", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+                              {"name": "Heavy", "id": "b581-e756-a2a0-a84f", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Whirlwind Vengeance Launcher",
+                                "id": "f605-0b95-9b71-5d23",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "D6+1", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Blast 2, Heavy, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Overlord Missile Launcher",
+                            "id": "a6e0-79a9-a763-fdff",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "constraints": [{"id": "c934-6117-cbb9-28d1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "costs": [
+                              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15},
+                              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                            ],
+                            "infoLinks": [
+                              {"name": "Indirect Fire", "id": "b5ce-240a-a4bd-85ab", "hidden": false, "targetId": "4ddd-4e29-acdd-5e6d", "type": "rule"},
+                              {"name": "Blast", "id": "afd7-d194-df4b-a5aa", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+                              {"name": "Heavy", "id": "61f8-7b2a-cd33-d427", "hidden": false, "targetId": "1202-10a8-78e9-4c67", "type": "rule"}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Overlord Missile Launcher - Apocalypse",
+                                "id": "3d0f-feb5-e00b-6b97",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "16", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "D6+6", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Blast, Heavy, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              },
+                              {
+                                "name": "Overlord Missile Launcher - Air Burst",
+                                "id": "ee83-3c48-8d18-e7c3",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Blast 4, Heavy, Indirect Fire", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Siege",
+                    "id": "de36-5ce6-388a-bff9",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "bf25-136d-7382-0dba", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 45},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                      {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                      {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                      {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Xian Pattern Vindicator",
+                        "id": "844b-6ec4-7db1-52fd",
+                        "hidden": false,
+                        "typeId": "c547-1836-d8a-ff4f",
+                        "typeName": "Unit",
+                        "characteristics": [
+                          {"name": "M", "$text": "9\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                          {"name": "T", "$text": "11", "typeId": "d29d-cf75-fc2d-34a4"},
+                          {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+                          {"name": "W", "$text": "12", "typeId": "750a-a2ec-90d3-21fe"},
+                          {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                          {"name": "OC", "$text": "4", "typeId": "bef7-942a-1a23-59f8"},
+                          {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                          {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
+                        ]
+                      },
+                      {
+                        "name": "Siege Shield",
+                        "id": "d8c5-3760-6980-2ff3",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [
+                          {
+                            "name": "Description",
+                            "$text": "When making ranged attacks with its demolisher cannon, this model can target enemy units within Engagement Range of it (provided no other friendly units are also within Engagement Range of that enemy unit). In addition, when making ranged attacks, this model does not suffer the penalty to its Hit rolls for being within Engagement Range of one or more enemy units.",
+                            "typeId": "9b8f-694b-e5e-b573"
+                          }
+                        ]
+                      }
+                    ],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "Siege Breaker",
+                        "id": "0365-7e2e-6d9c-ea3d",
+                        "hidden": false,
+                        "constraints": [
+                          {"id": "2534-f1d0-8cb5-9894", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                          {"id": "2d5f-b1ad-5c7d-fa48", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}
+                        ],
+                        "selectionEntries": [
+                          {
+                            "name": "Demolisher Cannon",
+                            "id": "8c92-a1f5-314d-5dc2",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "categoryLinks": [{"name": "Damage Dx Weapon", "id": "cc69-2c5d-7d19-f9cd", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
+                            "constraints": [{"id": "88cf-ed41-2223-56c9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "entryLinks": [
+                              {"name": "Weapon Modifications", "id": "027e-1449-631e-adbb", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                            ],
+                            "infoLinks": [{"name": "Blast", "id": "d6dc-7837-98f0-8507", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}],
+                            "profiles": [
+                              {
+                                "name": "Demolisher Cannon",
+                                "id": "63f7-6359-2afc-d0f6",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "D6+3", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "D3+2", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Laservolley cannon",
+                            "id": "377c-6366-e29f-3c40",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "constraints": [{"id": "9414-37c4-8911-b425", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                            "costs": [
+                              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+                              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                            ],
+                            "entryLinks": [
+                              {
+                                "name": "Weapon Modifications",
+                                "id": "9cb6-58c2-58f4-e89c",
+                                "flatten": false,
+                                "hidden": false,
+                                "import": true,
+                                "targetId": "f9da-852a-d7f0-92e9",
+                                "type": "selectionEntryGroup"
+                              }
+                            ],
+                            "infoLinks": [{"name": "Hazardous", "id": "5bf5-1024-7581-438d", "hidden": false, "targetId": "8367-374c-f87-c627", "type": "rule"}],
+                            "profiles": [
+                              {
+                                "name": "➤ Laservolley cannon - overcharge fire",
+                                "id": "aeaf-0f35-e1cf-c046",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "14", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "2D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Hazardous", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              },
+                              {
+                                "name": "➤ Laservolley cannon - volley fire",
+                                "id": "868a-4038-9974-1fb6",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Conversion Beam Destroyer",
+                            "id": "7a9c-4ae6-d942-24ff",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "costs": [
+                              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                            ],
+                            "infoLinks": [{"name": "Conversion", "id": "18d1-1ef8-e102-db50", "hidden": false, "targetId": "a07b-d883-9916-4288", "type": "rule"}],
+                            "profiles": [
+                              {
+                                "name": "Conversion Beam Destroyer",
+                                "id": "7314-e6fb-62b4-75f9",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "5", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Conversion", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Main Battle Tank",
+                    "id": "125a-f660-9e44-78bb",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 35},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                      {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                      {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                      {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Xian Pattern Predator",
+                        "id": "6a7c-9b8f-d071-4a3a",
+                        "hidden": false,
+                        "typeId": "c547-1836-d8a-ff4f",
+                        "typeName": "Unit",
+                        "characteristics": [
+                          {"name": "M", "$text": "10\"", "typeId": "e703-ecb6-5ce7-aec1"},
+                          {"name": "T", "$text": "10", "typeId": "d29d-cf75-fc2d-34a4"},
+                          {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+                          {"name": "W", "$text": "11", "typeId": "750a-a2ec-90d3-21fe"},
+                          {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+                          {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
+                          {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+                          {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
+                        ]
+                      },
+                      {
+                        "name": "Armoured Spearhead",
+                        "id": "d378-e0e4-280e-3a2a",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [
+                          {
+                            "name": "Description",
+                            "$text": "Each time this model makes an attack that targets an enemy unit, re-roll a Hit roll of 1 and, if that unit is within range of an objective marker you do not control, you can re-roll the Hit roll instead.",
+                            "typeId": "9b8f-694b-e5e-b573"
+                          }
+                        ]
+                      }
+                    ],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "Turrent Weapon",
+                        "id": "1dcc-dc52-bbec-6362",
+                        "hidden": false,
+                        "constraints": [
+                          {"id": "d41a-791b-1ec4-9815", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "ee05-f174-9a19-dd50", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ],
+                        "selectionEntries": [
+                          {
+                            "name": "Plasma Destroyer",
+                            "id": "0826-c08b-b402-2e7f",
+                            "defaultAmount": 1,
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "categoryLinks": [
+                              {"name": "Attacks Dx Weapon", "id": "6e4c-9556-88b7-6a3a", "hidden": false, "primary": false, "targetId": "e993-e086-6de1-12af"},
+                              {"name": "Plasma", "id": "7d90-7666-9978-fa1d", "hidden": false, "primary": false, "targetId": "cb29-f4bb-ff15-6b11"}
+                            ],
+                            "costs": [
+                              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                            ],
+                            "entryLinks": [
+                              {"name": "Weapon Modifications", "id": "e1aa-653c-f475-adb4", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                            ],
+                            "infoLinks": [
+                              {"name": "Blast", "id": "875c-b956-a4b2-493b", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+                              {"name": "Hazardous", "id": "8ee4-9606-e027-5ff4", "hidden": false, "targetId": "8367-374c-f87-c627", "type": "rule"}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "➤ Plasma Destroyer - Standard",
+                                "id": "cdd6-6957-c0a6-15fc",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "D3+3", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Blast 2", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              },
+                              {
+                                "name": "➤ Plasma Destroyer - Supercharge",
+                                "id": "4046-1b63-ea7a-6dd2",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "D3+3", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Blast 2, Hazardous", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Infernus Cannon",
+                            "id": "b849-7558-22cd-d59c",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "categoryLinks": [{"name": "Attacks Dx Weapon", "id": "0b39-5f05-352f-fe36", "hidden": false, "primary": false, "targetId": "e993-e086-6de1-12af"}],
+                            "costs": [
+                              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+                              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                            ],
+                            "entryLinks": [
+                              {"name": "Weapon Modifications", "id": "97ce-098e-896b-dbb8", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                            ],
+                            "infoLinks": [
+                              {"name": "Blast", "id": "0799-c938-0631-3df8", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
+                              {"name": "Torrent", "id": "a0e1-4a85-b2f1-233a", "hidden": false, "targetId": "5edf-d619-23e0-9b56", "type": "rule"},
+                              {"name": "Ignores Cover", "id": "af8f-ebe1-aeeb-8a3a", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"}
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Infernus Cannon",
+                                "id": "46ce-9a39-11ac-8d61",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "12\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "D6+6", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "N/A", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Blast 2, Ignores Cover, Torrent", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Conversion Beam Cannon",
+                            "id": "f6d4-6d42-c2aa-812d",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "costs": [
+                              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5},
+                              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                            ],
+                            "entryLinks": [
+                              {"name": "Weapon Modifications", "id": "1f5b-619c-65df-a1ef", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                            ],
+                            "infoLinks": [
+                              {"name": "Conversion", "id": "2205-136a-c487-6010", "hidden": false, "targetId": "a07b-d883-9916-4288", "type": "rule"},
+                              {
+                                "name": "Sustained Hits",
+                                "id": "6945-cb8d-d3dd-1ab9",
+                                "hidden": false,
+                                "targetId": "1897-c22c-9597-12b1",
+                                "type": "rule",
+                                "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
+                              }
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Conversion Beam Cannon",
+                                "id": "42c8-19e2-bcec-5ce4",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "3", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Conversion, Sustained Hits D3", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Magna-Melta Cannon",
+                            "id": "b796-504d-e3ca-2df5",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "categoryLinks": [
+                              {"name": "Damage Dx Weapon", "id": "1274-5092-c0c5-319d", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"},
+                              {"name": "Melta Weapon", "id": "9aa9-e408-7b10-3d2c", "hidden": false, "primary": false, "targetId": "38e9-9dc6-83fb-29d5"}
+                            ],
+                            "costs": [
+                              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15},
+                              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                            ],
+                            "entryLinks": [
+                              {"name": "Weapon Modifications", "id": "37a8-3da7-3b10-6249", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                            ],
+                            "infoLinks": [{"name": "Melta", "id": "1b4c-dc35-c4d7-ac2f", "hidden": false, "targetId": "7cdb-fb99-44a9-8849", "type": "rule"}],
+                            "profiles": [
+                              {
+                                "name": "Magna-Melta Cannon",
+                                "id": "8505-9898-c9a7-0af2",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-4", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Melta 4", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Predator Cannon",
+                            "id": "eb5b-16ad-4dd8-ab26",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "categoryLinks": [{"name": "Bolt Weapon", "id": "65bb-02d4-c1a9-4ac4", "hidden": false, "primary": false, "targetId": "1c08-e7e4-55b9-8e30"}],
+                            "entryLinks": [
+                              {"name": "Weapon Modifications", "id": "a391-cf49-be14-3dc1", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                            ],
+                            "infoLinks": [{"name": "Rapid Fire", "id": "07e3-2ffa-a32b-c978", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}],
+                            "modifiers": [
+                              {
+                                "field": "hidden",
+                                "type": "set",
+                                "value": true,
+                                "conditions": [
+                                  {
+                                    "childId": "9d3b-38d9-2d95-fac7",
+                                    "childName": "Show Custom Units",
+                                    "field": "selections",
+                                    "includeChildSelections": true,
+                                    "scope": "force",
+                                    "shared": true,
+                                    "type": "lessThan",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Predator Cannon",
+                                "id": "8da1-f4b8-96db-1fcb",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Rapid Fire 2", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Gravis Lascannon",
+                            "id": "a5f0-cd2b-4276-34c4",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "costs": [
+                              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                              {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                            ],
+                            "entryLinks": [
+                              {"name": "Weapon Modifications", "id": "59dd-a17b-d026-e9f7", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                            ],
+                            "infoLinks": [{"name": "Twin-linked", "id": "d4c1-c88b-63c3-5407", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}],
+                            "modifiers": [
+                              {
+                                "field": "hidden",
+                                "type": "set",
+                                "value": true,
+                                "conditions": [
+                                  {
+                                    "childId": "9d3b-38d9-2d95-fac7",
+                                    "childName": "Show Custom Units",
+                                    "field": "selections",
+                                    "includeChildSelections": true,
+                                    "scope": "force",
+                                    "shared": true,
+                                    "type": "lessThan",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Gravis Lascannon",
+                                "id": "f756-551b-a570-4d8d",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Volkite Macro-Saker",
+                            "id": "d0e6-6c05-50ec-b94d",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "categoryLinks": [{"name": "Volkite Weapon", "id": "7767-99da-ec30-b9d4", "hidden": false, "primary": false, "targetId": "68b1-8b75-e1ad-904e"}],
+                            "entryLinks": [
+                              {"name": "Weapon Modifications", "id": "02e2-81fc-4d34-fc39", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                            ],
+                            "infoLinks": [
+                              {"name": "Devastating Wounds", "id": "9756-00cc-fe93-4837", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"},
+                              {"name": "Sustained Hits", "id": "aee2-c7c5-1c82-a090", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}
+                            ],
+                            "modifiers": [
+                              {
+                                "field": "hidden",
+                                "type": "set",
+                                "value": true,
+                                "conditions": [
+                                  {
+                                    "childId": "9d3b-38d9-2d95-fac7",
+                                    "childName": "Show Custom Units",
+                                    "field": "selections",
+                                    "includeChildSelections": true,
+                                    "scope": "force",
+                                    "shared": true,
+                                    "type": "lessThan",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Volkite Macro-saker",
+                                "id": "00d1-0531-9cf4-6dbb",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "8", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Devastating Wounds, Sustained Hits 2", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Graviton Cannon",
+                            "id": "c6b4-83c0-06ad-2a47",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "infoLinks": [
+                              {"name": "Anti", "id": "0dd1-1329-37be-3712", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"},
+                              {"name": "Blast", "id": "f354-2676-e9c9-d1a4", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}
+                            ],
+                            "modifiers": [
+                              {
+                                "field": "hidden",
+                                "type": "set",
+                                "value": true,
+                                "conditions": [
+                                  {
+                                    "childId": "9d3b-38d9-2d95-fac7",
+                                    "childName": "Show Custom Units",
+                                    "field": "selections",
+                                    "includeChildSelections": true,
+                                    "scope": "force",
+                                    "shared": true,
+                                    "type": "lessThan",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Graviton Cannon",
+                                "id": "7945-b45d-e65f-02fc",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
+                                  {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                                  {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "Anti-Vehicle 2+, Blast 1", "typeId": "7f1b-8591-2fcf-d01c"}
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Pintle Weapons",
+                "id": "d929-9013-eaec-c2ba",
+                "hidden": false,
+                "constraints": [{"id": "335b-3a94-4575-2372", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                "entryLinks": [
+                  {
+                    "name": "Storm bolter",
+                    "id": "3192-1a41-ce21-fc92",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "eb61-5cd0-5242-74cc",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "c653-6283-1c3e-c02a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}]
+                  },
+                  {
+                    "name": "Flamer",
+                    "id": "fdb8-8518-953c-c13d",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "469c-6259-59a5-64c1",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "97c4-b3b1-de43-ef50", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}]
+                  },
+                  {
+                    "name": "Multi-melta",
+                    "id": "4965-e144-3ced-2fb6",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "da38-da4f-dc42-7758",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "ffef-8757-def3-4413", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15}]
+                  },
+                  {
+                    "name": "Heavy Bolter",
+                    "id": "b4cf-6d8f-f4b2-a426",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5610-e793-4bdc-84a4",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "febd-4308-3656-2142", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                  },
+                  {
+                    "name": "Heavy Flamer",
+                    "id": "3fc0-7e3f-a3d1-6110",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "b3e6-f7a7-8357-2055",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "1959-cd32-42ba-40de", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+                  }
+                ]
+              },
+              {
+                "name": "Sponson Weapons",
+                "id": "4a04-8811-8f56-f925",
+                "hidden": false,
+                "constraints": [{"id": "a77e-6c79-becc-4d8d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "modifiers": [
+                  {
+                    "field": "a77e-6c79-becc-4d8d",
+                    "type": "set",
+                    "value": 0,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {"childId": "0a0e-85ef-5c7e-c7eb", "childName": "Transport", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1},
+                          {"childId": "bee6-79d7-f01e-8ea4", "childName": "Close Fire Support", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "2 Lascannons",
+                    "id": "a1c4-c35f-4523-7adc",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                      {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                      {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                      {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Lascannon",
+                        "id": "4148-5675-94a1-b7c4",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "8676-2808-bf8f-a6af",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "c5c8-c1b0-d82a-6eaf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "6611-d3f4-1036-90cc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ],
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "9658-9463-734b-7c82", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "2 Heavy Bolters",
+                    "id": "99c5-6a6f-deb1-b0fd",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Heavy Bolter",
+                        "id": "8733-989e-b4e7-84af",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "7b46-de5b-2c60-4597",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "876b-b81b-92e2-0028", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "1a1b-5ece-8307-f061", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ],
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "9390-338e-bfe4-8d1c", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "2 Heavy Flamers",
+                    "id": "6d7e-f3a2-0c4b-fafc",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Heavy Flamer",
+                        "id": "03c1-1da3-66d9-20bc",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "b3e6-f7a7-8357-2055",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "c6bc-2a59-40b4-e8e0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "e5ce-3b09-7ae1-0d05", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ],
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "869e-3e22-2b5d-1d4b", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "2 Volkite Culverins",
+                    "id": "1c4e-2c72-9345-1ed7",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Volkite culverin",
+                        "id": "8b46-b063-9ec2-be83",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "22d5-4f9d-ae18-7734",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "9bba-dcf5-6254-8049", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "3290-7959-6b83-0100", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
+                        ],
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "58fc-2792-8aaf-235f", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditions": [
+                          {
+                            "childId": "9d3b-38d9-2d95-fac7",
+                            "childName": "Show Custom Units",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "force",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "2 Plasma Cannons",
+                    "id": "edab-72fd-3e19-e1ae",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                      {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                      {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                      {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Plasma cannon",
+                        "id": "38e8-bbad-d6e8-fa3f",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "fdd7-3066-57cc-ce52",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "d99b-2972-67ec-cd24", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "51ce-0336-e140-b7a0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "2 Multi-Meltas",
+                    "id": "9800-ef55-4f5e-1389",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [
+                      {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15},
+                      {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                      {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                      {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                      {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                      {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                      {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                      {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+                      {"name": "Command Points", "typeId": "621c-5e90-c575-8242", "value": 0},
+                      {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                      {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Multi-melta",
+                        "id": "672a-4dab-5ea9-dc55",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "da38-da4f-dc42-7758",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "dfed-5bd8-9c91-ae0b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "1d40-12f1-4ed4-cb45", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
             ]
           }
         ]
